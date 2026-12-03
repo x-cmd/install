@@ -1,0 +1,111 @@
+lang: Rust
+homepage: https://github.com/polblancoo/tubetui
+license: AGPL-3.0
+desc:
+  cn: "在终端里看 YouTube 和本地视频音乐：多标签页、kitty 内嵌画面、订阅与播放列表、断点续播、下载、SponsorBlock、章节、评论与浏览器登录"
+  en: "YouTube and your own videos and music in the terminal: tabs, video embedded in kitty, subscriptions and playlists, resume, downloads, SponsorBlock, chapters, comments and browser login"
+  cs: "YouTube i vlastní videa i hudba v terminálu: paneláty, video vložené v kitty, odběry a playlisty, pokračování přehrávání, stahování, SponsorBlock, kapitoly, komentáře a přihlášení přes prohlížeč"
+  de: "YouTube und eigene Videos und Musik im Terminal: Tabs, in kitty eingebettetes Video, Abos und Playlists, Fortsetzen, Downloads, SponsorBlock, Kapitel, Kommentare und Browser-Login"
+  es: "YouTube y tus propios vídeos y música en la terminal: pestañas, vídeo incrustado en kitty, suscripciones y listas de reproducción, continuar donde lo dejaste, descargas, SponsorBlock, capítulos, comentarios e inicio de sesión con el navegador"
+  fr: "YouTube et vos propres vidéos et musiques dans le terminal : onglets, vidéo intégrée dans kitty, abonnements et playlists, reprise de lecture, téléchargements, SponsorBlock, chapitres, commentaires et connexion via le navigateur"
+  id: "YouTube serta video dan musik Anda sendiri di terminal: tab, video tertanam di kitty, langganan dan playlist, lanjutkan dari titik sebelumnya, unduhan, SponsorBlock, bab, komentar, dan login lewat browser"
+  it: "YouTube e i tuoi video e musica personali nel terminale: schede, video incorporato in kitty, iscritzioni e playlist, ripresa da dove avevi lasciato, download, SponsorBlock, capitoli, commenti e accesso via browser"
+  ja: "ターミナルで YouTube とローカルの動画・音楽を：タブ、kitty 内への動画埋め込み、登録チャンネルとプレイリスト、続きから再生、ダウンロード、SponsorBlock、章、コメント、ブラウザでのログインに対応"
+  ko: "터미널에서 YouTube와 내 동영상·음악을: 탭, kitty에 삽입된 영상, 구독과 재생목록, 이어서 보기, 다운로드, SponsorBlock, 챕터, 댓글, 브라우저 로그인 지원"
+  pl: "YouTube i własne filmy i muzyka w terminalu: zakładki, wideo osadzone w kitty, subskrypcje i playlisty, wstrzymanie od miejsca, pobieranie, SponsorBlock, rozdziały, komentarze i logowanie przez przeglądarkę"
+  pt: "YouTube e os seus próprios vídeos e músicas no terminal: abas, vídeo embutido no kitty, inscrições e playlists, retomar de onde parou, downloads, SponsorBlock, capítulos, comentários e login pelo navegador"
+  ro: "YouTube și filmele și muzica tale în terminal: file, video încorporat în kitty, abonamente și liste de redare, reluare de unde ai rămas, descărcări, SponsorBlock, capitole, comentarii și autentificare prin browser"
+  ru: "YouTube и собственные видео и музыка в терминале: вкладки, видео внутри kitty, подписки и плейлисты, продолжение с места остановки, загрузки, SponsorBlock, главы, комментарии и вход через браузер"
+  th: "YouTube รวมถึงวิดีโอและเพลงของคุณเองในเทอร์มินัล: แท็บ ฝังวิดีโอใน kitty การติดตามช่องและเพลย์ลิสต์ เล่นต่อจากจุดที่หยุด ดาวน์โหลด SponsorBlock บท ความคิดเห็น และเข้าสู่ระบบผ่านเบราว์เซอร์"
+  tr: "YouTube ve kendi videolarınız ile müziğinizi terminalde: sekmeler, kitty'ye gömülü video, abonelikler ve oynatma listeleri, kaldığın yerden devam, indirmeler, SponsorBlock, bölümler, yorumlar ve tarayıcıyla oturum açma"
+  uk: "YouTube та власні відео й музика в терміналі: вкладки, відео всередині kitty, підписки та плейлисти, продовження з місця зупинки, завантаження, SponsorBlock, розділи, коментарі та вхід через браузер"
+  vi: "YouTube cùng video và nhạc của bạn trong terminal: các tab, video nhúng trong kitty, kênh đã đăng ký và playlist, tiếp tục từ chỗ đã dừng, tải về, SponsorBlock, chương, bình luận và đăng nhập bằng trình duyệt"
+x:
+  source: https://github.com/polblancoo/tubetui
+  eget: polblancoo/tubetui
+  cargo: tubetui
+rule:
+  /eget:
+    cmd: x eget polblancoo/tubetui
+    reference: https://x-cmd.com/mod/eget
+  /cargo:
+    cmd: cargo install tubetui
+    reference: https://crates.io/crates/tubetui
+    dsnap: tubetui
+  (darwin|linux)/curl:
+    cmd: curl -sSf https://raw.githubusercontent.com/polblancoo/tubetui/main/install.sh | sh
+    reference: https://github.com/polblancoo/tubetui#install
+binlist:
+  - tubetui
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: tui
+    network:
+      listen: none
+      connect:
+        localhost: false
+        lan: false
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: "读取配置、你指定的本地视频与音乐目录，并借 yt-dlp 从浏览器读取 YouTube 登录用的 cookies"
+          en: "Reads the configuration, the local video and music folders you point it at, and the browser cookies for your YouTube sign-in via yt-dlp"
+        sensitive:
+          - ~/.config/tubetui/config.toml
+          - ~/Library/Application Support/tubetui/config.toml
+      write:
+        desc:
+          cn: "写回配置，保存观看历史与播放进度到缓存目录，把下载的视频写到本地目录"
+          en: "Writes the configuration back, keeps your watch history and resume positions in the cache directory, and saves downloaded videos to local folders"
+        sensitive:
+          - ~/.cache/tubetui/
+          - ~/Library/Caches/tubetui/
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 6.9 MB
+          rating: 1
+          desc:
+            cn: "约 6.9 MB（macOS/arm64 发布包解包后）"
+            en: "~6.9 MB unpacked from the macOS/arm64 release archive"
+        download:
+          estimate: 2.8 MB
+          desc:
+            cn: "约 2.8 MB 下载（macOS/arm64 tar.gz）"
+            en: "~2.8 MB download (macOS/arm64 tar.gz)"
+        growth:
+          desc:
+            cn: "下载的视频按你选的画质占用空间（1080p 约 84 MB 起）；缓存里只有历史与播放位置"
+            en: "Downloaded videos take space at the quality you pick (~84 MB for 1080p); the cache only holds your history and resume positions"
+      paths:
+        data:
+          - ~/.cache/tubetui/
+          - ~/Library/Caches/tubetui/
+        config:
+          - ~/.config/tubetui/config.toml
+          - ~/Library/Application Support/tubetui/config.toml
+        cache:
+          - ~/.cache/tubetui/crash.log
+    memory:
+      idle:
+        estimate: 25 MB
+        desc:
+          cn: "约 25 MB（空闲时几乎不占 CPU，上游实测值）"
+          en: "~25 MB (almost no CPU while idle, as measured upstream)"
+    cpu:
+      workload: ['compute', 'io', 'network']
+      processes: 2
+      peak:
+        rating: 3
+        desc:
+          cn: "视频在独立窗口里用硬件解码约占 8% CPU；内嵌到 kitty 时缩放要吃 CPU"
+          en: "Video in its own window uses about 8% CPU with hardware decoding; scaling it inside kitty is CPU-bound"
+  platform:
+    win: full
+    linux: full
+    darwin: partial

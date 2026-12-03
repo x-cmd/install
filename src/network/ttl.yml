@@ -1,0 +1,123 @@
+lang: Rust
+homepage: https://github.com/lance0/ttl
+license: MIT OR Apache-2.0
+desc:
+  cn: "比 mtr 更好用的现代 traceroute：实时 TUI、逐跳丢包与时延统计、ASN 与地理归属查询、ECMP 多路径探测和 MPLS 标签解析"
+  en: "A better mtr: a fast, modern traceroute with a real-time TUI, per-hop loss and latency stats, ASN and geo lookups, ECMP path discovery, and MPLS label parsing"
+  cs: "Lepší mtr: rychlý moderní traceroute s TUI v reálném čase, statistikami ztrát a latence pro každý skok, dotazy na ASN a geolokaci, detekcí ECMP a parsováním MPLS štítků"
+  de: "Ein besseres mtr: schnelles, modernes traceroute mit Echtzeit-TUI, Verlust- und Latenzstatistiken für jeden Hop, ASN- und Geo-Abfragen, ECMP-Pfaderkennung und MPLS-Label-Parsing"
+  es: "Un mtr mejor: traceroute rápido y moderno con TUI en tiempo real, estadísticas de pérdida y latencia por salto, consultas de ASN y geolocalización, detección de rutas ECMP y análisis de etiquetas MPLS"
+  fr: "Un meilleur mtr: un traceroute rapide et moderne avec TUI en temps réel, statistiques de perte et de latence par saut, recherches d'ASN et de géolocalisation, détection des chemins ECMP et analyse des étiquettes MPLS"
+  id: "mtr yang lebih baik: traceroute cepat dan modern dengan TUI waktu nyata, statistik kehilangan dan latensi per hop, pencarian ASN dan geolokasi, penemuan jalur ECMP, serta parsing label MPLS"
+  it: "Un mtr migliore: traceroute veloce e moderno con TUI in tempo reale, statistiche di perdita e latenza per hop, ricerche di ASN e geolocalizzazione, rilevamento dei percorsi ECMP e parsing delle label MPLS"
+  ja: "より良い mtr。リアルタイム TUI、ホップごとの損失・レイテンシ統計、ASN とジオ-IP 照会、ECMP 経路の検出、MPLS ラベル解析を備えた高速な traceroute"
+  ko: "더 나은 mtr. 실시간 TUI, 홉별 손실·지연 통계, ASN 및 지리 조회, ECMP 경로 탐지, MPLS 라벨 파싱을 갖춘 빠르고 현대적인 traceroute"
+  pl: "Lepsze mtr: szybki, nowoczesny traceroute z TUI w czasie rzeczywistym, statystykami utraty i opóźnienia dla każdego hopu, wyszukiwaniem ASN i geolokalizacji, wykrywaniem ścieżek ECMP oraz parsowaniem etykiet MPLS"
+  pt: "Um mtr melhor: traceroute rápido e moderno com TUI em tempo real, estatísticas de perda e latência por salto, consultas de ASN e geolocalização, descoberta de caminhos ECMP e análise de etiquetas MPLS"
+  ro: "Un mtr mai bun: traceroute rapid și modern cu TUI în timp real, statistici de pierdere și latență per hop, căutări de ASN și geolocalizare, descoperirea rutelor ECMP și parsarea etichetelor MPLS"
+  ru: "Лучше, чем mtr: быстрый и современный traceroute с TUI в реальном времени, статистикой потерь и задержки по каждому хопу, определением ASN и геолокации, обнаружением путей ECMP и разбором MPLS-меток"
+  th: "mtr ที่ดีกว่า: traceroute ที่รวดเร็วและทันสมัย พร้อม TUI แบบเรียลไทม์ สถิติการสูญเสียและความหน่วงรายฮอป การค้นหา ASN และตำแหน่งทางภูมิศาสตร์ การตรวจจับเส้นทาง ECMP และการแยกวิเคราะห์ป้ายกำกับ MPLS"
+  tr: "mtr'den daha iyi: gerçek zamanlı TUI, atlama başına kayıp ve gecikme istatistikleri, ASN ve coğrafi konum sorguları, ECMP yolu keşfi ve MPLS etiketi ayrıştırma ile hızlı, modern bir traceroute"
+  uk: "Краще за mtr: швидкий і сучасний traceroute з TUI в реальному часі, статистикою втрат і затримки за кожним хопом, визначенням ASN і геолокації, виявленням шляхів ECMP та розбором MPLS-міток"
+  vi: "Tốt hơn mtr: traceroute nhanh và hiện đại với TUI thời gian thực, thống kê mất gói và độ trễ theo từng hop, tra cứu ASN và vị trí địa lý, phát hiện đường ECMP và phân tích nhãn MPLS"
+x:
+  source: https://github.com/lance0/ttl
+  eget: lance0/ttl
+  cargo: ttl
+  brew: ttl
+  yay: ttl-bin
+  apk: ttl
+  nix: nixpkgs#ttl
+rule:
+  /eget:
+    cmd: x eget lance0/ttl
+    reference: https://x-cmd.com/mod/eget
+  /cargo:
+    cmd: cargo install ttl
+    reference: https://crates.io/crates/ttl
+    dsnap: ttl
+  /brew:
+    cmd: brew install ttl
+    reference: https://formulae.brew.sh/formula/ttl
+  arch/yay:
+    cmd: yay -S ttl-bin
+    reference: https://aur.archlinux.org/packages/ttl-bin
+  alpine/apk:
+    cmd: apk add ttl --repository=https://dl-cdn.alpinelinux.org/alpine/edge/testing
+    reference: https://github.com/lance0/ttl/blob/master/docs/INSTALL.md#alpine-linux-edgetesting
+  /nix:
+    cmd: nix profile install nixpkgs#ttl
+    reference: https://github.com/lance0/ttl/blob/master/docs/INSTALL.md#nix--nixos-nixpkgs-unstable
+binlist:
+  - ttl
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: ['tui', 'cli', 'daemon']
+    network:
+      listen: lan
+      connect:
+        localhost: true
+        lan: true
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: 读取配置（主题、显示模式、PeeringDB API key、更新检查开关）、可选的 GeoLite2-City.mmdb 地理库，以及回放/对比用的本地会话 JSON 文件
+          en: Reads the configuration (theme, display mode, PeeringDB API key, update-check switch), the optional GeoLite2-City.mmdb geo database, and local session JSON files for replay and diff
+        sensitive:
+          - ~/.config/ttl/config.toml
+          - ~/Library/Application Support/ttl/config.toml
+      write:
+        desc:
+          cn: 退出时写回配置（含 PeeringDB API key），把 PeeringDB IX 前缀缓存写入 ~/.cache/ttl/，并可把当前会话导出为工作目录下的 JSON 文件
+          en: Writes the configuration back on exit (including the PeeringDB API key), caches PeeringDB IX prefixes under ~/.cache/ttl/, and can export the current session as a JSON file in the working directory
+        sensitive:
+          - ~/.config/ttl/config.toml
+          - ~/Library/Application Support/ttl/config.toml
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 7.7 MB
+          rating: 1
+          desc:
+            cn: 约 7.7 MB（macOS/arm64 发布包解包后）
+            en: ~7.7 MB unpacked from the macOS/arm64 release archive
+        download:
+          estimate: 3.8 MB
+          desc:
+            cn: 约 3.8 MB 下载（macOS/arm64 tar.gz）
+            en: ~3.8 MB download (macOS/arm64 tar.gz)
+        growth:
+          desc:
+            cn: PeeringDB IX 前缀缓存只有几百 KB；GeoLite2-City.mmdb 需自行下载后放入配置目录（约 60 MB）；导出的会话 JSON 每个几 MB
+            en: The PeeringDB IX prefix cache is a few hundred KB; the GeoLite2-City.mmdb has to be downloaded separately into the config directory (~60 MB); exported session JSON files run to a few MB each
+      paths:
+        data:
+          - ~/.cache/ttl/
+        config:
+          - ~/.config/ttl/config.toml
+          - ~/Library/Application Support/ttl/config.toml
+        cache:
+          - ~/.cache/ttl/peeringdb/ix_cache.json
+    memory:
+      idle:
+        estimate: 40 MB
+        desc:
+          cn: 约 40 MB（终端界面与逐跳统计常驻，估算）
+          en: ~40 MB (the terminal UI and per-hop statistics resident, estimated)
+    cpu:
+      workload: ['compute', 'network']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: 低
+          en: Low
+  platform:
+    win: partial
+    linux: full
+    darwin: full

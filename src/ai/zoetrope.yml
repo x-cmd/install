@@ -1,0 +1,109 @@
+lang: Rust
+homepage: https://github.com/furkankly/zoetrope
+license: MIT
+desc:
+  cn: "在终端里把 Claude Code 或 Codex 的会话画成实时流程图：主代理、子代理与每一次工具调用"
+  en: "A terminal UI that turns a Claude Code or Codex session into a live flow graph: the main agent, its subagents, and every tool call"
+  cs: "Terminálové UI, které přemění relaci Claude Code nebo Codexu na živý graf toku – hlavní agent, jeho subagenti a každé volání nástroje"
+  de: "Eine Terminal-UI, die eine Claude-Code- oder Codex-Session in einen Live-Flussgraphen verwandelt: den Hauptagenten, seine Subagenten und jeden Werkzeugaufruf"
+  es: "Una UI de terminal que convierte una sesión de Claude Code o Codex en un grafo de flujo en vivo: el agente principal, sus subagentes y cada llamada a herramientas"
+  fr: "Une interface terminal qui transforme une session Claude Code ou Codex en un graphe de flux en direct : l'agent principal, ses sous-agents et chaque appel d'outil"
+  id: "UI terminal yang mengubah sesi Claude Code atau Codex menjadi graf alur langsung: agen utama, subagennya, dan setiap pemanggilan alat"
+  it: "Una UI da terminale che trasforma una sessione Claude Code o Codex in un grafico di flusso in tempo reale: l'agente principale, i suoi subagenti e ogni chiamata a strumenti"
+  ja: "Claude Code や Codex のセッションをリアルタイムのフローグラフにするターミナル UI。メインエージェント、サブエージェント、各ツール呼び出しを表示します"
+  ko: "Claude Code나 Codex 세션을 실시간 플로우 그래프로 바꾸는 터미널 UI. 메인 에이전트, 서브에이전트, 모든 도구 호출을 보여줍니다"
+  pl: "Terminalowe UI, które zamienia sesję Claude Code lub Codexu w żywy graf przepływu: głównego agenta, jego subagentów i każde wywołanie narzędzia"
+  pt: "Uma UI de terminal que transforma uma sessão do Claude Code ou do Codex em um grafo de fluxo ao vivo: o agente principal, seus subagentes e cada chamada de ferramenta"
+  ro: "O interfață de terminal care transformă o sesiune Claude Code sau Codex într-un graf de flux live: agentul principal, subagenții săi și fiecare apel de instrument"
+  ru: "Терминальный интерфейс, превращающий сессию Claude Code или Codex в живую схему потока: главного агента, его субагентов и каждый вызов инструмента"
+  th: "UI เทอร์มินัลที่เปลี่ยนเซสชันของ Claude Code หรือ Codex ให้เป็นแผนผังการไหลแบบเรียลไทม์ ทั้งเอเจนต์หลัก ซับเอเจนต์ และทุกการเรียกเครื่องมือ"
+  tr: "Bir Claude Code veya Codex oturumunu canlı akış grafiğine dönüştüren terminal arayüzü: ana ajan, alt ajanları ve her araç çağrısı"
+  uk: "Термінальний інтерфейс, що перетворює сесію Claude Code або Codex на живу схему потоку: головного агента, його субагентів і кожен виклик інструмента"
+  vi: "Giao diện terminal biến một phiên Claude Code hoặc Codex thành đồ thị luồng trực tiếp: agent chính, các subagent của nó và mọi lệnh gọi công cụ"
+x:
+  source: https://github.com/furkankly/zoetrope
+  eget: furkankly/zoetrope
+  cargo: zoetrope
+  brew: furkankly/tap/zoetrope
+  yay: zoetrope-bin
+rule:
+  /eget:
+    cmd: x eget furkankly/zoetrope
+    reference: https://x-cmd.com/mod/eget
+  /cargo:
+    cmd: cargo install zoetrope
+    reference: https://crates.io/crates/zoetrope
+    dsnap: zoetrope
+  /brew:
+    cmd: brew install furkankly/tap/zoetrope
+    reference: https://github.com/furkankly/homebrew-tap
+  arch/yay:
+    cmd: yay -S zoetrope-bin
+    reference: https://aur.archlinux.org/packages/zoetrope-bin
+binlist:
+  - zoe
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: ['tui', 'cli']
+    network:
+      listen: none
+      connect:
+        localhost: false
+        lan: false
+        internet: false
+    filesystem:
+      read:
+        desc:
+          cn: "只读地读取 Claude Code 的会话转录（~/.claude/projects/）与 Codex 的会话记录（~/.codex/sessions/），以及当前工作目录"
+          en: "Reads the Claude Code transcripts (~/.claude/projects/) and the Codex session rollouts (~/.codex/sessions/) read-only, along with the current working directory"
+        sensitive:
+          - ~/.claude/projects/
+          - ~/.codex/sessions/
+      write:
+        desc:
+          cn: "不写任何文件，纯只读查看器"
+          en: "Writes no files at all; a purely read-only viewer"
+        sensitive: []
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 3.6 MB
+          rating: 1
+          desc:
+            cn: "约 3.6 MB（macOS/arm64 发布包解包后，含 LICENSE 与 README）"
+            en: "~3.6 MB unpacked from the macOS/arm64 release archive, including the LICENSE and README"
+        download:
+          estimate: 1.4 MB
+          desc:
+            cn: "约 1.4 MB 下载（macOS/arm64 tar.gz）"
+            en: "~1.4 MB download (macOS/arm64 tar.gz)"
+        growth:
+          desc:
+            cn: "占用不随会话增长；转录文件由 Claude Code 与 Codex 自己写入，zoetrope 只读取"
+            en: "Does not grow with the session; the transcripts are written by Claude Code and Codex themselves, and zoetrope only reads them"
+      paths:
+        data: []
+        config: []
+        cache: []
+    memory:
+      idle:
+        estimate: 30 MB
+        desc:
+          cn: "约 30 MB（终端界面与解析后的会话模型常驻，估算）"
+          en: "~30 MB (the terminal UI and the parsed session model resident, estimated)"
+    cpu:
+      workload: ['compute', 'io']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: "低"
+          en: "Low"
+  platform:
+    win: full
+    linux: full
+    darwin: full
