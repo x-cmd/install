@@ -1,0 +1,24 @@
+# Existing MIT Node stdio MCP adapter, not a new SDK or a free-data service.
+# Only the actual provider-maintained macOS Homebrew and Windows Scoop routes
+# are listed; npm registry publication and automatic GitHub-asset discovery
+# are deliberately not assumed for this Node development archive.
+lang: JavaScript
+homepage: https://socialmediascraper.org/
+license: MIT
+desc:
+  cn: SocialMediaScraper stdio MCP：离线搜索、检查与预览社媒数据请求；真实数据执行另行收费且默认关闭
+  en: SocialMediaScraper stdio MCP for offline social-data request search, inspection and preview; real data execution is separately paid and off by default
+x:
+  source: https://github.com/aistudio12/socialmediascraper-mcp-node
+rule:
+  darwin/brew:
+    cmd: brew tap aistudio12/socialmediascraper https://github.com/aistudio12/socialmediascraper-mcp-node.git && brew install aistudio12/socialmediascraper/socialmediascraper-mcp
+    reference: https://github.com/aistudio12/socialmediascraper-mcp-node/blob/main/examples/homebrew/README.md
+  win/scoop:
+    cmd: scoop bucket add socialmediascraper https://github.com/aistudio12/socialmediascraper-mcp-node.git && scoop install socialmediascraper/socialmediascraper-mcp
+    reference: https://github.com/aistudio12/socialmediascraper-mcp-node/blob/main/examples/scoop/README.md
+binlist:
+  - socialmediascraper-mcp
+# No numeric footprint is asserted: Node/runtime/dependency footprint was not
+# measured by the x-cmd team's private profiling harness. Offline tools require
+# no key or network; opt-in execute_request uses the paid provider API.
