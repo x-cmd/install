@@ -1,0 +1,122 @@
+lang: Go
+homepage: https://github.com/foursmith/vl
+license: MIT
+desc:
+  cn: "像 VS Code 一样在终端里读代码、审阅 Git diff、快速改文件"
+  en: "Read code, review Git diffs, and make quick edits right in your terminal, just like in VS Code"
+  cs: "Čtěte kód, revidujte Git diffy a rychle upravujte soubory přímo v terminálu, stejně jako ve VS Code"
+  de: "Code lesen, Git-Diffs prüfen und schnell Dateien bearbeiten – direkt im Terminal, ganz wie in VS Code"
+  es: "Lee código, revisa diffs de Git y haz ediciones rápidas directamente en la terminal, igual que en VS Code"
+  fr: "Lisez du code, examinez les diffs Git et faites des modifications rapides directement dans le terminal, comme dans VS Code"
+  id: "Baca kode, tinjau diff Git, dan lakukan edit cepat langsung di terminal, persis seperti di VS Code"
+  it: "Leggi il codice, rivedi i diff Git e apporta modifiche rapide direttamente nel terminale, proprio come in VS Code"
+  ja: "ターミナル内で VS Code と同じようにコードの閲覧、Git diff のレビュー、素早い編集ができる"
+  ko: "터미널에서 VS Code처럼 코드를 읽고, Git diff를 검토하고, 빠르게 편집하세요"
+  pl: "Czytaj kod, przeglądaj diffy Git i szybko edytuj pliki w terminalu, tak jak w VS Code"
+  pt: "Leia código, revise diffs do Git e faça edições rápidas direto no terminal, igual ao VS Code"
+  ro: "Citește cod, examinează diff-urile Git și fă editări rapide direct în terminal, ca în VS Code"
+  ru: "Читайте код, просматривайте Git-диффы и быстро редактируйте файлы прямо в терминале — как в VS Code"
+  th: "อ่านโค้ด ตรวจดู diff ของ Git และแก้ไขไฟล์อย่างรวดเร็วในเทอร์มินัล เหมือนใน VS Code"
+  tr: "Kodu okuyun, Git diff'lerini inceleyin ve dosyalarda hızlı düzenlemeler yapın — tıpkı VS Code gibi"
+  uk: "Читайте код, переглядайте Git-дифи та швидко редагуйте файли просто в терміналі — як у VS Code"
+  vi: "Đọc mã, xem lại diff Git và chỉnh sửa nhanh ngay trong terminal, giống như VS Code"
+x:
+  source: https://github.com/foursmith/vl
+  eget: foursmith/vl
+  brew: foursmith/tap/vl
+  go: github.com/foursmith/vl/cmd/vl
+  nix: github:foursmith/vl
+rule:
+  /eget:
+    cmd: x eget foursmith/vl
+    reference: https://x-cmd.com/mod/eget
+  /brew:
+    cmd: brew install foursmith/tap/vl
+    reference: https://github.com/foursmith/vl?tab=readme-ov-file#homebrew
+  /nix:
+    cmd: nix profile install github:foursmith/vl
+    reference: https://github.com/foursmith/vl?tab=readme-ov-file#nix
+  /go:
+    cmd: go install github.com/foursmith/vl/cmd/vl@latest
+    reference: https://github.com/foursmith/vl?tab=readme-ov-file#go
+    dsnap: github.com/foursmith/vl/cmd/vl@latest
+  (darwin|linux)/curl:
+    cmd: curl -fsSL https://github.com/foursmith/vl/releases/latest/download/install.sh | sh
+    reference: https://github.com/foursmith/vl?tab=readme-ov-file#macos-and-linux
+  win/powershell:
+    cmd: x pwsh 'Invoke-RestMethod -UseBasicParsing https://github.com/foursmith/vl/releases/latest/download/install.ps1 | Invoke-Expression'
+    reference: https://github.com/foursmith/vl?tab=readme-ov-file#windows-powershell
+binlist:
+  - vl
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: ['tui', 'cli']
+    network:
+      listen: none
+      connect:
+        localhost: false
+        lan: false
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: "读取打开的工作区里的项目文件与 .git 元数据（浏览、搜索、diff 都靠它们），以及 ~/.config/vl/ 下的设置和键位配置"
+          en: "Reads the project files and .git metadata of the opened workspace (browsing, search and diffs all come from them), plus the settings and keybinding configuration under ~/.config/vl/"
+        sensitive: []
+      write:
+        desc:
+          cn: "保存你在编辑器里改动的文件，写回 ~/.config/vl/ 的设置与键位配置，并把最近打开的工作区、撤销历史记到 ~/.local/state/vl/，远程图片与 PR 缓存落到 ~/.cache/vl/"
+          en: "Saves the files you edit, writes the settings and keybinding configuration back under ~/.config/vl/, records recently opened workspaces and undo history in ~/.local/state/vl/, and caches remote images and pull requests under ~/.cache/vl/"
+        sensitive: []
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 10.6 MB
+          rating: 2
+          desc:
+            cn: "约 10.6 MB（macOS/arm64 发布包解包后的 vl 二进制）"
+            en: "~10.6 MB (the vl binary unpacked from the macOS/arm64 release archive)"
+        download:
+          estimate: 4.7 MB
+          desc:
+            cn: "约 4.7 MB 下载（macOS/arm64 tar.gz）"
+            en: "~4.7 MB download (macOS/arm64 tar.gz)"
+        growth:
+          desc:
+            cn: "自身状态很小：最近工作区列表与撤销历史是几十 KB，缓存里只有远程图片和 PR 补丁；真正占空间的是它打开的项目目录"
+            en: "Its own state stays small: the recent-workspace list and undo history are a few tens of KB, and the cache holds only remote images and PR patches; what fills the disk is the project directory it opens"
+      paths:
+        data:
+          - ~/.local/state/vl/
+        config:
+          - ~/.config/vl/vl.config.json
+          - ~/.config/vl/keybindings.json
+        cache:
+          - ~/.cache/vl/
+    memory:
+      idle:
+        estimate: 20 MB
+        desc:
+          cn: "约 20 MB（Go 运行时、终端界面与语法高亮常驻，估算）"
+          en: "~20 MB (the Go runtime, the terminal UI and syntax highlighting resident, estimated)"
+      peak:
+        estimate: 60 MB
+        desc:
+          cn: "约 60 MB（打开大文件并显示缩略图时，估算）"
+          en: "~60 MB (with a large file open and the minimap shown, estimated)"
+    cpu:
+      workload: ['compute', 'io']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: "低"
+          en: "Low"
+  platform:
+    win: full
+    linux: full
+    darwin: full

@@ -1,0 +1,121 @@
+lang: Rust
+homepage: https://github.com/beautifulrem/tdl-next
+license: AGPL-3.0-only
+desc:
+  cn: "快速、可断点续传的 Telegram 下载器、上传器与导出器，兼具命令行界面和全屏 TUI"
+  en: "A fast, resumable Telegram downloader, uploader and exporter with a CLI and a full-screen TUI"
+  cs: "Rychlý stahovač, nahrávač a exportér pro Telegram s možností obnovení, s příkazovou řádkou i celoobrazovým TUI"
+  de: "Ein schneller, fortsetzbarer Telegram-Downloader, -Uploader und -Exporter mit CLI und vollflächigem TUI"
+  es: "Un descargador, uploader y exportador de Telegram rápido y reanudable, con CLI y TUI a pantalla completa"
+  fr: "Un téléchargeur, uploader et exporteur Telegram rapide et reprenable, avec CLI et TUI plein écran"
+  id: "Pengunduh, pengunggah, dan pengekspor Telegram yang cepat dan dapat dilanjutkan, dengan CLI dan TUI layar penuh"
+  it: "Un downloader, uploader ed exporter per Telegram veloce e riprendibile, con CLI e TUI a schermo intero"
+  ja: "高速でレジューム対応な Telegram ダウンローダー・アップローダー・エクスポートツール。CLI とフルスクリーン TUI を搭載"
+  ko: "빠르고 재개 가능한 Telegram 다운로더·업로더·익스포터, CLI와 전체 화면 TUI 지원"
+  pl: "Szybki, wznowialny pobieracz, wysyłacz i eksporter dla Telegrama, z CLI i pełnoekranowym TUI"
+  pt: "Um downloader, uploader e exportador do Telegram rápido e retomável, com CLI e TUI em tela cheia"
+  ro: "Un descărcător, încărcător și exportator Telegram rapid și reluabil, cu CLI și TUI pe ecran complet"
+  ru: "Быстрый инструмент для скачивания, загрузки и экспорта из Telegram с поддержкой возобновления: CLI и полноэкранный TUI"
+  th: "ตัวดาวน์โหลด อัปโหลด และส่งออก Telegram ที่เร็วและทำงานต่อได้ พร้อม CLI และ TUI แบบเต็มหน้าจอ"
+  tr: "Hızlı ve devam ettirilebilir Telegram indirici, yükleyici ve dışa aktarıcı; CLI ve tam ekran TUI ile"
+  uk: "Швидкий інструмент для завантаження, вивантаження та експорту з Telegram із підтримкою продовження: CLI та повноекранний TUI"
+  vi: "Trình tải xuống, tải lên và xuất Telegram nhanh, có thể tiếp tục, kèm CLI và TUI toàn màn hình"
+x:
+  source: https://github.com/beautifulrem/tdl-next
+  eget: beautifulrem/tdl-next
+  npm: tdl-next
+rule:
+  /eget:
+    cmd: x eget beautifulrem/tdl-next
+    reference: https://x-cmd.com/mod/eget
+  (darwin|linux)/curl:
+    cmd: curl -fsSL https://raw.githubusercontent.com/beautifulrem/tdl-next/main/scripts/install.sh | sh
+    reference: https://github.com/beautifulrem/tdl-next?tab=readme-ov-file#install
+  win/powershell:
+    cmd: x pwsh 'irm https://raw.githubusercontent.com/beautifulrem/tdl-next/main/scripts/install.ps1 | iex'
+    reference: https://github.com/beautifulrem/tdl-next?tab=readme-ov-file#install
+  /npm:
+    cmd: npm install -g tdl-next
+    reference: https://www.npmjs.com/package/tdl-next
+    dsnap: tdl-next
+  /cargo:
+    cmd: cargo install --git https://github.com/beautifulrem/tdl-next.git tdl-cli --locked
+    reference: https://github.com/beautifulrem/tdl-next?tab=readme-ov-file#cargo
+binlist:
+  - tdln
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: ['cli', 'tui']
+    network:
+      listen: localhost
+      connect:
+        localhost: true
+        lan: false
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: "读取 ~/.tdl-next 下的状态库、密钥库与备份，以及导入 Telegram Desktop 的 tdata 登录数据（只读）和用户指定的下载/导出目录"
+          en: "Reads the state database, secret store and backups under ~/.tdl-next, imports Telegram Desktop tdata login data (read-only), and accesses the download/export directories the user specifies"
+        sensitive:
+          - ~/.tdl-next/vault.enc
+          - ~/.tdl-next/vault.key
+          - ~/Library/Application Support/Telegram Desktop/tdata
+      write:
+        desc:
+          cn: "写入 ~/.tdl-next 下的 SQLite 状态库、密钥库与备份文件，并在用户指定的目录里落盘下载/上传的媒体和未完成的 .part 分片"
+          en: "Writes the SQLite state database, secret store and backups under ~/.tdl-next, and materializes downloaded/uploaded media plus unfinished .part chunks in the directories the user specifies"
+        sensitive:
+          - ~/.tdl-next/vault.enc
+          - ~/.tdl-next/vault.key
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 17.7 MB
+          rating: 2
+          desc:
+            cn: "约 17.7 MB（macOS/arm64 发布包解包后的 tdln 二进制）"
+            en: "~17.7 MB (the tdln binary unpacked from the macOS/arm64 release archive)"
+        download:
+          estimate: 8.1 MB
+          desc:
+            cn: "约 8.1 MB 下载（macOS/arm64 tar.gz）"
+            en: "~8.1 MB download (macOS/arm64 tar.gz)"
+        growth:
+          desc:
+            cn: "状态库随聊天记录与传输历史增长；未完成的下载会在目标目录留下 .part 分片文件，媒体本身按下载体积占用空间"
+            en: "The state database grows with chat history and transfer records; unfinished downloads leave .part chunk files in the target directory, and the media itself takes space proportional to what is transferred"
+      paths:
+        data:
+          - ~/.tdl-next/
+        config:
+          - ~/.tdl-next/tdln.sqlite
+          - ~/.tdl-next/vault.enc
+        cache: []
+    memory:
+      idle:
+        estimate: 10 MB
+        desc:
+          cn: "约 10 MB（冷启动时进程常驻，估算）"
+          en: "~10 MB (resident on a cold start, estimated)"
+      peak:
+        estimate: 120 MB
+        desc:
+          cn: "约 120 MB（100 MiB 多连接下载时的峰值 RSS，上游基准）"
+          en: "~120 MB (peak RSS during a 100 MiB multi-connection download, per the upstream benchmarks)"
+    cpu:
+      workload: ['network', 'io', 'compute']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: "低"
+          en: "Low"
+  platform:
+    win: full
+    linux: full
+    darwin: full

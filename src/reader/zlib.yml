@@ -1,0 +1,117 @@
+lang: Go
+homepage: https://github.com/heartleo/zlib
+license: MIT
+desc:
+  cn: "Z-Library 的命令行客户端：搜索并下载电子书、查看封面与元数据、推送到 Kindle 或微信读书，另有全屏 TUI 与本地 OPDS 书库服务"
+  en: "A Z-Library CLI for you and your AI agents: search and download e-books, view covers and metadata, send them to Kindle or WeRead, plus a full-screen TUI and a local OPDS catalog server"
+  cs: "CLI nástroj pro Z-Library pro vás i vaše AI agenty: hledejte a stahujte e-knihy, prohlížejte obálky a metadata, posílejte je do Kindle nebo WeRead, plus celoobrazové TUI a místní server OPDS katalogu"
+  de: "Ein Z-Library-CLI für dich und deine KI-Agenten: E-Books suchen und herunterladen, Cover und Metadaten ansehen, an Kindle oder WeRead senden – dazu ein Vollbild-TUI und ein lokaler OPDS-Katalogserver"
+  es: "Una CLI de Z-Library para ti y tus agentes de IA: busca y descarga libros electrónicos, consulta portadas y metadatos, envíalos a Kindle o WeRead, además de una TUI a pantalla completa y un servidor local de catálogo OPDS"
+  fr: "Une CLI Z-Library pour vous et vos agents IA : cherchez et téléchargez des ebooks, consultez couvertures et métadonnées, envoyez-les vers Kindle ou WeRead, plus une TUI plein écran et un serveur de catalogue OPDS local"
+  id: "CLI Z-Library untuk Anda dan agen AI Anda: cari dan unduh e-book, lihat sampul dan metadata, kirim ke Kindle atau WeRead, ditambah TUI layar penuh dan server katalog OPDS lokal"
+  it: "Una CLI per Z-Library per te e per i tuoi agenti AI: cerca e scarica e-book, consulta copertine e metadati, inviali a Kindle o WeRead, più una TUI a schermo intero e un server di catalogo OPDS locale"
+  ja: "あなたと AI エージェントのための Z-Library CLI：電子書籍の検索・ダウンロード、表紙とメタデータの表示、Kindle や WeRead への送信に対応。フルスクリーン TUI とローカルの OPDS カタログサーバーも搭載"
+  ko: "당신과 AI 에이전트를 위한 Z-Library CLI: 전자책 검색·다운로드, 표지와 메타데이터 확인, Kindle·WeRead 전송 지원, 전체 화면 TUI와 로컬 OPDS 카탈로그 서버 포함"
+  pl: "CLI Z-Library dla Ciebie i Twoich agentów AI: wyszukuj i pobieraj e-booki, oglądaj okładki i metadane, wysyłaj je do Kindle lub WeRead, a także pełnoekranowy TUI i lokalny serwer katalogu OPDS"
+  pt: "Uma CLI do Z-Library para você e seus agentes de IA: pesquise e baixe e-books, veja capas e metadados, envie para Kindle ou WeRead, além de uma TUI em tela cheia e um servidor local de catálogo OPDS"
+  ro: "Un CLI Z-Library pentru tine și agenții tăi AI: caută și descarcă cărți electronice, vezi copertele și metadatele, trimite-le către Kindle sau WeRead, plus un TUI pe ecran complet și un server local de catalog OPDS"
+  ru: "CLI для Z-Library — для вас и ваших ИИ-агентов: поиск и загрузка электронных книг, просмотр обложек и метаданных, отправка в Kindle или WeRead, полноэкранный TUI и локальный сервер каталога OPDS"
+  th: "คลิอาร์โค้ม Z-Library สำหรับคุณและเอเจนต์ AI ของคุณ: ค้นหาและดาวน์โหลดหนังสืออิเล็กทรอนิกส์ ดูปกและข้อมูลเมทาดาส่งไปยัง Kindle หรือ WeRead พร้อม TUI แบบเต็มหน้าจอและเซิร์ฟเวอร์แคตตาล็อก OPDS ในเครื่อง"
+  tr: "Z-Library için sizin ve yapay zekâ ajanlarınız için CLI: e-kitap arayın ve indirin, kapaklara ve metadatalara bakın, Kindle'a veya WeRead'a gönderin; ayrıca tam ekran TUI ve yerel OPDS katalog sunucusu"
+  uk: "CLI для Z-Library — для вас і ваших ІІ-агентів: пошук і завантаження електронних книг, перегляд обкладинок і метаданих, надсилання до Kindle або WeRead, повноекранний TUI і локальний сервер каталогу OPDS"
+  vi: "CLI Z-Library cho bạn và các agent AI của bạn: tìm kiếm và tải sách điện tử, xem bìa và siêu dữ liệu, gửi sang Kindle hoặc WeRead, kèm TUI toàn màn hình và máy chủ danh mục OPDS cục bộ"
+x:
+  source: https://github.com/heartleo/zlib
+  eget: heartleo/zlib
+  brew: heartleo/tap/zlib-cli
+  winget: heartleo.zlib
+rule:
+  /eget:
+    cmd: x eget heartleo/zlib
+    reference: https://x-cmd.com/mod/eget
+  /brew:
+    cmd: brew install heartleo/tap/zlib-cli
+    reference: https://github.com/heartleo/zlib?tab=readme-ov-file#install
+  (darwin|linux)/curl:
+    cmd: curl -fsSL https://raw.githubusercontent.com/heartleo/zlib/main/install.sh | sh
+    reference: https://github.com/heartleo/zlib?tab=readme-ov-file#install
+  win/winget:
+    cmd: winget install --id heartleo.zlib --exact
+    reference: https://github.com/heartleo/zlib?tab=readme-ov-file#install
+binlist:
+  - zlib
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: ['cli', 'tui', 'server']
+    network:
+      listen: localhost
+      connect:
+        localhost: true
+        lan: false
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: "读取 ~/.config/zlib/ 下的配置、登录会话与 .env（含 API key、SMTP 密码），以及当前目录的 .env 和用户指定的电子书文件"
+          en: "Reads the configuration, login session and .env (API keys, SMTP password) under ~/.config/zlib/, plus the .env in the working directory and the e-book files the user points at"
+        sensitive:
+          - ~/.config/zlib/.env
+          - ~/.config/zlib/session.json
+          - ./.env
+      write:
+        desc:
+          cn: "写入 ~/.config/zlib/ 下的配置与登录会话，并把下载的电子书写进用户指定的目录（默认当前目录）；按 --rename 请求重命名本地电子书"
+          en: "Writes the configuration and login session under ~/.config/zlib/, and saves downloaded e-books into the directory the user picks (the working directory by default); renames local e-book files when asked with --rename"
+        sensitive:
+          - ~/.config/zlib/session.json
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 17.5 MB
+          rating: 2
+          desc:
+            cn: "约 17.5 MB（macOS/arm64 发布包解包后的 zlib 二进制）"
+            en: "~17.5 MB (the zlib binary unpacked from the macOS/arm64 release archive)"
+        download:
+          estimate: 6.1 MB
+          desc:
+            cn: "约 6.1 MB 下载（macOS/arm64 tar.gz）"
+            en: "~6.1 MB download (macOS/arm64 tar.gz)"
+        growth:
+          desc:
+            cn: "配置与会话只有几十 KB；下载的电子书按体积占用空间，保存在用户指定的目录里"
+            en: "The configuration and session take a few tens of KB; the downloaded e-books take space proportional to their size, in the directory the user picks"
+      paths:
+        data: []
+        config:
+          - ~/.config/zlib/config.json
+          - ~/.config/zlib/.env
+          - ~/.config/zlib/session.json
+        cache: []
+    memory:
+      idle:
+        estimate: 20 MB
+        desc:
+          cn: "约 20 MB（Go 运行时与终端界面常驻，估算）"
+          en: "~20 MB (the Go runtime and the terminal UI resident, estimated)"
+      peak:
+        estimate: 50 MB
+        desc:
+          cn: "约 50 MB（搜索结果列表与封面渲染时的估算）"
+          en: "~50 MB (with a long result list and cover rendering, estimated)"
+    cpu:
+      workload: ['network', 'io', 'compute']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: "低"
+          en: "Low"
+  platform:
+    win: full
+    linux: full
+    darwin: full
