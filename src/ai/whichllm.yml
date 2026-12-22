@@ -14,6 +14,8 @@ desc:
   ko: 벤치마크와 시스템 사양에 따라 HuggingFace 모델을 순위 매겨 하드웨어에서 실행되는 최적의 로컬 LLM을 찾아줍니다.
   pl: Znajdź najlepszy lokalny LLM działający na Twoim sprzęcie, rankingując modele HuggingFace na podstawie benchmarków i specyfikacji systemu.
   pt: Encontre o melhor LLM local que roda no seu hardware classificando os modelos do HuggingFace com base em benchmarks e especificações do sistema.
+  pt-br: Encontre o melhor LLM local que roda no seu hardware classificando os modelos do HuggingFace com base em benchmarks e especificações do sistema.
+  pt-pt: Encontra o melhor LLM local que corre no teu hardware, classificando os modelos do HuggingFace com base em benchmarks e nas especificações do sistema.
   ro: Găsiți cel mai bun LLM local care rulează pe hardware-ul dumneavoastră, clasând modelele HuggingFace după benchmark-uri și specificațiile sistemului.
   ru: Найдите лучшую локальную LLM, работающую на вашем оборудовании, по рейтингу моделей HuggingFace на основе бенчмарков и характеристик системы.
   th: ค้นหา LLM ในเครื่องที่ดีที่สุดซึ่งทำงานบนฮาร์ดแวร์ของคุณ โดยจัดอันดับโมเดล HuggingFace ตามเกณฑ์มาตรฐานและสเปกของระบบ

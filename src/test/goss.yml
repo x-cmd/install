@@ -14,6 +14,8 @@ desc:
   ko: Goss는 서버 구성을 검증하기 위한 YAML 기반 도구로 serverspec의 대안입니다. 현재 시스템 상태에서 테스트를 생성할 수 있어 테스트 작성이 쉬워집니다
   pl: Goss to narzędzie oparte na YAML, alternatywa dla serverspec, służące do weryfikacji konfiguracji serwera. Ułatwia pisanie testów, umożliwiając użytkownikowi generowanie testów z bieżącego stanu systemu
   pt: Goss é uma ferramenta baseada em YAML, alternativa ao serverspec, para validar a configuração de um servidor. Facilita a escrita de testes ao permitir que o usuário gere testes a partir do estado atual do sistema
+  pt-br: Goss é uma ferramenta baseada em YAML, alternativa ao serverspec, para validar a configuração de um servidor. Facilita a escrita de testes ao permitir que o usuário gere testes a partir do estado atual do sistema
+  pt-pt: Goss é uma ferramenta baseada em YAML, alternativa ao serverspec, para validar a configuração de um servidor. Facilita a escrita de testes ao permitir que o utilizador gere testes a partir do estado atual do sistema
   ro: Goss este un instrument bazat pe YAML, alternativă la serverspec, pentru validarea configurației unui server. Facilitează scrierea testelor permițând utilizatorului să genereze teste din starea curentă a sistemului
   ru: Goss — инструмент на основе YAML, альтернатива serverspec, для проверки конфигурации сервера. Он упрощает написание тестов, позволяя пользователю генерировать тесты из текущего состояния системы
   th: Goss เป็นเครื่องมือที่ใช้ YAML ซึ่งเป็นทางเลือกแทน serverspec สำหรับตรวจสอบการตั้งค่าเซิร์ฟเวอร์ ช่วยให้เขียนเทสต์ง่ายขึ้น เพราะผู้ใช้สามารถสร้างเทสต์จากสถานะปัจจุบันของระบบได้

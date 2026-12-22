@@ -14,6 +14,8 @@ desc:
   ko: chardetng로 텍스트 파일 인코딩 감지 — BOM 인식 단일 바이너리 Rust CLI로 인코딩, 신뢰도, 경로를 출력합니다
   pl: Wykrywanie kodowania plików tekstowych za pomocą chardetng — jednoplikowe CLI w Rust z obsługą BOM; wypisuje kodowanie, pewność i ścieżkę
   pt: Detecta a codificação de arquivos de texto via chardetng — CLI em Rust de binário único, com suporte a BOM; imprime codificação, confiança e caminho
+  pt-br: Detecta a codificação de arquivos de texto via chardetng — CLI em Rust de binário único, com suporte a BOM; imprime codificação, confiança e caminho
+  pt-pt: Deteta a codificação de ficheiros de texto via chardetng — CLI em Rust de binário único, com suporte a BOM; apresenta codificação, confiança e caminho
   ro: Detectează codificarea fișierelor de text prin chardetng — CLI Rust într-un singur binar, con suport BOM; afișează codificarea, încrederea și calea
   ru: Определение кодировки текстовых файлов с помощью chardetng — единый Rust CLI с поддержкой BOM; выводит кодировку, уверенность и путь
   th: ตรวจจับการเข้ารหัสไฟล์ข้อความผ่าน chardetng — CLI แบบ Rust ไฟล์ไบนารีเดียวที่รองรับ BOM; แสดงการเข้ารหัส ความมั่นใจ และพาธ

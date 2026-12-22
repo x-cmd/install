@@ -14,6 +14,8 @@ desc:
   ko: Argo Rollouts는 Kubernetes 컨트롤러이자 CRD 모음으로, blue-green, canary, canary 분석, 실험, 점진적 배포와 같은 고급 배포 기능을 Kubernetes에 제공합니다
   pl: Argo Rollouts to kontroler Kubernetes i zestaw CRD, które zapewniają zaawansowane możliwości wdrażania, takie jak blue-green, canary, analiza canary, eksperymentowanie i stopniowe dostarczanie w Kubernetes
   pt: Argo Rollouts é um controlador do Kubernetes e um conjunto de CRDs que fornecem capacidades avançadas de implantação, como blue-green, canary, análise de canary, experimentação e entrega progressiva ao Kubernetes
+  pt-br: Argo Rollouts é um controlador do Kubernetes e um conjunto de CRDs que fornecem capacidades avançadas de implantação, como blue-green, canary, análise de canary, experimentação e entrega progressiva ao Kubernetes
+  pt-pt: Argo Rollouts é um controlador Kubernetes e um conjunto de CRDs que fornecem capacidades avançadas de implementação, como blue-green, canary, análise de canary, experimentação e entrega progressiva ao Kubernetes
   ro: Argo Rollouts este un controler Kubernetes și o mulțime de CRD-uri care oferă Kubernetes capability-uri avansate de implementare, precum blue-green, canary, analiza canary, experimentare și livrare progresivă
   ru: Argo Rollouts — это контроллер Kubernetes и набор CRD, предоставляющих Kubernetes расширенные возможности развёртывания, такие как blue-green, canary, анализ canary, эксперименты и прогрессивная доставка
   th: Argo Rollouts คือคอนโทรลเลอร์ Kubernetes และชุดของ CRD ที่มอบความสามารถในการดีพลอยที่ขั้นสูง เช่น blue-green, canary, การวิเคราะห์ canary, การทดลอง และ progressive delivery ให้กับ Kubernetes

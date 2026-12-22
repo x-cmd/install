@@ -14,6 +14,8 @@ desc:
   ko: systeroid는 procfs를 사용하여 구현되며, procfs는 부팅 시 일반적으로 /proc라는 마운트 포인트에 매핑되는 가상 파일 시스템입니다
   pl: systeroid zaimplementowano przy użyciu procfs, czyli wirtualnego systemu plików, który przy starcie jest zwykle mapowany na punkt montowania o nazwie /proc
   pt: systeroid é implementado usando procfs, o sistema de arquivos virtual que normalmente é mapeado em um ponto de montagem chamado /proc na inicialização
+  pt-br: systeroid é implementado usando procfs, o sistema de arquivos virtual que normalmente é mapeado em um ponto de montagem chamado /proc na inicialização
+  pt-pt: systeroid é implementado usando o procfs, o sistema de ficheiros virtual que normalmente é montado num ponto de montagem chamado /proc no arranque
   ro: systeroid este implementat folosind procfs, sistemul de fișiere virtual montat de obicei la pornire într-un punct de montare numit /proc
   ru: systeroid реализован с использованием procfs — виртуальной файловой системы, которая при загрузке обычно монтируется в точку /proc
   th: systeroid ถูกพัฒนาโดยใช้ procfs ซึ่งเป็นระบบไฟล์เสมือนที่มักถูกแมปไปยังจุดติดตั้งชื่อ /proc ในเวลาบูต

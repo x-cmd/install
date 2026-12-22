@@ -13,6 +13,8 @@ desc:
   ko: musl은 Linux 시스템 호출 API 위에 구축된 C 표준 라이브러리 구현으로, 기본 언어 표준, POSIX, 널리 합의된 확장에서 정의된 인터페이스를 포함합니다
   pl: musl to implementacja biblioteki standardowej C zbudowana na API wywołań systemowych Linuksa, obejmująca interfejsy zdefiniowane w podstawowym standardzie języka, POSIX i powszechnie uznanych rozszerzeniach
   pt: musl é uma implementação da biblioteca padrão C construída sobre a API de chamadas de sistema do Linux, incluindo as interfaces definidas no padrão da linguagem base, POSIX e nas extensões amplamente acordadas
+  pt-br: musl é uma implementação da biblioteca padrão C construída sobre a API de chamadas de sistema do Linux, incluindo as interfaces definidas no padrão da linguagem base, POSIX e nas extensões amplamente acordadas
+  pt-pt: musl é uma implementação da biblioteca padrão C construída sobre a API de chamadas de sistema do Linux, incluindo as interfaces definidas no padrão da linguagem base, no POSIX e nas extensões amplamente aceites
   ro: musl este o implementare a bibliotecii standard C construită peste API-ul apelurilor de sistem Linux, incluzând interfețele definite în standardul limbajului de bază, POSIX și extensiile acceptate pe scară largă
   ru: musl — реализация стандартной библиотеки C поверх системного вызова API Linux, включающая интерфейсы, определённые в базовом стандарте языка, POSIX и общепринятых расширениях
   th: musl คือการทำงานของไลบรารีมาตรฐาน C ที่สร้างบน API การเรียกระบบของ Linux รวมถึงอินเทอร์เฟซที่กำหนดไว้ในมาตรฐานภาษาพื้นฐาน POSIX และส่วนขยายที่ได้รับการยอมรับอย่างกว้างขวาง

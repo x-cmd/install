@@ -14,6 +14,8 @@ desc:
   ko: 캐시와 로그를 스캔하고 크기와 경로를 표시하며, 휴지통으로 옮기기 전에 삭제할 항목을 선택할 수 있는 macOS용 정리 TUI.
   pl: TUI do czyszczenia macOS, który skanuje pamięć podręczną i logi, pokazuje rozmiary oraz ścieżki i pozwala wybrać elementy do usunięcia przed przeniesieniem do Kosza.
   pt: TUI de limpeza do macOS que verifica caches/registros, mostra tamanhos/caminhos e permite selecionar o que excluir antes da Lixeira.
+  pt-br: TUI de limpeza do macOS que verifica caches/registros, mostra tamanhos/caminhos e permite selecionar o que excluir antes da Lixeira.
+  pt-pt: TUI de limpeza do macOS que analisa caches/registos, mostra tamanhos/caminhos e permite selecionar o que eliminar antes do Lixo.
   ro: TUI de curățare pentru macOS care scanează cache/jurnalele, afișează dimensiuni/drumuri și vă permite să alegeți ce să ștergeți înainte de Coș.
   ru: TUI-очиститель для macOS, который сканирует кэш и журналы, показывает размеры и пути и позволяет выбрать, что удалить перед перемещением в Корзину.
   th: TUI ตัวทำความสะอาด macOS ที่สแกนแคช/บันทึก แสดงขนาด/เส้นทาง และให้เลือกสิ่งที่จะลบก่อนส่งถังขยะ

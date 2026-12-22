@@ -14,6 +14,8 @@ desc:
   ko: Pluto는 사용자가 코드 저장소와 Helm 릴리스에서 사용 중단된 Kubernetes apiVersion을 찾는 데 도움을 주는 유틸리티입니다
   pl: Pluto to narzędzie pomagające użytkownikom znajdować przestarzałe apiVersion Kubernetes w ich repozytoriach kodu i wydaniach Helm
   pt: O Pluto é um utilitário que ajuda os usuários a encontrar apiVersions obsoletas do Kubernetes em seus repositórios de código e em seus releases do Helm
+  pt-br: O Pluto é um utilitário que ajuda os usuários a encontrar apiVersions obsoletas do Kubernetes em seus repositórios de código e em seus releases do Helm
+  pt-pt: O Pluto é um utilitário que ajuda os utilizadores a encontrar apiVersions obsoletas do Kubernetes nos seus repositórios de código e nos seus releases do Helm
   ro: Pluto este un utilitar care ajută utilizatorii să găsească apiVersions Kubernetes învechite în depozitele lor de cod și în release-urile Helm
   ru: Pluto — это утилита, помогающая пользователям находить устаревшие apiVersion Kubernetes в репозиториях кода и в релизах Helm
   th: Pluto คือเครื่องมือช่วยให้ผู้ใช้ค้นหา apiVersion ของ Kubernetes ที่ล้าสมัยในที่เก็บโค้ดและรุ่นที่ปล่อยของ Helm

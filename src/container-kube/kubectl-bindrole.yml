@@ -14,6 +14,8 @@ desc:
   ko: 지정된 주체(ServiceAccount, User, Group)의 RBAC 역할을 요약합니다
   pl: Podsumuj role RBAC dla wskazanego podmiotu (ServiceAccount, użytkownik i grupa)
   pt: Resumir as funções RBAC para o sujeito especificado (ServiceAccount, utilizador e grupo)
+  pt-br: Resumir as funções RBAC para o sujeito especificado (ServiceAccount, usuário e grupo)
+  pt-pt: Resumir as roles RBAC do sujeito especificado (ServiceAccount, utilizador e grupo)
   ro: Rezuma rolurile RBAC pentru subiectul specificat (ServiceAccount, utilizator și grup)
   ru: Сводка ролей RBAC для указанного субъекта (ServiceAccount, пользователь и группа)
   th: สรุปบทบาท RBAC สำหรับ subject ที่ระบุ (ServiceAccount, User และ Group)

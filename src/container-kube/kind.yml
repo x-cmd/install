@@ -14,6 +14,8 @@ desc:
   ko: kind는 Docker 컨테이너 "노드"를 사용하여 로컬 Kubernetes 클러스터를 실행하는 도구입니다
   pl: kind to narzędzie do uruchamiania lokalnych klastrów Kubernetes przy użyciu kontenerowych "węzłów" Dockera
   pt: kind é uma ferramenta para executar clusters locais do Kubernetes usando "nós" de contêiner do Docker
+  pt-br: kind é uma ferramenta para executar clusters locais do Kubernetes usando "nós" de contêiner do Docker
+  pt-pt: kind é uma ferramenta para executar clusters Kubernetes locais usando "nós" em contentores Docker
   ro: kind este un instrument pentru rularea clusterelor locale Kubernetes folosind "noduri" de container Docker
   ru: kind — это инструмент для запуска локальных кластеров Kubernetes с использованием контейнерных «узлов» Docker
   th: kind คือเครื่องมือสำหรับรันคลัสเตอร์ Kubernetes ในเครื่องโดยใช้ "โหนด" คอนเทนเนอร์ของ Docker

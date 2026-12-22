@@ -14,6 +14,8 @@ desc:
   ko: Gatekeeper는 CNCF가 graduated project로 관리하는 클라우드 네이티브 환경용 정책 엔진 Open Policy Agent가 실행하는 CRD 기반 정책을 강제하는 검증 및 변조 webhook입니다
   pl: Gatekeeper to webhook walidujący i mutujący, który egzekwuje polityki oparte na CRD, wykonywane przez Open Policy Agent, silnik polityk dla środowisk cloud native, hostowany przez CNCF jako projekt graduated
   pt: O Gatekeeper é um webhook de validação e mutação que aplica políticas baseadas em CRD executadas pelo Open Policy Agent, um mecanismo de políticas para ambientes cloud native hospedado pela CNCF como projeto graduado
+  pt-br: O Gatekeeper é um webhook de validação e mutação que aplica políticas baseadas em CRD executadas pelo Open Policy Agent, um mecanismo de políticas para ambientes cloud native hospedado pela CNCF como projeto graduado
+  pt-pt: O Gatekeeper é um webhook de validação e mutação que aplica políticas baseadas em CRD executadas pelo Open Policy Agent, um motor de políticas para ambientes cloud native alojado pela CNCF como projeto graduado
   ro: Gatekeeper este un webhook de validare și mutare care impune politici bazate pe CRD, executate de Open Policy Agent, un motor de politici pentru medii cloud-native găzduit de CNCF ca proiect absolvent
   ru: Gatekeeper — это валидирующий и мутирующий webhook, обеспечивающий выполнение политик на основе CRD, которые применяет Open Policy Agent — движок политик для облачных нативных сред, размещаемый CNCF как graduated-проект
   th: Gatekeeper เป็น webhook สำหรับตรวจสอบและปรับแต่งที่บังคับใช้นโยบายที่อิง CRD ซึ่งดำเนินการโดย Open Policy Agent ซึ่งเป็นกลไกนโยบายสำหรับสภาพแวดล้อม cloud native ที่ CNCF ดูแลในฐานะโครงการ graduated

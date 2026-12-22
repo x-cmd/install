@@ -14,6 +14,8 @@ desc:
   ko: CoreDNS는 Go로 작성된 DNS 서버/포워더로, 플러그인을 체인 방식으로 연결합니다. 각 플러그인은 (DNS) 기능을 수행합니다
   pl: CoreDNS to serwer/forwarder DNS napisany w Go, który łączy wtyczki. Każda wtyczka pełni jedną funkcję (DNS).
   pt: CoreDNS é um servidor/forwarder DNS escrito em Go que encadeia plugins. Cada plugin executa uma função (DNS).
+  pt-br: CoreDNS é um servidor/forwarder DNS escrito em Go que encadeia plugins. Cada plugin executa uma função (DNS).
+  pt-pt: CoreDNS é um servidor/forwarder DNS escrito em Go que encadeia plugins. Cada plugin executa uma função (DNS).
   ro: CoreDNS este un server/forwarder DNS scris în Go, care leagă plugin-uri. Fiecare plugin îndeplinește o funcție (DNS).
   ru: CoreDNS — DNS-сервер/форвардер, написанный на Go, который связывает плагины в цепочку. Каждый плагин выполняет одну (DNS) функцию.
   th: CoreDNS คือเซิร์ฟเวอร์/forwarder DNS ที่เขียนด้วย Go และเชื่อมต่อปลั๊กอินแบบสายโซ่ โดยแต่ละปลั๊กอินทำหน้าที่ (DNS) หนึ่งอย่าง

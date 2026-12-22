@@ -14,6 +14,8 @@ desc:
   ko: DockBridge는 Go 기반 클라이언트-서버 시스템으로 Docker 컨테이너를 위한 Hetzner Cloud 서버를 프로비저닝하며, 노트북 잠금 감지와 keep-alive 기능을 제공합니다
   pl: DockBridge to system klient-serwer oparty na Go, który udostępnia serwery Hetzner Cloud dla kontenerów Docker, z wykrywaniem blokady laptopa i funkcjami keep-alive.
   pt: O DockBridge é um sistema cliente-servidor baseado em Go que provisiona servidores Hetzner Cloud para contêineres Docker, com detecção de bloqueio do notebook e recursos de keep-alive.
+  pt-br: O DockBridge é um sistema cliente-servidor baseado em Go que provisiona servidores Hetzner Cloud para contêineres Docker, com detecção de bloqueio do notebook e recursos de keep-alive.
+  pt-pt: O DockBridge é um sistema cliente-servidor baseado em Go que aprovisiona servidores Hetzner Cloud para contentores Docker, com deteção de bloqueio do portátil e funcionalidades de keep-alive.
   ro: DockBridge este un sistem client-server bazat pe Go care furnizează servere Hetzner Cloud pentru containere Docker, cu detectarea blocării laptopului și funcții de keep-alive.
   ru: DockBridge — клиент-серверная система на Go, которая подготавливает серверы Hetzner Cloud для контейнеров Docker, с обнаружением блокировки ноутбука и функциями keep-alive.
   th: DockBridge คือระบบไคลเอนต์-เซิร์ฟเวอร์ที่เขียนด้วย Go ซึ่งจัดเตรียมเซิร์ฟเวอร์ Hetzner Cloud สำหรับคอนเทนเนอร์ Docker พร้อมคุณสมบัติตรวจจับการล็อกแล็ปท็อปและ keep-alive

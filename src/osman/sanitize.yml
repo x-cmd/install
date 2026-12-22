@@ -14,6 +14,8 @@ desc:
   ko: 특정 화이트리스트에 따라 디렉터리를 정리하는 Rust로 작성된 간단한 명령줄 도구
   pl: Proste narzędzie wiersza poleceń napisane w Rust do oczyszczania katalogu według określonej białej listy
   pt: Simples ferramenta de linha de comando escrita em Rust para sanitizar um diretório conforme uma lista branca específica
+  pt-br: Simples ferramenta de linha de comando escrita em Rust para sanitizar um diretório conforme uma lista branca específica
+  pt-pt: Ferramenta de linha de comandos simples, escrita em Rust, para limpar um diretório de acordo com uma lista branca específica
   ro: Instrument simplu de linie de comandă scris în Rust pentru sanitizarea unui director conform unei liste albe specifice
   ru: Простой инструмент командной строки на Rust для очистки каталога по заданному белому списку
   th: เครื่องมือบรรทัดคำสั่งอย่างง่ายที่เขียนด้วย Rust เพื่อทำความสะอาดไดเรกทอรีตามรายการที่อนุญาต

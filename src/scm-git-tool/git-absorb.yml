@@ -14,6 +14,8 @@ desc:
   ko: git absorb는 안전하게 수정할 수 있는 커밋과 각 커밋에 속하는 스테이징된 변경을 자동으로 식별한 뒤 fixup 커밋을 작성합니다
   pl: git absorb automatycznie wykrywa, które commity można bezpiecznie modyfikować i które zmiany w indeksie należą do każdego z nich, a następnie tworzy commity fixup
   pt: git absorb identifica automaticamente quais commits podem ser modificados com segurança e quais alterações preparadas pertencem a cada um deles, e então escreve os commits de correção
+  pt-br: git absorb identifica automaticamente quais commits podem ser modificados com segurança e quais alterações preparadas pertencem a cada um deles, e então escreve os commits de correção
+  pt-pt: git absorb identifica automaticamente quais os commits que podem ser modificados com segurança e quais as alterações preparadas que pertencem a cada um deles, escrevendo depois os commits de correção
   ro: git absorb identifică automat care commituri pot fi modificate în siguranță și care modificări în staging aparțin fiecăruia dintre ele, apoi scrie commiturile de corectare
   ru: git absorb автоматически определяет, какие коммиты безопасно изменять, и какие проиндексированные изменения относятся к каждому из них, а затем создаёт fixup-коммиты
   th: git absorb จะระบุอัตโนมัติว่าคอมมิตใดแก้ไขได้อย่างปลอดภัย และการเปลี่ยนแปลงที่ staged ของแต่ละคอมมิตเป็นของใด จากนั้นจะเขียน commit fixup

@@ -14,6 +14,8 @@ desc:
   ko: copa는 Go로 작성되고 buildkit을 기반으로 한 CLI 도구로, Trivy 같은 인기 도구의 취약점 스캔 결과를 바탕으로 컨테이너 이미지를 직접 패치할 수 있습니다
   pl: copa to narzędzie CLI napisane w Go, oparte na buildkit, pozwalające bezpośrednio łatać obrazy kontenerów na podstawie wyników skanowania podatności narzędzi takich jak Trivy
   pt: copa é uma ferramenta CLI escrita em Go e baseada no buildkit que permite corrigir diretamente imagens de contêiner com base nos resultados de varredura de vulnerabilidades de ferramentas como o Trivy
+  pt-br: copa é uma ferramenta CLI escrita em Go e baseada no buildkit que permite corrigir diretamente imagens de contêiner com base nos resultados de varredura de vulnerabilidades de ferramentas como o Trivy
+  pt-pt: copa é uma ferramenta CLI escrita em Go e baseada no buildkit que permite corrigir diretamente imagens de contentor com base nos resultados da análise de vulnerabilidades de ferramentas como o Trivy
   ro: copa este un instrument CLI scris în Go, bazat pe buildkit, care permite patchingul direct al imaginilor de container pe baza rezultatelor scanării de vulnerabilități ale unor instrumente precum Trivy
   ru: copa — CLI-инструмент, написанный на Go и основанный на buildkit, который позволяет напрямую патчить образы контейнеров по результатам сканирования уязвимостей такими инструментами, как Trivy
   th: copa คือเครื่องมือ CLI ที่เขียนด้วย Go และอิงบน buildkit สามารถแพตช์อิมเมจคอนเทนเนอร์ได้โดยตรงจากผลการสแกนช่องโหว่จากเครื่องมือยอดนิยมอย่าง Trivy
