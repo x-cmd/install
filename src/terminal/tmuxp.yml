@@ -2,8 +2,8 @@ lang: Python
 homepage: https://github.com/tmux-python/tmuxp
 license: MIT
 desc:
-  cn: ession manager for tmux, which allows users to save and load tmux sessions through simple configuration files
-  en: tmux 的 Session Manager，允许用户通过简单的配置文件保存和加载 tmux 会话
+  cn: tmux 的 Session Manager，允许用户通过简单的配置文件保存和加载 tmux 会话
+  en: Session manager for tmux, which allows users to save and load tmux sessions through simple configuration files
   cs: Správce relací pro tmux, který uživatelům umožňuje ukládat a načítat relace tmux pomocí jednoduchých konfiguračních souborů
   de: Session-Manager für tmux, mit dem Benutzer tmux-Sessions über einfache Konfigurationsdateien speichern und laden können
   es: Gestor de sesiones para tmux, que permite a los usuarios guardar y cargar sesiones de tmux mediante simples archivos de configuración

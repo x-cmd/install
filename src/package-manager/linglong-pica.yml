@@ -3,7 +3,7 @@ homepage: https://github.com/linuxdeepin/linglong-pica
 license: LGPL-3.0
 desc:
   cn: 提供 deb 包转换为玲珑包的能力，生成构建玲珑应用需要的 linglong.yaml 文件，并依赖 ll-builder 来实现应用构建和导出。
-  en: Provide the ability to convert the DEB package to the exquisite package, generate the linglong.yaml file required to build the exquisite application, and rely on LL-Builder to achieve application construction and export.
+  en: Converts DEB packages to Linglong packages, generates the linglong.yaml file required to build Linglong applications, and relies on ll-builder to build and export them.
   cs: Poskytuje schopnost převodu DEB balíčku na balíček linglong, generuje soubor linglong.yaml potřebný k sestavení aplikace linglong a spoléhá na LL-Builder pro sestavení a export aplikace.
   de: Bietet die Fähigkeit, das DEB-Paket in das Linglong-Paket umzuwandeln, erzeugt die zum Bauen der Linglong-Anwendung benötigte Datei linglong.yaml und stützt sich für den Bau und Export der Anwendung auf LL-Builder.
   es: Ofrece la capacidad de convertir el paquete DEB en paquete linglong, genera el archivo linglong.yaml necesario para compilar la aplicación linglong y se apoya en LL-Builder para la construcción y exportación de la aplicación.

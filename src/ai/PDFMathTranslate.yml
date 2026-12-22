@@ -3,7 +3,7 @@ homepage: https://github.com/PDFMathTranslate/PDFMathTranslate
 license: agpl-3.0
 desc:
   cn: 保留排版的 PDF 科学论文双语翻译（EMNLP 2025 Demo），支持 Google/DeepL/Ollama/OpenAI 等，提供 CLI/GUI/MCP/Docker/Zotero
-  en: '[EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero'
+  en: PDF scientific paper translation with preserved formatting (EMNLP 2025 Demo). AI-based bilingual translation of full PDF documents, supporting Google/DeepL/Ollama/OpenAI and other services, with CLI/GUI/MCP/Docker/Zotero
   cs: "[Ukázka EMNLP 2025] Překlad vědeckých článků ve formátu PDF se zachovaným formátováním - AI-podporovaný plný překlad dokumentů PDF se zachovaným formátováním, podporuje služby Google/DeepL/Ollama/OpenAI a nabízí CLI/GUI/MCP/Docker/Zotero"
   de: "[EMNLP 2025 Demo] Übersetzung wissenschaftlicher PDF-Publikationen mit erhaltenem Layout - KI-gestützte Übersetzung vollständiger PDF-Dokumente unter Erhalt des Layouts, unterstützt Google/DeepL/Ollama/OpenAI und bietet CLI/GUI/MCP/Docker/Zotero"
   es: "[Demo EMNLP 2025] Traducción de artículos científicos en PDF con formato preservado - traducción completa de documentos PDF con formato preservado basada en IA, compatible con Google/DeepL/Ollama/OpenAI y ofrece CLI/GUI/MCP/Docker/Zotero"

@@ -1,26 +1,26 @@
 lang: swift
 homepage: https://github.com/mxcl/Workbench
 desc:
-  cn: Workbench 是一个可视化的数据库建模、管理和排队工具
-  en: Workbench is a visual database modeling, administration and queuing tool
-  cs: Workbench je vizuální nástroj pro modelování databází, administraci a řízení front
-  de: Workbench ist ein visuelles Werkzeug für Datenbankmodellierung, -verwaltung und Warteschlangen
-  es: Workbench es una herramienta visual de modelado de bases de datos, administración y gestión de colas
-  fr: Workbench est un outil visuel de modélisation de bases de données, d'administration et de gestion de files d'attente
-  id: Workbench adalah alat visual untuk pemodelan basis data, administrasi, dan antrean
-  it: Workbench è uno strumento visuale per la modellazione di database, l'amministrazione e la gestione delle code
-  ja: Workbench はデータベースのモデリング、管理、キュー管理のためのビジュアルツールです
-  ko: Workbench는 데이터베이스 모델링, 관리 및 대기열 처리를 위한 시각적 도구입니다
-  pl: Workbench to wizualne narzędzie do modelowania baz danych, administracji i kolejkowania
-  pt: Workbench é uma ferramenta visual de modelagem de banco de dados, administração e gerenciamento de filas
-  pt-br: Workbench é uma ferramenta visual de modelagem de banco de dados, administração e gerenciamento de filas
-  pt-pt: Workbench é uma ferramenta visual de modelação de bases de dados, administração e gestão de filas
-  ro: Workbench este un instrument vizual pentru modelarea bazelor de date, administrare și gestionarea cozilor
-  ru: Workbench — визуальный инструмент для моделирования баз данных, администрирования и управления очередями
-  th: Workbench เป็นเครื่องมือภาพสำหรับการสร้างแบบจำลองฐานข้อมูล การดูแลระบบ และการจัดคิว
-  tr: Workbench, veritabanı modelleme, yönetim ve kuyruk işlemleri için görsel bir araçtır
-  uk: Workbench — візуальний інструмент для моделювання баз даних, адміністрування та керування чергами
-  vi: Workbench là công cụ trực quan để mô hình hóa cơ sở dữ liệu, quản trị và quản lý hàng đợi
+  cn: Workbench 是一个可视化的数据库建模、管理和查询工具
+  en: Workbench is a visual database modeling, administration and querying tool
+  cs: Workbench je vizuální nástroj pro modelování databází, administraci a dotazování
+  de: Workbench ist ein visuelles Werkzeug für Datenbankmodellierung, -verwaltung und -abfragen
+  es: Workbench es una herramienta visual de modelado de bases de datos, administración y consultas
+  fr: Workbench est un outil visuel de modélisation de bases de données, d'administration et d'exécution de requêtes
+  id: Workbench adalah alat visual untuk pemodelan basis data, administrasi, dan kueri
+  it: Workbench è uno strumento visuale per la modellazione di database, l'amministrazione e l'esecuzione di query
+  ja: Workbench はデータベースのモデリング、管理、クエリ実行のためのビジュアルツールです
+  ko: Workbench는 데이터베이스 모델링, 관리 및 쿼리 실행을 위한 시각적 도구입니다
+  pl: Workbench to wizualne narzędzie do modelowania baz danych, administracji i wykonywania zapytań
+  pt: Workbench é uma ferramenta visual de modelagem de banco de dados, administração e execução de consultas
+  pt-br: Workbench é uma ferramenta visual de modelagem de banco de dados, administração e execução de consultas
+  pt-pt: Workbench é uma ferramenta visual de modelação de bases de dados, administração e execução de consultas
+  ro: Workbench este un instrument vizual pentru modelarea bazelor de date, administrare și interogare
+  ru: Workbench — визуальный инструмент для моделирования баз данных, администрирования и выполнения запросов
+  th: Workbench เป็นเครื่องมือภาพสำหรับการสร้างแบบจำลองฐานข้อมูล การดูแลระบบ และการสืบค้นข้อมูล
+  tr: Workbench, veritabanı modelleme, yönetim ve sorgulama işlemleri için görsel bir araçtır
+  uk: Workbench — візуальний інструмент для моделювання баз даних, адміністрування та виконання запитів
+  vi: Workbench là công cụ trực quan để mô hình hóa cơ sở dữ liệu, quản trị và truy vấn
 x:
   source: https://github.com/mxcl/Workbench
   eget: mxcl/Workbench

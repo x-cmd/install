@@ -3,7 +3,7 @@ homepage: https://github.com/steipete/camsnap
 license: mit
 desc:
   cn: 针对 RTSP/ONVIF 摄像头抓取快照、短视频并执行运动检测的 CLI
-  en: CLI to capture snapshots, short clips, and run motion detection against RTSP/ONVIF came ras
+  en: CLI to capture snapshots, short clips, and run motion detection against RTSP/ONVIF cameras
   cs: CLI pro pořizování snímků a krátkých videí a detekci pohybu u kamer RTSP/ONVIF
   de: CLI zum Aufnehmen von Schnappschüssen und kurzen Clips sowie zur Bewegungserkennung bei RTSP/ONVIF-Kameras
   es: CLI para capturar instantáneas, clips cortos y ejecutar detección de movimiento en cámaras RTSP/ONVIF

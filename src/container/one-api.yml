@@ -3,7 +3,7 @@ homepage: https://github.com/songquanpeng/one-api
 license: mit
 desc:
   cn: 支持 OpenAI、Azure、Anthropic、Gemini 等主流模型的 LLM API 管理与分发系统，单文件部署
-  en: LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Docker 镜像，一键部署，开箱即用。LLM API management & k...
+  en: LLM API management and distribution system supporting OpenAI, Azure, Anthropic Claude, Google Gemini, DeepSeek, Doubao, ChatGLM, ERNIE Bot, iFLYTEK Spark, Qwen, 360 Zhinao, Tencent Hunyuan and other mainstream models. Unified API adaptation for key management and redistribution, shipped as a single executable with a Docker image.
   cs: Systém správy a distribuce LLM API podporující mainstream modely jako OpenAI, Azure, Anthropic a Gemini, nasazený v jediném souboru
   de: LLM-API-Management- und Verteilungsystem für gängige Modelle wie OpenAI, Azure, Anthropic und Gemini, Installation aus einer einzelnen Datei
   es: Sistema de gestión y distribución de API de LLM compatible con modelos populares como OpenAI, Azure, Anthropic y Gemini, desplegado en un solo archivo
