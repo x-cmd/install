@@ -1,0 +1,114 @@
+lang: Rust
+homepage: https://teamtype.github.io/teamtype/
+license: AGPL-3.0-or-later
+desc:
+  cn: Teamtype 是一个点对点协同编辑工具，让多人用各自的编辑器实时协作编辑本地文件
+  en: Teamtype enables real-time peer-to-peer collaborative editing of local files with your own text editor or other tools
+  cs: Teamtype umožňuje skutečnou spolupráci na místních souborech typu peer-to-peer s vaším vlastním textovým editorem nebo jinými nástroji
+  de: Teamtype ermöglicht die Echtzeit-Zusammenarbeit bei lokalen Dateien über Peer-to-Peer, mit deinem eigenen Texteditor oder anderen Werkzeugen
+  es: Teamtype permite la edición colaborativa en tiempo real de archivos locales entre pares, con tu propio editor de texto u otras herramientas
+  fr: Teamtype permet l'édition collaborative en temps réel de fichiers locaux, en pair-à-pair, avec votre propre éditeur de texte ou d'autres outils
+  id: Teamtype memungkinkan kolaborasi pengeditan berkas lokal secara real-time antar-pengguna, dengan editor teks Anda sendiri atau alat lain
+  it: Teamtype consente l'editing collaborativo in tempo reale di file locali, in modalità peer-to-peer, con il tuo editor di testo o altri strumenti
+  ja: Teamtype は、自分のテキストエディタや他のツールを使って、ローカルファイルをリアルタイムでピアツーピア共同編集できます
+  ko: Teamtype는 내 텍스트 에디터나 다른 도구로 로컬 파일을 실시간으로 P2P 공동 편집할 수 있게 해줍니다
+  pl: Teamtype umożliwia współdzielenie edycji lokalnych plików w czasie rzeczywistym metodą peer-to-peer, z własnym edytorem tekstu lub innymi narzędziami
+  pt-br: O Teamtype permite a edição colaborativa em tempo real de arquivos locais, ponto a ponto, com seu próprio editor de texto ou outras ferramentas
+  pt-pt: O Teamtype permite a edição colaborativa em tempo real de ficheiros locais, ponto a ponto, com o seu próprio editor de texto ou outras ferramentas
+  ro: Teamtype permite editarea colaborativă în timp real a fișierelor locale, în mod peer-to-peer, cu propriul tău editor de text sau alte unelte
+  ru: Teamtype — инструмент для совместного редактирования локальных файлов в реальном времени по одноранговой сети (P2P), с вашим редактором или другими инструментами
+  th: Teamtype ช่วยให้แก้ไขไฟล์ในเครื่องแบบเรียลไทม์แบบเพียร์ทูเพียร์ ด้วยโปรแกรมแก้ไขข้อความของคุณหรือเครื่องมืออื่น ๆ
+  tr: Teamtype, kendi metin düzenleyicinizi veya başka araçları kullanarak yerel dosyaların eşzamanlı olarak pun-to-pun düzenlenmesini sağlar
+  uk: Teamtype — інструмент для спільного редагування локальних файлів у реальному часі через однорангову мережу (P2P), з вашим редактором чи іншими інструментами
+  vi: Teamtype cho phép chỉnh sửa cộng tác theo thời gian thực, ngang hàng giữa các tệp cục bộ, với trình soạn thảo của bạn hoặc công cụ khác
+x:
+  source: https://github.com/teamtype/teamtype
+  eget: teamtype/teamtype
+  brew: teamtype
+  pacman: teamtype
+  cargo: teamtype
+rule:
+  /eget:
+    cmd: x eget teamtype/teamtype
+    reference: https://x-cmd.com/mod/eget
+  darwin/brew:
+    cmd: brew install teamtype
+    reference: https://formulae.brew.sh/formula/teamtype
+  arch/pacman:
+    cmd: sudo pacman -S teamtype
+    reference: https://archlinux.org/packages/extra/x86_64/teamtype/
+  /cargo:
+    cmd: cargo install --locked teamtype
+    reference: https://crates.io/crates/teamtype
+    dsnap: teamtype
+  (linux|darwin)/nix:
+    cmd: nix shell nixpkgs#teamtype
+    reference: https://search.nixos.org/packages?query=teamtype
+binlist:
+- teamtype
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: cli
+    network:
+      listen: internet
+      connect:
+        localhost: true
+        lan: true
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: 读取被协同编辑的本地文件与 .teamtype/ 配置
+          en: Reads the collaboratively edited local files and the .teamtype/ config
+        sensitive:
+          - '**/.env'
+          - '**/id_rsa'
+          - '**/id_ed25519'
+      write:
+        desc:
+          cn: 写回被协同编辑的本地文件与 .teamtype/ 配置
+          en: Writes back the collaboratively edited local files and the .teamtype/ config
+        sensitive:
+          - '**/.env'
+          - '**/id_rsa'
+          - '**/id_ed25519'
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 17 MB
+          rating: 2
+          desc:
+            cn: 约 17 MB（Arch extra 包安装后）
+            en: ~17 MB installed (Arch extra package)
+        download:
+          estimate: 8 MB
+          desc:
+            cn: 约 8 MB 下载（linux/x64 tar.gz）
+            en: ~8 MB download (linux/x64 tar.gz)
+      paths:
+        data:
+          - ./.teamtype/
+        config:
+          - ./.teamtype/config
+    memory:
+      idle:
+        estimate: 30 MB
+        desc:
+          cn: 约 30 MB（估算）
+          en: ~30 MB estimated
+    cpu:
+      workload: ['io', 'network']
+      processes: 2
+      peak:
+        rating: 2
+        desc:
+          cn: 低
+          en: Low
+  platform:
+    win: partial
+    linux: full
+    darwin: full

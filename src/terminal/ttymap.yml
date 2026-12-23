@@ -1,0 +1,101 @@
+lang: Rust
+homepage: https://kohei-wada.github.io/ttymap/
+license: MIT OR Apache-2.0
+desc:
+  cn: ttymap 把世界装进终端：用 Braille 点阵渲染 OpenStreetMap，可倾斜成 3D、驾驶飞机漫游，还能用 Lua 脚本化一切
+  en: "The world in your terminal: pan an OpenStreetMap rendered in Braille dots, tilt it into 3D, fly over it, and script all of it in Lua"
+  cs: "Svět ve vašem terminálu: posouvejte mapu OpenStreetMap vykreslenou braillskými tečkami, nakloňte ji do 3D, přelétávejte nad ní a skriptujte vše v Lua"
+  de: "Die Welt in Ihrem Terminal: Schieben Sie eine mit Braille-Punkten gezeichnete OpenStreetMap-Karte, kippen Sie sie in 3D, fliegen Sie darüber und steuern Sie alles in Lua"
+  es: "El mundo en tu terminal: desplaza un mapa de OpenStreetMap dibujado con puntos Braille, inclínalo en 3D, vuela sobre él y prográmalo todo en Lua"
+  fr: "Le monde dans votre terminal : déplacez une carte OpenStreetMap dessinée en points Braille, inclinez-la en 3D, volez au-dessus et pilotez le tout en Lua"
+  id: "Dunia di terminal Anda: geser peta OpenStreetMap yang digambar dengan titik Braille, miringkan jadi 3D, terbangi di atasnya, dan skrip semuanya dengan Lua"
+  it: "Il mondo nel tuo terminale: sposta una mappa OpenStreetMap disegnata a punti Braille, inclinala in 3D, sorvolala e automatizzala tutto in Lua"
+  ja: ターミナルに世界を持ち込む：Braille 点で描かれた OpenStreetMap をなぞり、3D に傾けて、上空を飛んで、Lua ですべてをスクリプト化できます
+  ko: "터미널 속 세계: Braille 점으로 그린 OpenStreetMap를 옮기고, 3D로 기울여, 그 위를 날며, Lua로 모든 것을 스크립팅하세요"
+  pl: "Świat w twoim terminalu: przesuwaj mapę OpenStreetMap rysowaną kropkami Braille'a, pochyl ją w 3D, lataj nad nią i skryptuj wszystko w Lua"
+  pt-br: "O mundo no seu terminal: mova um mapa do OpenStreetMap desenhado em pontos Braille, incline-o em 3D, voe sobre ele e script everything em Lua"
+  pt-pt: "O mundo no seu terminal: mova um mapa do OpenStreetMap desenhado em pontos Braille, incline-o em 3D, voe sobre ele e automatize tudo em Lua"
+  ro: "Lumea în terminalul tău: deplasează o hartă OpenStreetMap desenată în puncte Braille, înclin-o în 3D, zboară deasupra ei și script-ează totul în Lua"
+  ru: "Мир в вашем терминале: перемещайте карту OpenStreetMap, нарисованную точками Брайля, наклоняйте её в 3D, летайте над ней и скриптуйте всё на Lua"
+  th: "โลกในเทอร์มินัลของคุณ: เลื่อนแผนที่ OpenStreetMap ที่วาดด้วยจุดเบรล์ เอียงมันเป็น 3D บินเหนือพื้นที่ และเขียนสคริปต์ทั้งหมดด้วย Lua"
+  tr: "Terminalinizde dünya: Braille noktalarıyla çizilmiş OpenStreetMap haritasını kaydırın, 3B'ye eğin, üzerinden uçun ve her şeyi Lua ile betikleyin"
+  uk: "Світ у вашому терміналі: переміщуйте карту OpenStreetMap, намальовану крапками Брайля, нахиляйте її в 3D, літайте над нею та скриптуйте все на Lua"
+  vi: "Thế giới trong terminal của bạn: di chuyển bản đồ OpenStreetMap vẽ bằng các chấm Braille, nghiêng nó thành 3D, bay lên trên nó và viết kịch bản tất cả bằng Lua"
+x:
+  source: https://github.com/Kohei-Wada/ttymap
+  eget: Kohei-Wada/ttymap
+  yay: ttymap
+rule:
+  /eget:
+    cmd: x eget Kohei-Wada/ttymap
+    reference: https://x-cmd.com/mod/eget
+  arch/yay:
+    cmd: yay -S ttymap
+    reference: https://aur.archlinux.org/packages/ttymap
+  /nix:
+    cmd: nix profile install github:Kohei-Wada/ttymap
+    reference: https://github.com/Kohei-Wada/ttymap/blob/main/docs/install.md#nix
+binlist:
+- ttymap
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: tui
+    network:
+      listen: none
+      connect:
+        localhost: false
+        lan: false
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: 读取配置、Lua 插件与地图瓦片缓存
+          en: Reads the config, the Lua plugins and the cached map tiles
+        sensitive: []
+      write:
+        desc:
+          cn: 写回配置、插件与地图瓦片缓存
+          en: Writes back the config, the plugins and the map tile caches
+        sensitive: []
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 10 MB
+          rating: 2
+          desc:
+            cn: 约 10 MB（linux/x64 安装包解包后实测）
+            en: ~10 MB unpacked from the linux/x64 package (measured)
+        download:
+          estimate: 5 MB
+          desc:
+            cn: 约 5 MB 下载（linux/x64 tar.gz）
+            en: ~5 MB download (linux/x64 tar.gz)
+      paths:
+        data:
+          - ~/.local/share/ttymap
+        config:
+          - ~/.config/ttymap
+        cache:
+          - ~/.cache/ttymap
+    memory:
+      idle:
+        estimate: 80 MB
+        desc:
+          cn: 约 80 MB（估算）
+          en: ~80 MB estimated
+    cpu:
+      workload: ['io', 'network']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: 低
+          en: Low
+  platform:
+    win: partial
+    linux: full
+    darwin: partial

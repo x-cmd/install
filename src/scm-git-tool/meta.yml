@@ -1,0 +1,108 @@
+lang: Rust
+homepage: https://gitkb.com/open-source/meta
+license: MIT
+desc:
+  cn: meta 让多仓库架构像 monorepo 一样工作：一份 .meta.yaml 声明各仓库，一次克隆全部，跨仓库执行命令、查询状态与依赖图
+  en: "Meta makes multi-repo architectures feel like monorepos: declare your repos in a .meta.yaml, clone them all at once, and run commands, query state and inspect the dependency graph across them"
+  cs: "Meta nechá multi-repo architektury působit jako monorepo: deklarujte repozitáře v .meta.yaml, naklonujte je všechny najednou a spouštějte příkazy, dotazujte stav a zobrazujte graf závislostí napříč nimi"
+  de: "Meta lässt Multi-Repo-Architekturen wie Monorepos wirken: Repos in einer .meta.yaml deklarieren, alle auf einmal klonen und Befehle ausführen, den Status abfragen und den Abhängigkeitsgraphen darüber ansehen"
+  es: "Meta hace que las arquitecturas multirrepositorio se sientan como monorepos: declara tus repositorios en un .meta.yaml, clónalos todos a la vez y ejecuta comandos, consulta su estado y observa el grafo de dependencias entre ellos"
+  fr: "Meta fait ressembler les architectures multi-repos à des monorepos : déclarez vos dépôts dans un .meta.yaml, clonez-les tous d'un coup, exécutez des commandes, interrogez leur état et visualisez le graphe de dépendances entre eux"
+  id: "Meta membuat arsitektur multi-repo terasa seperti monorepo: deklarasikan repo Anda di .meta.yaml, clone semuanya sekaligus, jalankan perintah, periksa statusnya, dan lihat graf dependensi antar repo"
+  it: "Meta fa sembrare le architetture multi-repo come i monorepo: dichiara i tuoi repository in un .meta.yaml, clonali tutti in una volta, esegui comandi, consulta il loro stato e guarda il grafo delle dipendenze tra essi"
+  ja: Meta はマルチリポジトリ構成をモノレポのように扱えます。.meta.yaml に各リポジトリを宣言すれば、一度にすべてクローンし、リポジトリをまたいでコマンドを実行し、状態を照会し、依存グラフを確認できます
+  ko: Meta는 멀티 저장소 구성을 모노레포처럼 다루게 해줍니다. .meta.yaml에 저장소를 선언하면 한 번에 모두 클론하고, 저장소를 넘나들어 명령을 실행하고, 상태를 조회하며, 의존성 그래프를 볼 수 있습니다
+  pl: "Meta sprawia, że architektury multi-repo działają jak monorepo: zadeklaruj repozytoria w .meta.yaml, sklonuj je wszystkie naraz, uruchamiaj polecenia, sprawdzaj ich stan i oglądaj graf zależności między nimi"
+  pt-br: "O Meta faz as arquiteturas multirrepo parecerem com monorepos: declare seus repositórios em um .meta.yaml, clone todos de uma vez, execute comandos, consulte o estado e veja o grafo de dependências entre eles"
+  pt-pt: "O Meta faz as arquiteturas multirepo parecerem com monorepos: declare os seus repositórios num .meta.yaml, clone todos de uma vez, execute comandos, consulte o estado e veja o grafo de dependências entre eles"
+  ro: "Meta face ca arhitecturile multi-repo să se simtă ca monorepo-uri: declarați-vă repository-urile într-un .meta.yaml, clonați-le pe toate deodată, rulați comenzi, consultați starea lor și priviți graful de dependențe dintre ele"
+  ru: "Meta превращает мульти-репозиторную разработку в работу как с монорепозиторием: опишите репозитории в .meta.yaml, клонируйте их все разом, выполняйте команды, запрашивайте их состояние и смотрите граф зависимостей между ними"
+  th: "Meta ทำให้สถาปัตยกรรมหลาย repo รู้สึกเหมือน monorepo: ประกาศ repo ของคุณใน .meta.yaml โคลนทั้งหมดพร้อมกัน รันคำสั่ง ตรวจสถานะ และดูกราฟการพึ่งพาข้าม repo"
+  tr: "Meta, çoklu repo mimarilerini monorepo gibi hissettirir: repolarınızı bir .meta.yaml dosyasında tanımlayın, hepsini bir kerede klonlayın, komutlar çalıştırın, durumlarını sorgulayın ve aralarındaki bağımlılık grafiğini görün"
+  uk: "Meta робить мульти-репозиторну розробку схожою на роботу з монорепозиторієм: опишіть репозиторії у .meta.yaml, клонуйте їх усі одразу, виконуйте команди, запитуйте їх стан і дивіться граф залежностей між ними"
+  vi: "Meta khiến các kiến trúc nhiều repo cảm thấy như monorepo: khai báo repo của bạn trong .meta.yaml, clone tất cả cùng lúc, chạy lệnh, tra cứu trạng thái và xem đồ thị phụ thuộc giữa chúng"
+x:
+  source: https://github.com/gitkb/meta
+  eget: gitkb/meta
+  brew: gitkb/tap/meta-cli
+rule:
+  /eget:
+    cmd: x eget gitkb/meta
+    reference: https://x-cmd.com/mod/eget
+  darwin/brew:
+    cmd: brew tap gitkb/tap && brew install gitkb/tap/meta-cli
+    reference: https://github.com/gitkb/homebrew-tap
+  (darwin|linux)/curl:
+    cmd: curl -fsSL https://raw.githubusercontent.com/gitkb/meta/main/install.sh | bash
+    reference: https://github.com/gitkb/meta#install
+  win/powershell:
+    cmd: x pwsh 'irm https://raw.githubusercontent.com/gitkb/meta/main/install.ps1 | iex'
+    reference: https://github.com/gitkb/meta#install
+binlist:
+- meta
+- meta-git
+- meta-mcp
+- meta-cargo
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: cli
+    network:
+      listen: none
+      connect:
+        localhost: false
+        lan: false
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: 读取工作区的 .meta.yaml 与各仓库的文件
+          en: Reads the workspace .meta.yaml and the files of each repository
+        sensitive:
+          - '**/.env'
+          - '**/credentials.json'
+      write:
+        desc:
+          cn: 写入克隆下来的仓库、工作区文件与 ~/.meta/ 下的插件和 skills
+          en: Writes the cloned repositories, the workspace files and the plugins and skills under ~/.meta/
+        sensitive: []
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 22 MB
+          rating: 2
+          desc:
+            cn: 约 22 MB（macOS/arm64 安装包解包后实测，含 meta 与四个插件二进制）
+            en: ~22 MB unpacked from the macOS/arm64 package (measured, meta plus four plugin binaries)
+        download:
+          estimate: 8 MB
+          desc:
+            cn: 约 8 MB 下载（macOS/arm64 tar.gz）
+            en: ~8 MB download (macOS/arm64 tar.gz)
+      paths:
+        data:
+          - ~/.meta/plugins
+          - ~/.meta/skills
+        config:
+          - ~/.meta/config.yaml
+    memory:
+      idle:
+        estimate: 50 MB
+        desc:
+          cn: 约 50 MB（估算）
+          en: ~50 MB estimated
+    cpu:
+      workload: ['io', 'network']
+      processes: 3
+      peak:
+        rating: 2
+        desc:
+          cn: 低
+          en: Low
+  platform:
+    win: full
+    linux: full
+    darwin: full

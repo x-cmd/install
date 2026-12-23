@@ -1,0 +1,113 @@
+lang: Rust
+homepage: https://rscode.app
+license: Apache-2.0
+desc:
+  cn: RSCode 是用 Rust 与 GPUI 重写的 Visual Studio Code 原生代码编辑器，可直接沿用 VS Code 的设置、快捷键与扩展
+  en: RSCode is a native code editor that rebuilds Visual Studio Code in Rust with GPUI, keeping your VS Code settings, shortcuts and extensions
+  cs: RSCode je nativní editor kódu, který přepisuje Visual Studio Code v Rustu s GPUI a používá vaše nastavení, klávesové zkratky i rozšíření z VS Code
+  de: RSCode ist ein nativer Code-Editor, der Visual Studio Code in Rust mit GPUI neu implementiert und Ihre VS-Code-Einstellungen, Tastenkürzel und Erweiterungen weiterverwendet
+  es: RSCode es un editor de código nativo que reimplementa Visual Studio Code en Rust con GPUI, reutilizando tus ajustes, atajos y extensiones de VS Code
+  fr: RSCode est un éditeur de code natif qui reconstruit Visual Studio Code en Rust avec GPUI, en réutilisant vos paramètres, raccourcis et extensions VS Code
+  id: RSCode adalah editor kode native yang membangun ulang Visual Studio Code dengan Rust dan GPUI, memakai setelan, pintasan, dan ekstensi VS Code Anda
+  it: RSCode è un editor di codice nativo che ricostruisce Visual Studio Code in Rust con GPUI, riutilizzando le tue impostazioni, scorciatoie ed estensioni di VS Code
+  ja: RSCode は Visual Studio Code を Rust と GPUI で書き直したネイティブコードエディタです。VS Code の設定・ショートカット・拡張をそのまま使えます
+  ko: RSCode는 Visual Studio Code를 Rust와 GPUI로 다시 만든 네이티브 코드 편집기입니다. VS Code의 설정, 단축키, 확장을 그대로 사용할 수 있습니다
+  pl: RSCode to natywny edytor kodu, który odtwarza Visual Studio Code w Rust przy użyciu GPUI i korzysta z ustawień, skrótów oraz rozszerzeń VS Code
+  pt-br: O RSCode é um editor de código nativo que recria o Visual Studio Code em Rust com GPUI, reutilizando suas configurações, atalhos e extensões do VS Code
+  pt-pt: O RSCode é um editor de código nativo que recria o Visual Studio Code em Rust com GPUI, reutilizando as suas definições, atalhos e extensões do VS Code
+  ro: RSCode este un editor de cod nativ care reconstruiește Visual Studio Code în Rust cu GPUI, reutilizând setările, scurtăturile și extensiile tale din VS Code
+  ru: RSCode — нативный редактор кода, переписывающий Visual Studio Code на Rust с помощью GPUI и использующий ваши настройки, горячие клавиши и расширения VS Code
+  th: RSCode คือโปรแกรมแก้ไขโค้ดแบบเนทีฟที่เขียน Visual Studio Code ขึ้นใหม่ด้วย Rust และ GPUI และใช้การตั้งค่า คีย์ลัด และส่วนขยายของ VS Code ของคุณได้
+  tr: RSCode, Visual Studio Code'u Rust ve GPUI ile yeniden yazan, VS Code ayarlarınızı, kısayollarınızı ve eklentilerinizi doğrudan kullanan yerel bir kod düzenleyicidir
+  uk: RSCode — нативний редактор коду, який переписує Visual Studio Code на Rust з використанням GPUI та зберігає ваші налаштування, гарячі клавіші й розширення VS Code
+  vi: RSCode là trình soạn thảo mã nguồn native viết lại Visual Studio Code bằng Rust với GPUI, dùng lại cài đặt, phím tắt và tiện ích mở rộng của VS Code
+x:
+  source: https://github.com/rokartur/rscode
+  brew: rscode
+  scoop: extras/rscode
+rule:
+  darwin/brew:
+    cmd: brew install --cask rscode
+    reference: https://formulae.brew.sh/cask/rscode
+  (win|wsl2)/scoop:
+    cmd: x scoop bucket add extras && x scoop install extras/rscode
+    reference: https://scoop.sh/#/apps?q=rscode
+  (linux|darwin)/nix:
+    cmd: nix profile install github:rokartur/rscode
+    reference: https://github.com/rokartur/rscode#download
+  (darwin|linux)/curl:
+    cmd: curl -fsSL https://rscode.app/install | python3 -I -
+    reference: https://rscode.app/
+  win/powershell:
+    cmd: x pwsh 'curl.exe -fsSL https://rscode.app/install | py -3 -I -'
+    reference: https://rscode.app/
+binlist:
+- rscode
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: gui
+    network:
+      listen: localhost
+      connect:
+        localhost: true
+        lan: false
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: 读取配置、扩展与当前工作区的代码文件
+          en: Reads the config, the extensions and the source files of the current workspace
+        sensitive: []
+      write:
+        desc:
+          cn: 写回配置与扩展缓存，并在你的项目里保存文件
+          en: Writes back the config and the extension caches, and saves the files in your project
+        sensitive: []
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 390 MB
+          rating: 4
+          desc:
+            cn: 约 390 MB（macOS/arm64 安装包解包后实测）
+            en: ~390 MB unpacked from the macOS/arm64 package (measured)
+        download:
+          estimate: 140 MB
+          desc:
+            cn: 约 140 MB 下载（macOS/arm64 zip）
+            en: ~140 MB download (macOS/arm64 zip)
+      paths:
+        data:
+          - ~/.rscode/extensions
+          - ~/.config/rscode
+        config:
+          - ~/.config/rscode/settings.json
+        cache:
+          - ~/.cache/rscode
+    memory:
+      idle:
+        estimate: 150 MB
+        desc:
+          cn: 约 150 MB（估算）
+          en: ~150 MB estimated
+      peak:
+        estimate: 240 MB
+        desc:
+          cn: 约 240 MB（官网公布的峰值常驻内存）
+          en: ~240 MB (peak RSS published on the official site)
+    cpu:
+      workload: ['compute', 'io']
+      processes: 3
+      peak:
+        rating: 3
+        desc:
+          cn: 中
+          en: Medium
+  platform:
+    win: full
+    linux: full
+    darwin: full

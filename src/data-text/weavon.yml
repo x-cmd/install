@@ -1,0 +1,111 @@
+lang: Rust
+homepage: https://weavon.org
+license: MIT OR Apache-2.0
+desc:
+  cn: weavon 是用 Rust 写的单文件文档转换器，可作为 Pandoc 3.14 的直接替代：56 种输入、83 种输出格式，内置免 TeX 的 PDF 引擎、Lua 5.4 过滤器、citeproc 与 RAG 切分
+  en: "Weavon is a single-binary document converter written in Rust that works as a drop-in replacement for Pandoc 3.14: 56 input and 83 output formats, a built-in PDF engine that needs no TeX, Lua 5.4 filters, citeproc and RAG chunking"
+  cs: "Weavon je jediný dokumentový konvertor napsaný v Rustu, který slouží jako drop-in náhrada Pandocu 3.14: 56 vstupních a 83 výstupních formátů, vestavěný PDF engine bez TeXu, Lua 5.4 filtry, citeproc a chunkování pro RAG"
+  de: "Weavon ist ein einzelnes Dokumentkonvertierungsprogramm in Rust, das als Drop-in-Ersatz für Pandoc 3.14 dient: 56 Eingabe- und 83 Ausgabeformate, eine eingebaute PDF-Engine ohne TeX, Lua-5.4-Filter, citeproc und RAG-Chunking"
+  es: "Weavon es un conversor de documentos de un solo binario escrito en Rust que funciona como sustituto directo de Pandoc 3.14: 56 formatos de entrada y 83 de salida, un motor PDF integrado que no necesita TeX, filtros Lua 5.4, citeproc y fragmentación para RAG"
+  fr: "Weavon est un convertisseur de documents en un seul binaire, écrit en Rust, qui remplace Pandoc 3.14 à l'identique : 56 formats d'entrée et 83 de sortie, un moteur PDF intégré sans TeX, des filtres Lua 5.4, citeproc et le découpage pour RAG"
+  id: "Weavon adalah konverter dokumen biner tunggal yang ditulis dalam Rust dan berfungsi sebagai pengganti langsung Pandoc 3.14: 56 format input dan 83 format output, mesin PDF bawaan tanpa TeX, filter Lua 5.4, citeproc, dan pemotongan untuk RAG"
+  it: "Weavon è un convertitore di documenti a binario singolo scritto in Rust che funziona come sostituto diretto di Pandoc 3.14: 56 formati di input e 83 di output, motore PDF integrato senza TeX, filtri Lua 5.4, citeproc e chunking per RAG"
+  ja: Weavon は Rust 製の単一バイナリの文書変換ツールで、Pandoc 3.14 のドロップイン代替として使えます。56 種の入力形式と 83 種の出力形式、TeX 不要の組み込み PDF エンジン、Lua 5.4 フィルター、citeproc、RAG チャンクングに対応します
+  ko: Weavon은 Rust로 만든 단일 바이너리 문서 변환기로 Pandoc 3.14의 드롭인 대체처럼 동작합니다. 56가지 입력 형식과 83가지 출력 형식, TeX가 필요 없는 내장 PDF 엔진, Lua 5.4 필터, citeproc, RAG 청킹을 지원합니다
+  pl: "Weavon to jednobinarny konwerter dokumentów napisany w Rust, działający jak zamiennik Pandoca 3.14: 56 formatów wejściowych i 83 wyjściowych, wbudowany silnik PDF bez TeX-a, filtry Lua 5.4, citeproc i dzielenie na fragmenty pod RAG"
+  pt-br: "O Weavon é um conversor de documentos de binário único escrito em Rust que funciona como substituto direto do Pandoc 3.14: 56 formatos de entrada e 83 de saída, um mecanismo de PDF integrado que não precisa de TeX, filtros Lua 5.4, citeproc e fatiamento para RAG"
+  pt-pt: "O Weavon é um conversor de documentos de binário único escrito em Rust que funciona como substituto direto do Pandoc 3.14: 56 formatos de entrada e 83 de saída, um motor PDF integrado que não precisa de TeX, filtros Lua 5.4, citeproc e fragmentação para RAG"
+  ro: "Weavon este un convertor de documente într-un singur binar scris în Rust, care funcționează ca înlocuitor direct pentru Pandoc 3.14: 56 de formate de intrare și 83 de ieșire, un motor PDF încorporat care nu are nevoie de TeX, filtre Lua 5.4, citeproc și segmentare pentru RAG"
+  ru: "Weavon — однобинарный конвертер документов на Rust, работающий как полная замена Pandoc 3.14: 56 форматов ввода и 83 формата вывода, встроенный PDF-движок без TeX, фильтры Lua 5.4, citeproc и нарезка для RAG"
+  th: "Weavon คือโปรแกรมแปลงเอกสารไบนารีเดียวที่เขียนด้วย Rust และทำงานแทน Pandoc 3.14 ได้ทันที: 56 รูปแบบอินพุต 83 รูปแบบเอาต์พุต เครื่องยนต์ PDF ฝังในตัวที่ไม่ต้องใช้ TeX ตัวกรอง Lua 5.4 citeproc และการตัดเป็นชิ้นสำหรับ RAG"
+  tr: "Weavon, Pandoc 3.14'ün yerine geçen, Rust ile yazılmış tek ikili dosyalı bir belge dönüştürücüdür: 56 giriş ve 83 çıkış biçimi, TeX gerektirmeyen yerleşik PDF motoru, Lua 5.4 filtreleri, citeproc ve RAG için parçalama"
+  uk: "Weavon — однобінарний конвертер документів на Rust, що працює як повна заміна Pandoc 3.14: 56 форматів введення та 83 формати виведення, вбудований PDF-рушій без TeX, фільтри Lua 5.4, citeproc і нарізання для RAG"
+  vi: "Weavon là trình chuyển đổi tài liệu một tệp nhị phân viết bằng Rust, hoạt động như bản thay thế trực tiếp cho Pandoc 3.14: 56 định dạng đầu vào và 83 định dạng đầu ra, công cụ PDF tích hợp không cần TeX, bộ lọc Lua 5.4, citeproc và cắt đoạn cho RAG"
+x:
+  source: https://github.com/weavon/weavon
+  eget: weavon/weavon
+  brew: weavon/tap/weavon
+  scoop: weavon/weavon
+  cargo: weavon-cli
+rule:
+  /eget:
+    cmd: x eget weavon/weavon 
+    reference: https://x-cmd.com/mod/eget
+  darwin/brew:
+    cmd: brew tap weavon/tap && brew install weavon/tap/weavon
+    reference: https://github.com/weavon/homebrew-tap
+  (win|wsl2)/scoop:
+    cmd: x scoop bucket add weavon https://github.com/weavon/scoop-bucket && x scoop install weavon/weavon
+    reference: https://github.com/weavon/scoop-bucket
+  (darwin|linux)/curl:
+    cmd: curl -fsSL https://weavon.org/install.sh | sh
+    reference: https://weavon.org/install.html
+  win/powershell:
+    cmd: x pwsh 'irm https://weavon.org/install.ps1 | iex'
+    reference: https://weavon.org/install.html
+  /cargo:
+    cmd: cargo install weavon-cli
+    reference: https://crates.io/crates/weavon-cli
+    dsnap: weavon-cli
+binlist:
+- weavon
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: cli
+    network:
+      listen: localhost
+      connect:
+        localhost: true
+        lan: false
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: 读取待转换的文档、weavon.yaml 配置与模板
+          en: Reads the documents to convert, the weavon.yaml config and the templates
+        sensitive: []
+      write:
+        desc:
+          cn: 写回转换结果、.weavon-cache 与生成的文档
+          en: Writes back the converted output, the .weavon-cache and the generated documents
+        sensitive: []
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 11.4 MB
+          rating: 2
+          desc:
+            cn: 约 11.4 MB（macOS/arm64 单个二进制实测）
+            en: ~11.4 MB (measured, the single macOS/arm64 binary)
+        download:
+          estimate: 7.7 MB
+          desc:
+            cn: 约 7.7 MB 下载（macOS/arm64 tar.gz）
+            en: ~7.7 MB download (macOS/arm64 tar.gz)
+      paths:
+        data:
+          - ./.weavon-cache
+        config:
+          - ./weavon.yaml
+    memory:
+      idle:
+        estimate: 30 MB
+        desc:
+          cn: 约 30 MB（估算）
+          en: ~30 MB estimated
+    cpu:
+      workload: ['compute', 'io']
+      processes: 1
+      peak:
+        rating: 3
+        desc:
+          cn: 中
+          en: Medium
+  platform:
+    win: full
+    linux: full
+    darwin: full
