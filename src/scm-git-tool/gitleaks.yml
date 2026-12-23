@@ -13,7 +13,6 @@ desc:
   ja: gitleaks は、git リポジトリ内のパスワード、api キー、トークンのようなハードコードされた秘密を検出・防止する SAST ツールです
   ko: gitleaks는 git 저장소에서 비밀번호, api 키, 토큰 같은 하드코딩된 비밀을 감지하고 방지하는 SAST 도구입니다
   pl: gitleaks to narzędzie SAST do wykrywania i zapobiegania zakodowanym na sztywno sekretom, takim jak hasła, klucze api i tokeny, w repozytoriach git
-  pt: gitleaks é uma ferramenta SAST para detectar e impedir segredos embutidos como senhas, chaves api e tokens em repositórios git
   pt-br: gitleaks é uma ferramenta SAST para detectar e impedir segredos embutidos no código, como senhas, chaves de API e tokens em repositórios git
   pt-pt: gitleaks é uma ferramenta SAST para detetar e impedir segredos embebidos, como palavras-passe, chaves api e tokens, em repositórios git
   ro: gitleaks este un instrument SAST pentru detectarea și prevenirea secretelor hardcoded precum parole, chei api și tokenuri în depozitele git

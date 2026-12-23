@@ -12,7 +12,6 @@ desc:
   ja: goose はデータベース移行ツールです。段階的な SQL 変更や Go 関数を作成してデータベーススキーマを管理します
   ko: goose는 데이터베이스 마이그레이션 도구입니다. 점진적 SQL 변경 및/또는 Go 함수를 만들어 데이터베이스 스키마를 관리합니다
   pl: goose to narzędzie do migracji baz danych. Zarządzaj schematem bazy danych, tworząc przyrostowe zmiany SQL i/lub funkcje Go
-  pt: goose é uma ferramenta de migração de banco de dados. Gerencie o esquema do seu banco de dados criando alterações SQL incrementais e/ou funções Go
   pt-br: goose é uma ferramenta de migração de banco de dados. Gerencie o esquema do seu banco de dados criando alterações SQL incrementais e/ou funções Go
   pt-pt: goose é uma ferramenta de migração de bases de dados. Gere o esquema da tua base de dados criando alterações SQL incrementais e/ou funções Go
   ro: goose este un instrument de migrare a bazelor de date. Gestionați schema bazei de date creând modificări SQL incrementale și/sau funcții Go

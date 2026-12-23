@@ -13,7 +13,6 @@ desc:
   ja: RBAC Lookup は、任意のユーザー、サービスアカウント、グループ名に結び付けられた Kubernetes の Role や ClusterRole を簡単に查找できるようにした CLI です。各リリースのバイナリは goreleaser で生成され、インストールが簡単です
   ko: RBAC Lookup은 임의의 사용자, 서비스 계정 또는 그룹 이름에 바인딩된 Kubernetes role과 cluster role을 쉽게 찾을 수 있게 해 주는 CLI입니다. 각 릴리스의 바이너리는 goreleaser로 생성되어 설치가 간단합니다
   pl: RBAC Lookup to narzędzie CLI, które pozwala łatwo znaleźć role i cluster role Kubernetes powiązane z dowolnym użytkownikiem, kontem usług lub nazwą grupy. Pliki binarne są generowane przez goreleaser dla każdego wydania, co ułatwia instalację
-  pt: RBAC Lookup é uma CLI que permite encontrar facilmente as roles e cluster roles do Kubernetes vinculados a qualquer usuário, conta de serviço ou nome de grupo. Binários são gerados com goreleaser para cada release, facilitando a instalação
   pt-br: RBAC Lookup é uma CLI que permite encontrar facilmente as roles e cluster roles do Kubernetes vinculados a qualquer usuário, conta de serviço ou nome de grupo. Binários são gerados com goreleaser para cada release, facilitando a instalação
   pt-pt: RBAC Lookup é uma CLI que permite encontrar facilmente as roles e cluster roles do Kubernetes associadas a qualquer utilizador, conta de serviço ou nome de grupo. São gerados binários com goreleaser em cada release, o que facilita a instalação
   ro: RBAC Lookup este o CLI care vă permite să găsiți cu ușurință rolurile și cluster role din Kubernetes asociate oricărui utilizator, cont de serviciu sau nume de grup. Binarele sunt generate cu goreleaser pentru fiecare lansare, pentru o instalare simplă

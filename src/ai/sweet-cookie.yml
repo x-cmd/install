@@ -13,7 +13,6 @@ desc:
   ja: ブラウザ cookie 抽出ライブラリ。inline 優先で、ローカル読み取りはベストエフォート。ネイティブ Node アドオン不要、TypeScript 実装、クロスプラットフォーム (macOS/Windows/Linux)。
   ko: 브라우저 쿠키 추출 라이브러리. inline 우선이며 로컬 읽기는 최선으로 시도합니다. 네이티브 Node 애드온 없음, TypeScript, 크로스 플랫폼 (macOS/Windows/Linux).
   pl: Biblioteka do ekstrakcji plików cookie z przeglądarki. Najpierw inline, z najlepszym możliwym odczytem lokalnym. Bez natywnych dodatków Node, TypeScript, wieloplatformowa (macOS/Windows/Linux).
-  pt: Biblioteca de extração de cookies do navegador. Prioriza o modo inline com leituras locais best-effort. Sem addons nativos do Node, TypeScript, multiplataforma (macOS/Windows/Linux).
   pt-br: Biblioteca de extração de cookies do navegador. Prioriza o modo inline com leituras locais best-effort. Sem addons nativos do Node, TypeScript, multiplataforma (macOS/Windows/Linux).
   pt-pt: Biblioteca de extração de cookies do navegador. Dá prioridade ao modo inline com leituras locais best-effort. Sem addons nativos do Node, TypeScript, multiplataforma (macOS/Windows/Linux).
   ro: Bibliotecă pentru extragerea cookie-urilor din browser. Prioritate pentru modulul inline, cu citiri locale best-effort. Fără addon-uri native Node, TypeScript, multiplatformă (macOS/Windows/Linux).

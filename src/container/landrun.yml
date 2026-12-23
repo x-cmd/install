@@ -13,7 +13,6 @@ desc:
   ja: Landlock を使って Linux プロセスを実行するための軽量で安全なサンドボックス。firejail に似ていますが、カーネルレベルのセキュリティと最小限のオーバーヘッドを備えています。
   ko: Landlock을 사용해 Linux 프로세스를 실행하기 위한 가볍고 안전한 샌드박스입니다. firejail과 비슷하지만 커널 수준 보안과 최소한의 오버헤드를 제공합니다.
   pl: Lekki, bezpieczny sandbox do uruchamiania procesów Linuxa przy użyciu Landlocka. Coś jak firejail, ale z bezpieczeństwem na poziomie jądra i minimalnym narzutem.
-  pt: Um sandbox leve e seguro para executar processos Linux usando Landlock. Como firejail, mas com segurança no nível do kernel e sobrecarga mínima.
   pt-br: Um sandbox leve e seguro para executar processos Linux usando Landlock. Como firejail, mas com segurança no nível do kernel e sobrecarga mínima.
   pt-pt: Uma sandbox leve e segura para executar processos Linux usando Landlock. Como o firejail, mas com segurança ao nível do kernel e uma sobrecarga mínima.
   ro: Un sandbox ușor și sigur pentru rularea proceselor Linux folosind Landlock. Ca firejail, dar cu securitate la nivel de kernel și suprapunere minimă.

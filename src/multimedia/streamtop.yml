@@ -13,7 +13,6 @@ desc:
   ja: streamtop は HLS、DASH、IPTV、WHEP ストリームを監視する Rust 製の TUI/CLI — ケーブルプローブ、TR 101 290、SCTE-35、linter スコア、Prometheus メトリクス、CI 向けのサマリー JSON。
   ko: streamtop는 HLS, DASH, IPTV, WHEP 스트림을 모니터링하는 Rust 기반 TUI/CLI 입니다 — 와이어 프로브, TR 101 290, SCTE-35, linter 점수, Prometheus 메트릭, CI 친화적 요약 JSON.
   pl: streamtop to TUI/CLI w Rustie do monitorowania strumieni HLS, DASH, IPTV i WHEP — sondy przewodowe, TR 101 290, SCTE-35, wynik lintera, metryki Prometheus i podsumowanie JSON przyjazne CI.
-  pt: streamtop é uma TUI/CLI em Rust para monitorar streams HLS, DASH, IPTV e WHEP — sondas de fio, TR 101 290, SCTE-35, pontuação do linter, métricas do Prometheus e JSON de resumo amigável para CI.
   pt-br: streamtop é uma TUI/CLI em Rust para monitorar streams HLS, DASH, IPTV e WHEP — sondas de rede, TR 101 290, SCTE-35, pontuação do linter, métricas do Prometheus e JSON de resumo amigável para CI.
   pt-pt: streamtop é uma TUI/CLI em Rust para monitorizar streams HLS, DASH, IPTV e WHEP — sondas de rede, TR 101 290, SCTE-35, pontuação do linter, métricas Prometheus e JSON de resumo adequado a CI.
   ro: streamtop este o TUI/CLI în Rust pentru monitorizarea fluxurilor HLS, DASH, IPTV și WHEP — sonde pe cablu, TR 101 290, SCTE-35, scorul linterului, metrici Prometheus și JSON rezumat prietenos cu CI.

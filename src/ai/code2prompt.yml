@@ -13,7 +13,6 @@ desc:
   ja: コードベースを単一の LLM プロンプトに変換する Rust CLI。ソースツリー、Handlebars テンプレート、トークンカウント、Git 統合に対応し、Python SDK と MCP Server が付属します。
   ko: 코드베이스를 소스 트리, Handlebars 템플릿, 토큰 카운팅, Git 통합을 갖춘 하나의 LLM 프롬프트로 변환하는 Rust CLI이며, Python SDK와 MCP Server를 함께 제공합니다.
   pl: CLI w Rustie, które zamienia bazę kodu w jeden prompt LLM z drzewem źródeł, szablonami Handlebars, liczeniem tokenów i integracją z Gitem; dostarczany z Python SDK i MCP Server.
-  pt: Uma CLI em Rust que converte uma base de código em um único prompt de LLM com árvore de fontes, templates Handlebars, contagem de tokens e integração com Git; vem com Python SDK e MCP Server.
   pt-br: Uma CLI em Rust que converte uma base de código em um único prompt de LLM com árvore de fontes, templates Handlebars, contagem de tokens e integração com Git; vem com Python SDK e MCP Server.
   pt-pt: Uma CLI em Rust que converte uma base de código num único prompt de LLM com árvore de ficheiros-fonte, templates Handlebars, contagem de tokens e integração com Git; inclui Python SDK e MCP Server.
   ro: Un CLI în Rust care convertește o bază de cod într-un singur prompt LLM cu arbore de surse, șabloane Handlebars, numărare de tokeni și integrare Git; include Python SDK și MCP Server.

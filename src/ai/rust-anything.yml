@@ -13,7 +13,6 @@ desc:
   ja: 元プログラムの動作を記録・再生して出力の一致を検証し、コーディングエージェントによるアプリケーションの段階的な Rust 移行を支援
   ko: 원래 프로그램의 동작을 기록하고 재생해 동일한 출력을 검증함으로써 코딩 에이전트가 애플리케이션을 점진적으로 Rust로 재작성하도록 지원
   pl: Pomaga agentom programistycznym stopniowo przepisywać aplikacje na Rust, rejestrując i odtwarzając pierwotne zachowanie w celu zweryfikowania równoważnych wyników
-  pt: Ajuda agentes de programação a reescrever aplicações em Rust de forma incremental, gravando e reproduzindo o comportamento original para verificar resultados equivalentes
   pt-br: Ajuda agentes de programação a reescrever aplicações em Rust de forma incremental, gravando e reproduzindo o comportamento original para verificar resultados equivalentes
   pt-pt: Ajuda agentes de programação a reescrever aplicações em Rust de forma incremental, gravando e reproduzindo o comportamento original para verificar que os resultados são equivalentes
   ro: Ajută agenții de programare să rescrie incremental aplicațiile în Rust, înregistrând și reluând comportamentul original pentru a verifica rezultate echivalente

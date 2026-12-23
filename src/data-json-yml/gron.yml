@@ -13,7 +13,6 @@ desc:
   ja: gron は JSON を個々の代入に変換し、探したい内容を `grep` で探しやすくし、その絶対的な「パス」を確認できるようにします。大きな JSON を返す一方でドキュメントの酷い API の調査が容易になります
   ko: gron은 JSON을 개별 할당으로 변환하여 원하는 내용을 `grep`으로 찾고 절대적인 '경로'를 확인하기 쉽게 만듭니다. 거대한 JSON을 반환하지만 문서가 형편없는 API를 탐색하기 쉽게 해줍니다
   pl: gron zamienia JSON w pojedyncze przypisania, dzięki czemu łatwiej użyć `grep`, aby znaleźć szukane dane i zobaczyć ich bezwzględną 'ścieżkę'. Ułatwia eksplorację API zwracających ogromne porcje JSON, ale mających fatalną dokumentację
-  pt: gron transforma JSON em atribuições discretas, facilitando o uso de `grep` para encontrar o que você quer e ver o 'caminho' absoluto até ele. Facilita a exploração de APIs que retornam grandes blocos de JSON, mas têm documentação péssima
   pt-br: gron transforma JSON em atribuições discretas, facilitando o uso de `grep` para encontrar o que você quer e ver o 'caminho' absoluto até ele. Facilita a exploração de APIs que retornam grandes blocos de JSON, mas têm documentação péssima
   pt-pt: gron transforma JSON em atribuições discretas, facilitando o uso de `grep` para encontrar o que queres e ver o 'caminho' absoluto até lá. Facilita a exploração de APIs que devolvem grandes blocos de JSON, mas têm péssima documentação
   ro: gron transformă JSON-ul în atribuiri discrete, făcând mai ușoară căutarea cu `grep` a ceea ce cauți și vederea 'traseului' absolut până la el. Facilitează explorarea API-urilor care returnează blocuri mari de JSON, dar au documentație oribilă

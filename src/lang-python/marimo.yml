@@ -13,7 +13,6 @@ desc:
   ja: marimo はリアクティブな Python ノートブックです。セルを実行したり UI 要素を操作したりすると、marimo は依存するセルを自動的に実行(または陳腐化としてマーク)し、コードと出力を一貫した状態に保ちます
   ko: marimo는 반응형 Python 노트북으로, 셀을 실행하거나 UI 요소를 상호작용하면 marimo가 의존 셀을 자동으로 실행(또는 오래된 것으로 표시)하여 코드와 출력을 일관되게 유지합니다
   pl: "marimo to reaktywny notatnik Pythona: uruchom komórkę lub wejdź w interakcję z elementem UI, a marimo automatycznie uruchomi zależne komórki (lub oznaczy je jako nieaktualne), utrzymując spójność kodu i wyników"
-  pt: "marimo é um notebook reativo em Python: execute uma célula ou interaja com um elemento de UI e o marimo executa automaticamente as células dependentes (ou as marca como obsoletas), mantendo código e saídas consistentes"
   pt-br: "marimo é um notebook reativo em Python: execute uma célula ou interaja com um elemento de UI e o marimo executa automaticamente as células dependentes (ou as marca como obsoletas), mantendo código e saídas consistentes"
   pt-pt: "marimo é um notebook reativo em Python: executa uma célula ou interage com um elemento de UI e o marimo executa automaticamente as células dependentes (ou marca-as como obsoletas), mantendo código e saídas consistentes"
   ro: "marimo este un notebook reactiv în Python: rulează o celulă sau interacționează cu un element de UI, iar marimo rulează automat celulele dependente (sau le marchează ca învechite), păstrând consecvența dintre cod și rezultate"

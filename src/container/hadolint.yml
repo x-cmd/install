@@ -13,7 +13,6 @@ desc:
   ja: Dockerfile リンター。Dockerfile を解析して提案を行います（shellcheck を用いて RUN 指示内の bash コードをチェックできます）
   ko: Dockerfile 린터로, Dockerfile을 분석해 제안을 줄 수 있으며 (shellcheck를 기반으로 RUN 지시문의 bash 코드를 검사할 수 있습니다)
   pl: Linter Dockerfile, który potrafi analizować Dockerfile i udzielać sugestii (potrafi sprawdzać kod bash w instrukcji RUN na podstawie shellcheck)
-  pt: Linter de Dockerfile que pode analisar o Dockerfile e dar sugestões (pode verificar o código bash na instrução RUN com base no shellcheck)
   pt-br: Linter de Dockerfile que pode analisar o Dockerfile e dar sugestões (pode verificar o código bash na instrução RUN com base no shellcheck)
   pt-pt: Linter de Dockerfile que pode analisar o Dockerfile e dar sugestões (pode verificar o código bash na instrução RUN com base no shellcheck)
   ro: Linter Dockerfile care poate analiza Dockerfile și poate oferi sugestii (poate verifica codul bash din instrucțiunea RUN pe baza shellcheck)

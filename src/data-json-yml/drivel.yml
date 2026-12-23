@@ -12,7 +12,6 @@ desc:
   ja: drivel は Rust で書かれたコマンドラインツールで、サンプルの JSON (または JSON lines) ファイルからスキーマを推論し、推論したスキーマに基づいて合成データを生成します。
   ko: drivel은 Rust로 작성된 명령줄 도구로, 예제 JSON(또는 JSON lines) 파일에서 스키마를 추론하고 추론한 스키마를 바탕으로 합성 데이터를 생성합니다.
   pl: drivel to narzędzie wiersza poleceń napisane w Rustie do wywnioskowania schematu z przykładowego pliku JSON (lub JSON lines) i generowania danych syntetycznych na podstawie wywnioskowanego schematu.
-  pt: drivel é uma ferramenta de linha de comando escrita em Rust para inferir um esquema a partir de um arquivo JSON (ou JSON lines) de exemplo e gerar dados sintéticos com base no esquema inferido.
   pt-br: drivel é uma ferramenta de linha de comando escrita em Rust para inferir um esquema a partir de um arquivo JSON (ou JSON lines) de exemplo e gerar dados sintéticos com base no esquema inferido.
   pt-pt: drivel é uma ferramenta de linha de comandos escrita em Rust para inferir um esquema a partir de um ficheiro JSON (ou JSON lines) de exemplo e gerar dados sintéticos com base no esquema inferido.
   ro: drivel este un instrument de linie de comandă scris în Rust pentru a deduce o schemă dintr-un fișier JSON (sau JSON lines) de exemplu și a genera date sintetice pe baza schemei deduse.

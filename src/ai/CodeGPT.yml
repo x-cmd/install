@@ -13,7 +13,6 @@ desc:
   ja: Go で書かれた CLI で、ChatGPT AI（gpt-4.1、gpt-4o モデル）を使って git コミットメッセージの作成やコードレビュー要約の生成を行い、git の prepare-commit-msg フックを自動的にインストールします。
   ko: Go로 작성된 CLI로, ChatGPT AI(gpt-4.1, gpt-4o 모델)를 이용해 git 커밋 메시지를 작성하거나 코드 리뷰 요약을 생성하고, git prepare-commit-msg 훅을 자동으로 설치합니다.
   pl: CLI napisane w Go, które za pomocą AI ChatGPT (modele gpt-4.1, gpt-4o) pisze komunikaty commitów git lub tworzy podsumowanie recenzji kodu i automatycznie instaluje hook git prepare-commit-msg.
-  pt: Uma CLI escrita em Go que escreve mensagens de commit do git ou faz um resumo de revisão de código usando a IA do ChatGPT (modelos gpt-4.1, gpt-4o) e instala automaticamente um hook git prepare-commit-msg.
   pt-br: Uma CLI escrita em Go que escreve mensagens de commit do git ou faz um resumo de revisão de código usando a IA do ChatGPT (modelos gpt-4.1, gpt-4o) e instala automaticamente um hook git prepare-commit-msg.
   pt-pt: Uma CLI escrita em Go que escreve mensagens de commit do git ou faz um resumo de revisão de código por ti usando a IA do ChatGPT (modelos gpt-4.1, gpt-4o) e instala automaticamente um hook git prepare-commit-msg.
   ro: O CLI scris în Go care scrie mesaje de commit git sau realizează un rezumat al reviziei de cod folosind AI-ul ChatGPT (modelele gpt-4.1, gpt-4o) și instalează automat un hook git prepare-commit-msg.

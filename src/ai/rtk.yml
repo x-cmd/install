@@ -13,7 +13,6 @@ desc:
   ja: 一般的な開発コマンドで LLM トークン消費量を 60-90% 削減する CLI プロキシ。単一 Rust バイナリ、依存関係ゼロ
   ko: 일반적인 개발 명령에서 LLM 토큰 소비를 60-90% 줄이는 CLI 프록시. 단일 Rust 바이너리, 의존성 없음
   pl: Proxy CLI, które zmniejsza zużycie tokenów LLM o 60-90% przy typowych poleceniach deweloperskich. Jeden binarny plik Rust, zero zależności
-  pt: Proxy de CLI que reduz o consumo de tokens de LLM em 60-90% em comandos de desenvolvimento comuns. Binário Rust único, sem dependências
   pt-br: Proxy de CLI que reduz o consumo de tokens de LLM em 60-90% em comandos de desenvolvimento comuns. Binário Rust único, sem dependências
   pt-pt: Proxy de CLI que reduz o consumo de tokens de LLM em 60-90% em comandos de desenvolvimento comuns. Binário Rust único, sem dependências
   ro: Proxy CLI care reduce consumul de tokenuri LLM cu 60-90% la comenzile de dezvoltare uzuale. Un singur binar Rust, fără dependențe
