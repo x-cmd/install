@@ -13,7 +13,8 @@ desc:
   ja: Firejail は SUID サンドボックスプログラムで、Linux 名前空間、seccomp-bpf、Linux capability を使って信頼できないアプリケーションの実行環境を制限し、セキュリティ侵害のリスクを減らします
   ko: Firejail은 SUID 샌드박스 프로그램으로, Linux 네임스페이스, seccomp-bpf, Linux capability를 사용해 신뢰할 수 없는 애플리케이션의 실행 환경을 제한하여 보안 침해 위험을 줄입니다
   pl: Firejail to program piaskowy SUID, który zmniejsza ryzyko naruszeń bezpieczeństwa, ograniczając środowisko uruchomienia niezaufanych aplikacji za pomocą przestrzeni nazw Linux, seccomp-bpf i możliwości (capabilities) Linuksa
-  pt: O Firejail é um programa de sandbox SUID que reduz o risco de violações de segurança restringindo o ambiente de execução de aplicativos não confiáveis por meio de namespaces do Linux, seccomp-bpf e capabilities do Linux
+  pt-br: O Firejail é um programa de sandbox SUID que reduz o risco de violações de segurança restringindo o ambiente de execução de aplicativos não confiáveis por meio de namespaces do Linux, seccomp-bpf e capabilities do Linux
+  pt-pt: O Firejail é um programa de sandbox SUID que reduz o risco de violações de segurança ao restringir o ambiente de execução de aplicações não fidedignas através de namespaces do Linux, seccomp-bpf e capabilities do Linux
   ro: Firejail este un program sandbox SUID care reduce riscul breach-urilor de securitate restricționând mediul de execuție al aplicațiilor neîncrezute cu ajutorul spațiilor de nume Linux, seccomp-bpf și capability-urile Linux
   ru: Firejail — это программа-песочница с SUID, снижающая риск нарушений безопасности за счёт ограничения среды выполнения недоверенных приложений с помощью пространств имён Linux, seccomp-bpf и capability Linux
   th: Firejail เป็นโปรแกรม sandbox แบบ SUID ที่ลดความเสี่ยงของการละเมิดความปลอดภัยด้วยการจำกัดสภาพแวดล้อมการทำงานของแอปที่ไม่น่าเชื่อถือ โดยใช้ namespace ของ Linux, seccomp-bpf และ capability ของ Linux

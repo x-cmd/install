@@ -13,7 +13,8 @@ desc:
   ja: 純粋な Makefile だけで（bazel を使わずに）TensorFlow 1.10 を静的ライブラリとしてビルドし埋め込みやクロスコンパイルに対応
   ko: 순수한 Makefile만 사용하여( Bazel 없이) TensorFlow 1.10을 정적 라이브러리로 빌드하여 임베딩과 교차 컴파일을 지원합니다
   pl: Zbuduj TensorFlow 1.10 jako bibliotekę statyczną przy użyciu zwykłego Makefile (bez Bazel), do osadzania i kompilacji krzyżowej.
-  pt: Compilar o TensorFlow 1.10 como biblioteca estática usando apenas Makefile (sem Bazel), para incorporação e compilação cruzada.
+  pt-br: Compilar o TensorFlow 1.10 como biblioteca estática usando apenas Makefile (sem Bazel), para incorporação e compilação cruzada.
+  pt-pt: Compilar o TensorFlow 1.10 como biblioteca estática usando apenas um Makefile (sem Bazel), para embeber e fazer compilação cruzada.
   ro: Compilează TensorFlow 1.10 ca bibliotecă statică folosind doar Makefile (fără Bazel), pentru încorporare și compilare încrucișată.
   ru: Сборка TensorFlow 1.10 в виде статической библиотеки с помощью обычного Makefile (без Bazel), для встраивания и кросс-компиляции.
   th: สร้าง TensorFlow 1.10 เป็นไลบรารีสถิตโดยใช้ Makefile ธรรมดา (ไม่ต้องใช้ Bazel) เพื่อฝังและคอมไพล์ข้ามแพลตฟอร์ม

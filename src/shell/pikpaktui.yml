@@ -13,7 +13,8 @@ desc:
   ja: PikPak クラウドストレージ向けの TUI および CLI クライアント — 純 Rust で実装。OpenClaw 対応。ターミナルからファイルの閲覧、ダウンロード、アップロード、ストリーミング、管理ができます。
   ko: PikPak 클라우드 스토리지용 TUI 및 CLI 클라이언트 — 순수 Rust로 작성되었습니다. OpenClaw 친화적입니다. 터미널에서 파일을 찾아보고, 다운로드하고, 업로드하고, 스트리밍하고, 관리하세요.
   pl: Klient TUI i CLI dla chmury PikPak — napisany w czystym Rust. Przyjazny OpenClaw. Przeglądaj, pobieraj, przesyłaj, strumieniuj i zarządzaj plikami z terminala.
-  pt: Um cliente TUI e CLI para o armazenamento em nuvem PikPak — escrito em Rust puro. Compatível com OpenClaw. Navegue, baixe, envie, transmita e gerencie seus arquivos pelo terminal.
+  pt-br: Um cliente TUI e CLI para o armazenamento em nuvem PikPak — escrito em Rust puro. Compatível com OpenClaw. Navegue, baixe, envie, transmita e gerencie seus arquivos pelo terminal.
+  pt-pt: Um cliente TUI e CLI para o armazenamento na nuvem PikPak — escrito em Rust puro. Compatível com OpenClaw. Navega, descarrega, carrega, transmite e gere os teus ficheiros a partir do terminal.
   ro: Un client TUI și CLI pentru stocarea în cloud PikPak — scris în Rust pur. Prietenos cu OpenClaw. Răsfoiește, descarcă, încarcă, redă în flux și gestionează-ți fișierele din terminal.
   ru: TUI- и CLI-клиент для облачного хранилища PikPak — написан на чистом Rust. Совместим с OpenClaw. Просматривайте, скачивайте, загружайте, транслируйте и управляйте файлами из терминала.
   th: ไคลเอนต์ TUI และ CLI สำหรับที่เก็บข้อมูลบนคลาวด์ PikPak — เขียนด้วย Rust ล้วน เป็นมิตรกับ OpenClaw เรียกดู ดาวน์โหลด อัปโหลด สตรีม และจัดการไฟล์ของคุณจากเทอร์มินัล

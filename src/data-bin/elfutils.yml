@@ -12,7 +12,8 @@ desc:
   ja: elfutils は、ELF バイナリファイルの読み取り・作成・変更、GNU/Linux 上のプロセスとコアファイルの DWARF デバッグデータ、シンボル、スレッド状態、スタックトレースの検索と処理を行うユーティリティとライブラリの集合です
   ko: elfutils는 ELF 바이너리 파일을 읽고 만들고 수정하며, GNU/Linux에서 프로세스와 코어 파일의 DWARF 디버그 데이터, 심볼, 스레드 상태 및 스택 트레이스를 찾아 처리하는 유틸리티와 라이브러리 모음입니다.
   pl: elfutils to zestaw narzędzi i bibliotek do odczytu, tworzenia i modyfikacji plików binarnych ELF oraz do wyszukiwania i obsługi danych debugowania DWARF, symboli, stanu wątków i śladów stosu procesów i plików core w GNU/Linux
-  pt: elfutils é um conjunto de utilitários e bibliotecas para ler, criar e modificar arquivos binários ELF, e para localizar e tratar dados de depuração DWARF, símbolos, estado de threads e stacktraces de processos e arquivos core no GNU/Linux
+  pt-br: elfutils é um conjunto de utilitários e bibliotecas para ler, criar e modificar arquivos binários ELF, e para localizar e tratar dados de depuração DWARF, símbolos, estado de threads e stacktraces de processos e arquivos core no GNU/Linux
+  pt-pt: elfutils é um conjunto de utilitários e bibliotecas para ler, criar e modificar ficheiros binários ELF, e para localizar e tratar dados de depuração DWARF, símbolos, estado de threads e stacktraces de processos e ficheiros core no GNU/Linux
   ro: elfutils este o colecție de utilitare și biblioteci pentru citirea, crearea și modificarea fișierelor binare ELF, precum și pentru găsirea și gestionarea datelor de depanare DWARF, a simbolurilor, a stării firelor și a urmelor de stivă pentru procese și fișiere core în GNU/Linux
   ru: elfutils — набор утилит и библиотек для чтения, создания и изменения ELF-бинарных файлов, поиска и обработки отладочных данных DWARF, символов, состояния потоков и трассировок стека процессов и core-файлов в GNU/Linux
   th: elfutils เป็นชุดของเครื่องมือและไลบรารีสำหรับอ่าน สร้าง และแก้ไขไฟล์ไบนารี ELF ตลอดจนค้นหาและจัดการข้อมูลดีบัก DWARF สัญลักษณ์ สถานะเธรด และ stack trace ของกระบวนการและ core file บน GNU/Linux

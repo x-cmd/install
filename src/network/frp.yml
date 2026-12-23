@@ -13,7 +13,8 @@ desc:
   ja: frp は高速なリバースプロキシで、NAT やファイアウォールの内側にあるローカルサーバーをインターネットに公開できます
   ko: frp는 빠른 역방향 프록시로, NAT나 방화벽 뒤에 있는 로컬 서버를 인터넷에 노출할 수 있게 해줍니다
   pl: frp to szybki odwrotny proxy, który pozwala udostępnić w Internecie lokalny serwer znajdujący się za NAT lub zaporem ogniowym
-  pt: frp é um proxy reverso rápido que permite expor na Internet um servidor local localizado atrás de um NAT ou firewall
+  pt-br: frp é um proxy reverso rápido que permite expor na Internet um servidor local localizado atrás de um NAT ou firewall
+  pt-pt: frp é um proxy reverso rápido que permite expor na Internet um servidor local situado atrás de um NAT ou firewall
   ro: frp este un proxy invers rapid care vă permite să expuneți pe Internet un server local situat în spatele unui NAT sau firewall
   ru: frp — быстрый обратный прокси, позволяющий выставить в Интернет локальный сервер, находящийся за NAT или брандмауэром
   th: frp คือ reverse proxy ที่รวดเร็ว ช่วยให้คุณเปิดเผยเซิร์ฟเวอร์ในเครื่องที่อยู่หลัง NAT หรือไฟร์วอลล์สู่อินเทอร์เน็ตได้

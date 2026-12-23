@@ -13,7 +13,8 @@ desc:
   ja: Vegeta は一定のリクエストレートで HTTP サービスを検証する必要から生まれた、多角的な HTTP 負荷テストツールです。
   ko: Vegeta는 일정한 요청 속도로 HTTP 서비스를 부하 테스트할 필요에서 만들어진 다목적 HTTP 부하 테스트 도구입니다.
   pl: Vegeta to uniwersalne narzędzie do testów obciążeniowych HTTP, powstałe z potrzeby testowania usług HTTP przy stałym tempie żądań
-  pt: Vegeta é uma ferramenta versátil de teste de carga HTTP, criada a partir da necessidade de testar serviços HTTP com uma taxa de requisições constante
+  pt-br: Vegeta é uma ferramenta versátil de teste de carga HTTP, criada a partir da necessidade de testar serviços HTTP com uma taxa de requisições constante
+  pt-pt: Vegeta é uma ferramenta versátil de teste de carga HTTP, criada a partir da necessidade de testar serviços HTTP com uma taxa de pedidos constante
   ro: Vegeta este un instrument versatile de testare a încărcăturii HTTP, creat din nevoia de a testa serviciile HTTP cu o rată constantă de cereri
   ru: Vegeta — универсальный инструмент нагрузочного тестирования HTTP, созданный из необходимости тестировать HTTP-сервисы с постоянной частотой запросов
   th: Vegeta เป็นเครื่องมือทดสอบโหลด HTTP ที่หลากหลาย สร้างขึ้นจากความต้องการทดสอบบริการ HTTP ด้วยอัตราคำขอคงที่

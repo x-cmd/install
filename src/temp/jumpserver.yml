@@ -3,7 +3,7 @@ homepage: https://github.com/jumpserver/jumpserver
 license: GPL-3.0
 desc:
   cn: JumpServer 是广受欢迎的开源堡垒机，是符合 4A 规范的专业运维安全审计系统
-  en: JumpServer Privileged Access Management (PAM) Complying with 4A Secification
+  en: JumpServer Privileged Access Management (PAM) complying with the 4A specification
   cs: JumpServer je správa privilegovaného přístupu (PAM) vyhovující specifikaci 4A
   de: JumpServer ist eine Privileged Access Management (PAM)-Lösung, die der 4A-Spezifikation entspricht
   es: JumpServer es una solución de gestión de acceso privilegiado (PAM) que cumple la especificación 4A
@@ -13,7 +13,8 @@ desc:
   ja: JumpServer は 4A 仕様に準拠した特権アクセス管理 (PAM) ソリューションです
   ko: JumpServer는 4A 사양을 준수하는 권한 있는 액세스 관리(PAM) 솔루션입니다
   pl: JumpServer to rozwiązanie do zarządzania uprzywilejowanym dostępem (PAM) zgodne ze specyfikacją 4A
-  pt: O JumpServer é uma solução de Gerenciamento de Acesso Privilegiado (PAM) em conformidade com a especificação 4A
+  pt-br: O JumpServer é uma solução de Gerenciamento de Acesso Privilegiado (PAM) em conformidade com a especificação 4A
+  pt-pt: O JumpServer é uma solução de Gestão de Acesso Privilegiado (PAM) em conformidade com a especificação 4A
   ro: JumpServer este o soluție de management al accesului privilegiat (PAM) conformă cu specificația 4A
   ru: JumpServer — решение для управления привилегированным доступом (PAM), соответствующее спецификации 4A
   th: JumpServer คือโซลูชันการจัดการสิทธิ์เข้าถึงระดับพรีวิเลจ (PAM) ที่สอดคล้องกับข้อกำหนด 4A

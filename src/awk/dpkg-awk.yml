@@ -12,7 +12,8 @@ desc:
   ja: /var/lib/dpkg/{status,available} と Packages を解析する Gawk スクリプト
   ko: /var/lib/dpkg/{status,available} 및 Packages를 파싱하는 Gawk 스크립트
   pl: Skrypt Gawk do analizowania /var/lib/dpkg/{status,available} i Packages
-  pt: Script Gawk para analisar /var/lib/dpkg/{status,available} e Packages
+  pt-br: Script Gawk para analisar /var/lib/dpkg/{status,available} e Packages
+  pt-pt: Script Gawk para analisar /var/lib/dpkg/{status,available} e Packages
   ro: Script Gawk pentru analizarea /var/lib/dpkg/{status,available} și Packages
   ru: Скрипт Gawk для разбора /var/lib/dpkg/{status,available} и Packages
   th: สคริปต์ Gawk สำหรับแยกวิเคราะห์ /var/lib/dpkg/{status,available} และ Packages

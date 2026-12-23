@@ -13,7 +13,8 @@ desc:
   ja: kube-score は Kubernetes オブジェクト定義に対して静的コード解析を行うツールです
   ko: kube-score는 Kubernetes 오브젝트 정의에 대해 정적 코드 분석을 수행하는 도구입니다
   pl: kube-score to narzędzie wykonujące statyczną analizę kodu definicji obiektów Kubernetes
-  pt: kube-score é uma ferramenta que realiza análise estática de código das suas definições de objetos do Kubernetes
+  pt-br: kube-score é uma ferramenta que realiza análise estática de código das suas definições de objetos do Kubernetes
+  pt-pt: kube-score é uma ferramenta que realiza análise estática de código das tuas definições de objetos Kubernetes
   ro: kube-score este un instrument care efectuează analiza statică a codului definițiilor obiectelor Kubernetes
   ru: kube-score — инструмент статического анализа кода определений объектов Kubernetes
   th: kube-score เป็นเครื่องมือที่ทำการวิเคราะห์โค้ดแบบคงที่ของนิยามวัตถุ Kubernetes ของคุณ

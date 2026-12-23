@@ -12,7 +12,8 @@ desc:
   ja: 動的（または「ダック」）型付けと静的型付けの利点を両立することを目的とした、Python 向けのオプショナルな静的型チェッカーです
   ko: 동적(또는 '덕') 타이핑과 정적 타이핑의 장점을 결합하고자 하는 Python용 선택적 정적 타입 검사기
   pl: Opcjonalny statyczny checker typów dla Pythona, który łączy zalety typowania dynamicznego (lub „kaczego”) i statycznego
-  pt: Um verificador de tipos estático opcional para Python que visa combinar os benefícios da tipagem dinâmica (ou "duck") e da tipagem estática
+  pt-br: Um verificador de tipos estático opcional para Python que visa combinar os benefícios da tipagem dinâmica (ou "duck") e da tipagem estática
+  pt-pt: Um verificador de tipos estático opcional para Python que visa combinar as vantagens da tipagem dinâmica (ou "duck") e da tipagem estática
   ro: Un verificator de tipuri static opțional pentru Python, care urmărește să combine beneficiile tipăririi dinamice (sau „duck”) și ale celei statice
   ru: Необязательный статический анализатор типов для Python, стремящийся объединить преимущества динамической (или «утиной») и статической типизации
   th: ตัวตรวจสอบชนิดข้อมูลแบบคงที่ (static) ที่เป็นตัวเลือกสำหรับ Python ที่มุ่งรวมข้อดีของการพิมพ์แบบไดนามิก (หรือ "duck") กับการพิมพ์แบบคงที่

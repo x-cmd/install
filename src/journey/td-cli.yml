@@ -3,7 +3,7 @@ homepage: https://github.com/darrikonn/td-cli
 license: MIT
 desc:
   cn: 一个命令行待办事项管理器
-  en: A todo command line todo manager
+  en: A command-line todo manager
   cs: Nástroj pro správu úkolů v příkazovém řádku
   de: Ein Aufgabenverwalter für die Kommandozeile
   es: Un gestor de tareas de la línea de comandos
@@ -13,7 +13,8 @@ desc:
   ja: コマンドラインの ToDo マネージャー
   ko: 명령줄 할 일 관리자
   pl: Menedżer zadań w wierszu poleceń
-  pt: Um gerenciador de tarefas de linha de comando
+  pt-br: Um gerenciador de tarefas de linha de comando
+  pt-pt: Um gestor de tarefas de linha de comandos
   ro: Un manager de sarcini pentru linia de comandă
   ru: Менеджер задач для командной строки
   th: ตัวจัดการงานที่ต้องทำบนบรรทัดคำสั่ง

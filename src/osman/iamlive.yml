@@ -13,7 +13,8 @@ desc:
   ja: クライアント側モニタリング (CSM) または組み込みプロキシを使って、AWS、Azure、Google Cloud (GCP) の呼び出しから IAM ポリシーを生成します
   ko: 클라이언트 측 모니터링(CSM) 또는 내장 프록시를 사용하여 AWS, Azure, Google Cloud (GCP) 호출에서 IAM 정책을 생성합니다.
   pl: Generuje politykę IAM na podstawie wywołań AWS, Azure lub Google Cloud (GCP) przy użyciu monitorowania po stronie klienta (CSM) lub wbudowanego proxy
-  pt: Gera uma política de IAM a partir de chamadas para AWS, Azure ou Google Cloud (GCP) usando monitoramento do lado do cliente (CSM) ou proxy embutido
+  pt-br: Gera uma política de IAM a partir de chamadas para AWS, Azure ou Google Cloud (GCP) usando monitoramento do lado do cliente (CSM) ou proxy embutido
+  pt-pt: Gera uma política de IAM a partir de chamadas para AWS, Azure ou Google Cloud (GCP) através de monitorização do lado do cliente (CSM) ou de um proxy embebido
   ro: Generează o politică IAM din apelurile către AWS, Azure sau Google Cloud (GCP) folosind monitorizarea din partea clientului (CSM) sau un proxy încorporat
   ru: Создаёт политику IAM из вызовов AWS, Azure или Google Cloud (GCP) с помощью клиентского мониторинга (CSM) или встроенного прокси
   th: สร้างนโยบาย IAM จากการเรียกใช้ AWS, Azure หรือ Google Cloud (GCP) โดยใช้การตรวจสอบฝั่งไคลเอนต์ (CSM) หรือพร็อกซีแบบฝัง

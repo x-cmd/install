@@ -13,7 +13,8 @@ desc:
   ja: ws4sqlite はサーバーサイドアプリケーションで、1つ以上の SQLite ファイルに適用することで、REST（より properly は HTTP 上の JSON）経由でそれらの SQL クエリと文を実行できます
   ko: ws4sqlite는 서버 측 애플리케이션으로, 하나 이상의 SQLite 파일에 적용하여 REST(더 정확히는 HTTP 위의 JSON)를 통해 해당 파일에 SQL 쿼리와 문을 실행할 수 있게 합니다
   pl: ws4sqlite to aplikacja działająca po stronie serwera, która zastosowana do jednego lub więcej plików SQLite umożliwia wykonywanie na nich zapytań i instrukcji SQL przez REST (lub lepiej, JSON przez HTTP)
-  pt: ws4sqlite é uma aplicação do lado do servidor que, aplicada a um ou mais arquivos SQLite, permite executar consultas e instruções SQL neles via REST (ou melhor, JSON sobre HTTP)
+  pt-br: ws4sqlite é uma aplicação do lado do servidor que, aplicada a um ou mais arquivos SQLite, permite executar consultas e instruções SQL neles via REST (ou melhor, JSON sobre HTTP)
+  pt-pt: ws4sqlite é uma aplicação do lado do servidor que, aplicada a um ou mais ficheiros SQLite, permite executar neles consultas e instruções SQL via REST (ou melhor, JSON sobre HTTP)
   ro: ws4sqlite este o aplicație server-side care, aplicată unuia sau mai multor fișiere SQLite, permite executarea de interogări și instrucțiuni SQL pe acestea prin REST (sau mai bine, JSON prin HTTP)
   ru: ws4sqlite — серверное приложение, которое, будучи применено к одному или нескольким файлам SQLite, позволяет выполнять по ним SQL-запросы и операторы через REST (или, точнее, JSON поверх HTTP)
   th: ws4sqlite คือแอปพลิเคชันฝั่งเซิร์ฟเวอร์ที่เมื่อใช้กับไฟล์ SQLite หนึ่งหรือหลายไฟล์ จะสามารถเรียกใช้ SQL queries และ statements บนไฟล์เหล่านั้นผ่าน REST (หรือดีกว่าคือ JSON บน HTTP)

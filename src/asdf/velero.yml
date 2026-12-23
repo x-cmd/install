@@ -13,7 +13,8 @@ desc:
   ja: Velero は Kubernetes クラスターリソースと永続ボリュームを安全にバックアップ・復元し、災害復旧と移行を行うためのオープンソースツールです
   ko: Velero는 Kubernetes 클러스터 리소스와 영구 볼륨을 안전하게 백업하고 복원하며, 재해 복구와 마이그레이션을 수행하는 오픈 소스 도구입니다
   pl: Velero to narzędzie open source do bezpiecznego tworzenia kopii zapasowych i przywracania, odtwarzania po awariach oraz migrowania zasobów klastrów Kubernetes i woluminów trwałych
-  pt: O Velero é uma ferramenta de código aberto para fazer backup e restauração com segurança, recuperação de desastres e migração de recursos de clusters do Kubernetes e volumes persistentes
+  pt-br: O Velero é uma ferramenta de código aberto para fazer backup e restauração com segurança, recuperação de desastres e migração de recursos de clusters do Kubernetes e volumes persistentes
+  pt-pt: O Velero é uma ferramenta de código aberto para fazer cópias de segurança e restauros em segurança, recuperação de desastres e migração de recursos de clusters Kubernetes e volumes persistentes
   ro: Velero este un instrument open source pentru backup și restaurare sigure, recuperare în caz de dezastre și migrarea resurselor clusterelor Kubernetes și a volumelor persistente
   ru: Velero — инструмент с открытым исходным кодом для безопасного резервного копирования и восстановления, аварийного восстановления и миграции ресурсов кластеров Kubernetes и постоянных томов
   th: Velero เป็นเครื่องมือโอเพนซอร์สสำหรับสำรองและกู้คืนข้อมูลอย่างปลอดภัย ทำการกู้คืนภัยพิบัติ และย้ายทรัพยากรของคลัสเตอร์ Kubernetes กับโวลุ่มแบบถาวร

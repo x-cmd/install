@@ -13,7 +13,8 @@ desc:
   ja: kubecolor は kubectl コマンドの出力に色を付けるだけで、それ以外のことは何もしません
   ko: kubecolor는 kubectl 명령 출력에 색을 입힐 뿐 다른 작업은 하지 않습니다
   pl: kubecolor koloruje wyjście poleceń kubectl i nic więcej nie robi
-  pt: kubecolor colore a saída dos seus comandos kubectl e não faz mais nada
+  pt-br: kubecolor colore a saída dos seus comandos kubectl e não faz mais nada
+  pt-pt: kubecolor dá cor à saída dos teus comandos kubectl e não faz mais nada
   ro: kubecolor colorează ieșirea comenzilor kubectl și nu face nimic altceva
   ru: kubecolor раскрашивает вывод ваших команд kubectl и ничего больше не делает
   th: kubecolor เพิ่มสีให้ผลลัพธ์ของคำสั่ง kubectl ของคุณ และไม่ทำอย่างอื่น

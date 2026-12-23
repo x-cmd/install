@@ -13,7 +13,8 @@ desc:
   ja: k3d は Docker 内で k3s（Rancher Labs の軽量な Kubernetes ディストリビューション）を実行するための軽量なラッパーです
   ko: k3d는 Docker에서 k3s(Rancher Labs의 경량 Kubernetes 배포판)를 실행하기 위한 가벼운 래퍼입니다
   pl: k3d to lekki wrapper do uruchamiania k3s (minimalnej dystrybucji Kubernetes od Rancher Labs) w Dockerze
-  pt: k3d é um wrapper leve para executar o k3s (a distribuição mínima do Kubernetes da Rancher Labs) no Docker
+  pt-br: k3d é um wrapper leve para executar o k3s (a distribuição mínima do Kubernetes da Rancher Labs) no Docker
+  pt-pt: k3d é um wrapper leve para executar o k3s (a distribuição mínima de Kubernetes da Rancher Labs) no Docker
   ro: k3d este un wrapper ușor pentru a rula k3s (distribuția minimală Kubernetes de la Rancher Labs) în Docker
   ru: k3d — это лёгкая обёртка для запуска k3s (минимального дистрибутива Kubernetes от Rancher Labs) в Docker
   th: k3d เป็น wrapper แบบเบาที่ใช้รัน k3s (ดิสโทรบิวชัน Kubernetes ขนาดเล็กจาก Rancher Labs) ใน Docker

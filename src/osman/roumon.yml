@@ -13,7 +13,8 @@ desc:
   ja: pprof と termui を使った汎用の goroutine モニターです。
   ko: pprof와 termui를 사용하는 범용 goroutine 모니터입니다.
   pl: Uniwersalny monitor goroutine wykorzystujący pprof i termui
-  pt: Monitor universal de goroutines usando pprof e termui
+  pt-br: Monitor universal de goroutines usando pprof e termui
+  pt-pt: Monitor universal de goroutines com pprof e termui
   ro: Monitor universal de goroutine care folosește pprof și termui
   ru: Универсальный монитор горутин на базе pprof и termui
   th: ตัวตรวจสอบ goroutine สากลที่ใช้ pprof และ termui

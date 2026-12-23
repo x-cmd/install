@@ -3,7 +3,7 @@ homepage: https://github.com/nalgeon/sqlean
 license: MIT
 desc:
   cn: sqlean 是 sqlite 的扩展集合
-  en: sqlean is an extended collection of sqlite
+  en: sqlean is an extended collection of SQLite extensions
   cs: sqlean je rozšířená kolekce sqlite
   de: sqlean ist eine erweiterte Sammlung von sqlite
   es: sqlean es una colección ampliada de extensiones de sqlite
@@ -13,7 +13,8 @@ desc:
   ja: sqlean は sqlite の拡張機能集です
   ko: sqlean은 확장된 sqlite 확장 모음입니다
   pl: sqlean to rozszerzona kolekcja rozszerzeń sqlite
-  pt: sqlean é uma coleção ampliada de extensões do sqlite
+  pt-br: sqlean é uma coleção ampliada de extensões do sqlite
+  pt-pt: sqlean é uma coleção alargada de extensões do sqlite
   ro: sqlean este o colecție extinsă de extensii pentru sqlite
   ru: sqlean — расширенная коллекция расширений для sqlite
   th: sqlean คือชุดส่วนขยายของ sqlite

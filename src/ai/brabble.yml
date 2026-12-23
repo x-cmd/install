@@ -3,7 +3,7 @@ homepage: https://github.com/steipete/brabble
 license: mit
 desc:
   cn: Star Trek 式的对话 Agent，可在触发命令后运行钩子，完全本地运行
-  en: '"Hey, Computer" from Star Trek. Talk to your agent. Run hooks after trigger comands. Runs locally, cause shit''s scary.'
+  en: '"Hey, Computer" from Star Trek. Talk to your agent. Run hooks after trigger commands. Runs locally, cause shit''s scary.'
   cs: "\"Hey, Computer\" ze Star Treku. Mluvte se svým agentem. Spouštějte hooky po spouštěcích příkazech. Běží lokálně, protože ta věc je děsivá."
   de: "\"Hey, Computer\" aus Star Trek. Sprechen Sie mit Ihrem Agenten. Hooks nach Auslösebefehlen ausführen. Läuft lokal, weil das Zeug gruselig ist."
   es: "\"Hey, Computer\" de Star Trek. Habla con tu agente. Ejecuta hooks después de los comandos de activación. Se ejecuta localmente, porque esas cosas dan miedo."
@@ -13,7 +13,8 @@ desc:
   ja: Star Trek の「Hey, Computer」。エージェントと話そう。トリガーコマンドの後にフックを実行。ローカルで動くのは、怖いものだから。
   ko: Star Trek의 "Hey, Computer". 에이전트와 대화하세요. 트리거 명령 후에 훅을 실행합니다. 무서운 일이니까 로컬에서 실행됩니다.
   pl: "\"Hey, Computer\" ze Star Treka. Rozmawiaj ze swoim agentem. Uruchamiaj hooki po komendach wyzwalających. Działa lokalnie, bo to jest przerażające."
-  pt: "\"Hey, Computer\" de Star Trek. Converse com seu agente. Execute hooks após comandos de gatilho. Roda localmente, porque isso é assustador."
+  pt-br: "\"Hey, Computer\" de Star Trek. Converse com seu agente. Execute hooks após comandos de gatilho. Roda localmente, porque isso é assustador."
+  pt-pt: "\"Hey, Computer\" de Star Trek. Fala com o teu agente. Executa hooks após comandos de ativação. Corre localmente, porque isto mete medo."
   ro: "\"Hey, Computer\" din Star Trek. Vorbește cu agentul tău. Rulează hook-uri după comenzile de declanșare. Rulează local, pentru că e înfiorător."
   ru: "\"Hey, Computer\" из Star Trek. Поговорите со своим агентом. Запускайте хуки после команд-триггеров. Работает локально, потому что это жутко."
   th: "\"Hey, Computer\" จาก Star Trek คุยกับเอเจนต์ของคุณ รัน hook หลังคำสั่งกระตุ้น ทำงานในเครื่อง เพราะของแบบนี้น่ากลัว"

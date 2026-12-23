@@ -13,7 +13,8 @@ desc:
   ja: Dockerイメージやレイヤーの中身を調査し、Docker/OCIイメージのサイズを縮小する方法を見つけるツール
   ko: Docker 이미지, 레이어 내용물을 탐색하고 Docker/OCI 이미지 크기를 줄이는 방법을 찾는 도구
   pl: Narzędzie do przeglądania obrazu Docker, zawartości warstw i odkrywania sposobów zmniejszenia rozmiaru obrazu Docker/OCI
-  pt: Uma ferramenta para explorar uma imagem Docker, o conteúdo das camadas e descobrir maneiras de reduzir o tamanho da sua imagem Docker/OCI
+  pt-br: Uma ferramenta para explorar uma imagem Docker, o conteúdo das camadas e descobrir maneiras de reduzir o tamanho da sua imagem Docker/OCI
+  pt-pt: Uma ferramenta para explorar uma imagem Docker, o conteúdo das camadas e descobrir formas de reduzir o tamanho da tua imagem Docker/OCI
   ro: Un instrument pentru explorarea unei imagini Docker, a conținutului straturilor și a descoperirii de modalități de a micșora dimensiunea imaginii Docker/OCI
   ru: Инструмент для исследования Docker-образа, содержимого слоёв и поиска способов уменьшить размер вашего Docker/OCI-образа
   th: เครื่องมือสำหรับสำรวจอิมเมจ Docker เนื้อหาของเลเยอร์ และค้นหาวิธีลดขนาดอิมเมจ Docker/OCI ของคุณ

@@ -13,7 +13,8 @@ desc:
   ja: Sonobuoy は、アクセス可能で非破壊的な方法で一連の構成テストを実行し、Kubernetes クラスタの状態を理解しやすくする診断ツールです
   ko: Sonobuoy는 다양한 구성 테스트를 접근 가능하고 비파괴적인 방식으로 실행하여 Kubernetes 클러스터 상태를 파악하기 쉽게 하는 진단 도구입니다
   pl: Sonobuoy to narzędzie diagnostyczne, które ułatwia zrozumienie stanu klastra Kubernetes, uruchamiając zestaw testów konfiguracji w dostępny i niedestrukcyjny sposób
-  pt: Sonobuoy é uma ferramenta de diagnóstico que facilita a compreensão do estado de um cluster do Kubernetes executando uma seleção de testes de configuração de forma acessível e não destrutiva
+  pt-br: Sonobuoy é uma ferramenta de diagnóstico que facilita a compreensão do estado de um cluster do Kubernetes executando uma seleção de testes de configuração de forma acessível e não destrutiva
+  pt-pt: Sonobuoy é uma ferramenta de diagnóstico que facilita a compreensão do estado de um cluster Kubernetes ao executar uma seleção de testes de configuração de forma acessível e não destrutiva
   ro: Sonobuoy este un instrument de diagnostic care facilitează înțelegerea stării unui cluster Kubernetes prin rularea unei selecții de teste de configurație într-un mod accesibil și nedistructiv
   ru: Sonobuoy — диагностический инструмент, который упрощает понимание состояния кластера Kubernetes, запуская набор конфигурационных тестов доступным и неразрушающим способом
   th: Sonobuoy คือเครื่องมือวินิจฉัยที่ช่วยให้เข้าใจสถานะของคลัสเตอร์ Kubernetes ได้ง่ายขึ้น โดยการรันชุดการทดสอบการตั้งค่าแบบเข้าถึงได้และไม่ทำลายระบบ

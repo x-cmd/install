@@ -13,7 +13,8 @@ desc:
   ja: ローカル LLM 向けの最も簡単な Rust インターフェースと、確率的 LLM のpirationから決定論的シグナルを取り出すインターフェース
   ko: 로컬 LLM을 위한 가장 쉬운 Rust 인터페이스이자 확률적 LLM 바이브에서 결정적 신호를 얻는 인터페이스
   pl: Najprostszy interfejs Rust dla lokalnych LLM i interfejs do deterministycznych sygnałów z probabilistycznych wibracji LLM
-  pt: A interface Rust mais simples para LLMs locais e uma interface para sinais determinísticos a partir de vibes de LLMs probabilísticos
+  pt-br: A interface Rust mais simples para LLMs locais e uma interface para sinais determinísticos a partir de vibes de LLMs probabilísticos
+  pt-pt: A interface Rust mais simples para LLMs locais e uma interface para sinais determinísticos a partir de vibes de LLMs probabilísticos
   ro: Cea mai simplă interfață Rust pentru LLM-uri locale și o interfață pentru semnale deterministe din vibrații probabilistice de LLM
   ru: Самый простой интерфейс Rust для локальных LLM и интерфейс для детерминированных сигналов из вероятностных LLM
   th: อินเทอร์เฟซ Rust ที่ง่ายที่สุดสำหรับ LLM ในเครื่อง และอินเทอร์เฟซสำหรับสัญญาณเชิงกำหนดจาก LLM ที่มีความน่าจะเป็น

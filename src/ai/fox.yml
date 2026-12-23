@@ -13,7 +13,8 @@ desc:
   ja: 高性能なローカル LLM 推論サーバーで、Ollama の直接的な代替。プレフィックスキャッシュと連続バッチ処理により、より低い TTFT と高いスループットを実現します。
   ko: 고성능 로컬 LLM 추론 서버로 Ollama의 직접 대체제, 프리픽스 캐싱과 연속 배치 처리로 더 낮은 TTFT와 더 높은 처리량을 제공합니다.
   pl: Wydajny lokalny serwer wnioskowania LLM i bezpośredni zamiennik Ollama, z niższym TTFT i wyższą przepustowością dzięki buforowaniu prefiksów i ciągłemu batchowaniu.
-  pt: Servidor local de inferência de LLM de alto desempenho e substituto direto do Ollama, com menor TTFT e maior vazão graças ao cache de prefixos e ao batching contínuo
+  pt-br: Servidor local de inferência de LLM de alto desempenho e substituto direto do Ollama, com menor TTFT e maior vazão graças ao cache de prefixos e ao batching contínuo
+  pt-pt: Servidor local de inferência de LLM de alto desempenho e substituto direto do Ollama, com menor TTFT e maior débito graças à cache de prefixos e ao batching contínuo
   ro: Server local de inferență LLM de înaltă performanță și înlocuitor direct pentru Ollama, cu TTFT mai mic și debit mai mare datorită memorării în cache a prefixelor și procesării continue în loturi
   ru: Высокопроизводительный локальный сервер инференса LLM и прямая замена Ollama, с меньшим TTFT и большей пропускной способностью за счёт префиксного кэширования и непрерывной пакетной обработки
   th: เซิร์ฟเวอร์อินเฟอเรนซ์ LLM ในเครื่องประสิทธิภาพสูงและตัวแทน Ollama โดยตรง ให้ TTFT ต่ำกว่าและปริมาณงานสูงกว่าด้วยพรีฟิกซ์แคชและการประมวลผลแบบต่อเนื่อง

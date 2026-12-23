@@ -2,8 +2,8 @@ lang: Python
 homepage: https://github.com/tmux-python/tmuxp
 license: MIT
 desc:
-  cn: ession manager for tmux, which allows users to save and load tmux sessions through simple configuration files
-  en: tmux 的 Session Manager，允许用户通过简单的配置文件保存和加载 tmux 会话
+  cn: tmux 的 Session Manager，允许用户通过简单的配置文件保存和加载 tmux 会话
+  en: Session manager for tmux, which allows users to save and load tmux sessions through simple configuration files
   cs: Správce relací pro tmux, který uživatelům umožňuje ukládat a načítat relace tmux pomocí jednoduchých konfiguračních souborů
   de: Session-Manager für tmux, mit dem Benutzer tmux-Sessions über einfache Konfigurationsdateien speichern und laden können
   es: Gestor de sesiones para tmux, que permite a los usuarios guardar y cargar sesiones de tmux mediante simples archivos de configuración
@@ -13,7 +13,8 @@ desc:
   ja: tmux のセッションマネージャーで、簡単な設定ファイルを使って tmux セッションを保存して読み込めます
   ko: tmux용 세션 관리자로, 간단한 설정 파일을 통해 tmux 세션을 저장하고 불러올 수 있습니다
   pl: Menedżer sesji dla tmux, który pozwala użytkownikom zapisywać i wczytywać sesje tmux za pomocą prostych plików konfiguracyjnych
-  pt: Gerenciador de sessões para tmux, que permite aos usuários salvar e carregar sessões do tmux por meio de simples arquivos de configuração
+  pt-br: Gerenciador de sessões para tmux, que permite aos usuários salvar e carregar sessões do tmux por meio de simples arquivos de configuração
+  pt-pt: Gestor de sessões para tmux, que permite aos utilizadores guardar e carregar sessões do tmux através de ficheiros de configuração simples
   ro: Manager de sesiuni pentru tmux, care permite utilizatorilor să salveze și să încarce sesiuni tmux prin fișiere de configurare simple
   ru: Менеджер сессий для tmux, позволяющий пользователям сохранять и загружать сессии tmux с помощью простых файлов конфигурации
   th: ตัวจัดการเซสชันสำหรับ tmux ที่ให้ผู้ใช้บันทึกและโหลดเซสชัน tmux ผ่านไฟล์การกำหนดค่าอย่างง่ายดาย

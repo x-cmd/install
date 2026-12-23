@@ -13,7 +13,8 @@ desc:
   ja: Obscura は AI エージェントとウェブスクレイピング向けのオープンソースのヘッドレスブラウザエンジンで、Rust と組み込み V8 で書かれ、CDP / Puppeteer / Playwright に対応し、フィンガープリント防止とトラッカー遮断が内蔵されています。
   ko: Obscura는 AI 에이전트와 웹 스크래핑을 위한 오픈 소스 헤드리스 브라우저 엔진으로, Rust와 내장 V8로 제작되었으며 CDP / Puppeteer / Playwright를 지원하고 안티 핑거프린팅과 트래커 차단이 내장되어 있습니다.
   pl: Obscura to otwartoźródłowa bezgłowa silnik przeglądarki dla agentów AI i scrapowania stron, zbudowany w Rust z osadzonym V8, obsługujący CDP / Puppeteer / Playwright, z wbudowaną ochroną przed odciskami palców i blokowaniem trackerów.
-  pt: Obscura é um motor de navegador headless de código aberto para agentes de IA e web scraping, construído em Rust com V8 embutido, com suporte a CDP / Puppeteer / Playwright, com anti-fingerprinting e bloqueio de rastreadores integrados.
+  pt-br: Obscura é um motor de navegador headless de código aberto para agentes de IA e web scraping, construído em Rust com V8 embutido, com suporte a CDP / Puppeteer / Playwright, com anti-fingerprinting e bloqueio de rastreadores integrados.
+  pt-pt: Obscura é um motor de navegador headless open source para agentes de IA e web scraping, construído em Rust com V8 embebido, com suporte a CDP / Puppeteer / Playwright, com anti-fingerprinting e bloqueio de rastreadores integrados.
   ro: Obscura este un motor de browser headless open source pentru agenți AI și web scraping, construit în Rust cu V8 încorporat, care acceptă CDP / Puppeteer / Playwright, cu protecție anti-fingerprint și blocarea trackerelor integrate.
   ru: Obscura — это движок headless-браузера с открытым исходным кодом для ИИ-агентов и веб-скрейпинга, написанный на Rust со встроенным V8, поддерживающий CDP / Puppeteer / Playwright, со встроенной защитой от fingerprinting и блокировкой трекеров.
   th: Obscura เป็นเอนจินเบราว์เซอร์แบบไม่มีส่วนหัวโอเพนซอร์สสำหรับเอไอเอเจนต์และการเก็บข้อมูลเว็บ สร้างด้วย Rust พร้อม V8 ฝังตัว รองรับ CDP / Puppeteer / Playwright พร้อมระบบป้องกันการพิมพ์ลายนิ้วมือและบล็อกตัวติดตามในตัว

@@ -13,7 +13,8 @@ desc:
   ja: PRoot の Rust 実装で、ptrace ベースのサンドボックスです。
   ko: PRoot의 Rust 구현으로, ptrace 기반 샌드박스입니다.
   pl: Implementacja PRoot w Rust, piaskownica oparta na ptrace
-  pt: Implementação do PRoot em Rust, um sandbox baseado em ptrace
+  pt-br: Implementação do PRoot em Rust, um sandbox baseado em ptrace
+  pt-pt: Implementação do PRoot em Rust, uma sandbox baseada em ptrace
   ro: Implementarea PRoot în Rust, o mașină virtuală izolată bazată pe ptrace
   ru: Реализация PRoot на Rust, песочница на базе ptrace
   th: การแยกส่วนเว็บแบบแยกขั้วของ PRoot ในภาษา Rust ซึ่งเป็น sandbox ที่ใช้ ptrace

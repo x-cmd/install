@@ -13,7 +13,8 @@ desc:
   ja: WeChat SILK 音声コンバーター — Python 依存なしの単一 Rust バイナリ、SILK と WAV/MP3/Opus/AAC の相互変換、形式検出、バッチ処理
   ko: WeChat SILK 오디오 변환기 — Python 의존성 없는 단일 Rust 바이너리, SILK와 WAV/MP3/Opus/AAC 상호 변환, 형식 감지, 배치 처리
   pl: Konwerter dźwięku WeChat SILK — pojedynczy plik binarny Rust bez zależności od Pythona; dekodowanie i kodowanie SILK do i z WAV/MP3/Opus/AAC, wykrywanie formatu, przetwarzanie wsadowe
-  pt: Conversor de áudio WeChat SILK — único binário Rust, sem dependências de Python; decodifica e codifica SILK para e de WAV/MP3/Opus/AAC, detecta o formato, processa em lotes
+  pt-br: Conversor de áudio WeChat SILK — único binário Rust, sem dependências de Python; decodifica e codifica SILK para e de WAV/MP3/Opus/AAC, detecta o formato, processa em lotes
+  pt-pt: Conversor de áudio WeChat SILK — um único binário Rust, sem dependências de Python; descodifica e codifica SILK de e para WAV/MP3/Opus/AAC, deteta o formato, processa em lote
   ro: Convertor audio WeChat SILK — binar Rust unic, fără dependențe Python; decodare și codare SILK către și din WAV/MP3/Opus/AAC, detectarea formatului, procesare în lot
   ru: Конвертер аудио WeChat SILK — один бинарник на Rust без зависимостей от Python; декодирование и кодирование SILK в WAV/MP3/Opus/AAC и обратно, определение формата, пакетная обработка
   th: ตัวแปลงเสียง WeChat SILK — ไบนารี Rust ไฟล์เดียว ไม่ต้องพึ่ง Python; ถอดรหัสและเข้ารหัส SILK ไปยังและกลับจาก WAV/MP3/Opus/AAC ตรวจจับรูปแบบ ประมวลผลแบบชุด

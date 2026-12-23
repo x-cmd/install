@@ -12,7 +12,8 @@ desc:
   ja: postgres のマイグレーション管理、Supabase のローカル実行、edge 関数のデプロイ。Postgres のバックアップ。データベーススキーマから型の生成
   ko: postgres 마이그레이션 관리, Supabase 로컬 실행, edge 함수 배포. Postgres 백업. 데이터베이스 스키마에서 타입 생성
   pl: Zarządzaj migracjami postgres, uruchamiaj Supabase lokalnie, wdrażaj funkcje edge. Kopie zapasowe Postgres. Generowanie typów ze schematu bazy danych
-  pt: Gerencie migrações do postgres, execute o Supabase localmente, implant edge functions. Backups do Postgres. Gerando tipos a partir do esquema do banco de dados
+  pt-br: Gerencie migrações do postgres, execute o Supabase localmente, implante edge functions. Backups do Postgres. Gerando tipos a partir do esquema do banco de dados
+  pt-pt: Gere migrações do postgres, executa o Supabase localmente e faz deploy de edge functions. Backups do Postgres. Geração de tipos a partir do esquema da base de dados
   ro: Gestionați migrările postgres, rulați Supabase local, deployați funcții edge. Copii de rezervă Postgres. Generarea tipurilor din schema bazei de date
   ru: Управление миграциями postgres, локальный запуск Supabase, развёртывание edge-функций. Резервные копии Postgres. Генерация типов из схемы базы данных
   th: จัดการการย้ายข้อมูล postgres, เรียกใช้ Supabase ในเครื่อง, ปล่อย edge functions. สำรองข้อมูล Postgres. สร้างชนิดข้อมูลจากสคีมาฐานข้อมูล

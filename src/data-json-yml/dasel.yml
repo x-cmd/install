@@ -13,7 +13,8 @@ desc:
   ja: 単一のツールで JSON、TOML、YAML、XML、CSV ファイルからデータを選択・追加・削除できます。形式間の変換に対応し、Go パッケージとしても利用できます。
   ko: 하나의 도구로 JSON, TOML, YAML, XML 및 CSV 파일에서 데이터를 선택, 삽입, 삭제할 수 있습니다. 형식 간 변환을 지원하며 Go 패키지로도 사용할 수 있습니다.
   pl: Wybieraj, umieszczaj i usuwaj dane z plików JSON, TOML, YAML, XML i CSV jednym narzędziem. Obsługuje konwersję między formatami i może być używany jako pakiet Go.
-  pt: Selecione, insira e exclua dados de arquivos JSON, TOML, YAML, XML e CSV com uma única ferramenta. Suporta conversão entre formatos e pode ser usado como pacote Go.
+  pt-br: Selecione, insira e exclua dados de arquivos JSON, TOML, YAML, XML e CSV com uma única ferramenta. Suporta conversão entre formatos e pode ser usado como pacote Go.
+  pt-pt: Seleciona, insere e elimina dados de ficheiros JSON, TOML, YAML, XML e CSV com uma única ferramenta. Suporta a conversão entre formatos e pode ser usado como pacote Go.
   ro: Selectați, introduceți și ștergeți date din fișiere JSON, TOML, YAML, XML și CSV cu un singur instrument. Acceptă conversia între formate și poate fi folosit ca pachet Go.
   ru: Выбирайте, помещайте и удаляйте данные из файлов JSON, TOML, YAML, XML и CSV одним инструментом. Поддерживает преобразование между форматами и может использоваться как пакет Go.
   th: เลือก ใส่ และลบข้อมูลจากไฟล์ JSON, TOML, YAML, XML และ CSV ด้วยเครื่องมือเดียว รองรับการแปลงระหว่างรูปแบบ และใช้เป็นแพ็กเกจ Go ได้

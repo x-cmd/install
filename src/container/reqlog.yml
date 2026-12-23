@@ -13,7 +13,8 @@ desc:
   ja: リクエスト ID、トレース ID、キー/値検索を使って、ファイル、Docker コンテナ、リモートホスト間でログを検索・追跡・ストリーミングする高速な CLI。
   ko: 요청 ID, 트레이스 ID, 키/값 검색을 사용해 파일, Docker 컨테이너, 원격 호스트 전반에서 로그를 검색하고 추적하며 스트리밍하는 빠른 CLI.
   pl: Szybkie CLI do wyszukiwania, śledzenia i strumieniowania logów w plikach, kontenerach Docker i zdalnych hostach przy użyciu identyfikatorów żądań, identyfikatorów śledzenia oraz wyszukiwania po kluczu i wartości.
-  pt: CLI rápida para pesquisar, rastrear e transmitir logs em arquivos, contêineres Docker e hosts remotos usando IDs de requisição, IDs de rastreamento e busca por chave/valor.
+  pt-br: CLI rápida para pesquisar, rastrear e transmitir logs em arquivos, contêineres Docker e hosts remotos usando IDs de requisição, IDs de rastreamento e busca por chave/valor.
+  pt-pt: CLI rápida para pesquisar, rastrear e transmitir logs em ficheiros, contentores Docker e hosts remotos usando IDs de pedido, IDs de rastreio e pesquisa por chave/valor.
   ro: CLI rapid pentru căutarea, urmărirea și streamingul logurilor în fișiere, containere Docker și gazde remote folosind ID-uri de cerere, ID-uri de urmărire și căutare cheie/valoare.
   ru: Быстрый CLI для поиска, трассировки и потоковой передачи логов по файлам, контейнерам Docker и удалённым узлам с использованием request ID, trace ID и поиска по ключу/значению.
   th: CLI ที่รวดเร็วสำหรับค้นหา ติดตาม และสตรีมบันทึกข้อมูลข้ามไฟล์ คอนเทนเนอร์ Docker และโฮสต์ระยะไกล โดยใช้ request ID, trace ID และการค้นหาแบบคีย์/ค่า.

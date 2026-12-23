@@ -13,7 +13,8 @@ desc:
   ja: wait-on は、ファイル、ポート、ソケット、http(s) リソースが利用可能になるまで待つ、クロスプラットフォームのコマンドラインツール兼 Node.js API です。
   ko: wait-on은(는) 파일, 포트, 소켓 및 http(s) 리소스를 사용할 수 있게 될 때까지 기다리는 크로스 플랫폼 명령줄 유틸리티이자 Node.js API입니다.
   pl: wait-on to wieloplatformowe narzędzie wiersza poleceń i API Node.js, które czeka, aż pliki, porty, gniazda i zasoby http(s) staną się dostępne
-  pt: wait-on é um utilitário de linha de comando multiplataforma e uma API do Node.js que espera até que arquivos, portas, sockets e recursos http(s) fiquem disponíveis
+  pt-br: wait-on é um utilitário de linha de comando multiplataforma e uma API do Node.js que espera até que arquivos, portas, sockets e recursos http(s) fiquem disponíveis
+  pt-pt: wait-on é um utilitário de linha de comandos multiplataforma e uma API Node.js que aguarda até que ficheiros, portas, sockets e recursos http(s) fiquem disponíveis
   ro: wait-on este un utilitar multiplatformă de linie de comandă și o API Node.js care așteaptă ca fișierele, porturile, socketurile și resursele http(s) să devină disponibile
   ru: wait-on — кроссплатформенная утилита командной строки и API Node.js, которая ждёт доступности файлов, портов, сокетов и ресурсов http(s)
   th: wait-on เป็นยูทิลิตี้บรรทัดคำสั่งข้ามแพลตฟอร์มและ API ของ Node.js ที่จะรอให้ไฟล์ พอร์ต ซ็อกเก็ต และทรัพยากร http(s) พร้อมใช้งาน

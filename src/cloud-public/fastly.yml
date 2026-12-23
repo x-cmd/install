@@ -11,7 +11,8 @@ desc:
   ja: fastly は Fastly API と対話するためのオープンソースのコマンドラインツールです。サービスの作成、バックエンドとドメインの管理、VCL のアップロード、Compute パッケージのビルドとデプロイに使用します
   ko: fastly는 Fastly API와 상호작용하기 위한 오픈소스 명령줄 도구입니다. 서비스 생성, 백엔드 및 도메인 관리, VCL 업로드, Compute 패키지 빌드 및 배포에 사용합니다
   pl: fastly to narzędzie wiersza poleceń o otwartym kodzie do interakcji z API Fastly. Używaj go do tworzenia usług, zarządzania backendami i domenami, przesyłania VCL oraz budowania i wdrażania pakietów Compute
-  pt: O fastly é uma ferramenta de linha de comando de código aberto para interagir com a API do Fastly. Use-o para criar serviços, gerenciar backends e domínios, enviar VCL ou compilar e implantar pacotes do Compute
+  pt-br: O fastly é uma ferramenta de linha de comando de código aberto para interagir com a API do Fastly. Use-o para criar serviços, gerenciar backends e domínios, enviar VCL ou compilar e implantar pacotes do Compute
+  pt-pt: O fastly é uma ferramenta de linha de comandos de código aberto para interagir com a API do Fastly. Usa-o para criar serviços, gerir backends e domínios, enviar VCL ou compilar e implementar pacotes do Compute
   ro: fastly este un instrument de linie de comandă open source pentru interacțiunea cu API-ul Fastly. Folosiți-l pentru a crea servicii, a gestiona backenduri și domenii, a încărca VCL sau a construi și a implementa pachete Compute
   ru: fastly — это инструмент командной строки с открытым исходным кодом для работы с Fastly API. Используйте его для создания сервисов, управления бэкендами и доменами, загрузки VCL, а также сборки и развёртывания пакетов Compute
   th: fastly เป็นเครื่องมือบรรทัดคำสั่งโอเพนซอร์สสำหรับโต้ตอบกับ Fastly API ใช้เพื่อสร้างบริการ จัดการ backend และโดเมน อัปโหลด VCL หรือสร้างและปล่อยแพ็กเกจ Compute

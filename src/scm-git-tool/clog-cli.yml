@@ -13,7 +13,8 @@ desc:
   ja: clog はローカルの git メタデータから変更履歴を自動生成します
   ko: clog는 로컬 git 메타데이터에서 변경 기록을 자동으로 생성합니다
   pl: clog automatycznie tworzy changelog z lokalnych metadanych git
-  pt: clog cria um changelog automaticamente a partir dos metadados git locais
+  pt-br: clog cria um changelog automaticamente a partir dos metadados git locais
+  pt-pt: clog cria um changelog automaticamente a partir dos metadados git locais
   ro: clog creează automat un jurnal de modificări din metadatele git locale
   ru: clog автоматически создаёт changelog из локальных метаданных git
   th: clog สร้าง changelog โดยอัตโนมัติจากข้อมูล git ในเครื่องของคุณ

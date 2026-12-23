@@ -13,7 +13,8 @@ desc:
   ja: Python からカラフルなテキスト、様式化された ASCII アート、ビットマップ画像を書き出します。さらに、冗長な出力が警告を覆い隠さないようにする一時ログハンドラーが付属しています。
   ko: Python에서 색상 텍스트, 스타일리시한 ASCII 아트, 비트맵 이미지를 출력하며, 상세 출력이 경고를 덮지 못하게 하는 임시 로깅 핸들러를 함께 제공합니다.
   pl: Drukuje kolorowy tekst, stylizowaną grafikę ASCII i obrazy bitmapowe z Pythona — wraz z obsługą logowania tymczasowego, która zapobiega przytłoczeniu ostrzeżeń przez rozbudowane wyjście.
-  pt: Imprime texto colorido, arte ASCII estilizada e imagens bitmap a partir do Python — além de um manipulador de log temporário que evita que a saída verbosa afogue os avisos.
+  pt-br: Imprime texto colorido, arte ASCII estilizada e imagens bitmap a partir do Python — além de um manipulador de log temporário que evita que a saída verbosa afogue os avisos.
+  pt-pt: Imprime texto colorido, arte ASCII estilizada e imagens bitmap a partir do Python — além de um handler de logging temporário que evita que a saída verbosa abafe os avisos.
   ro: Tipărește text colorat, artă ASCII stilizată și imagini bitmap din Python — plus un handler de jurnalizare tranzitorie care împiedică ieșirea detaliată să acopere avertismentele.
   ru: Печатает цветной текст, стилизованное ASCII-арт и растровые изображения из Python — а также обработчик временного логирования, который не даёт подробному выводу заглушить предупреждения.
   th: พิมพ์ข้อความสี ศิลปะ ASCII ที่มีสไตล์ และภาพบิตแมปจาก Python พร้อมตัวจัดการบันทึกชั่วคราวที่ไม่ให้ผลลัพธ์แบบละเอียดกลบเตือน

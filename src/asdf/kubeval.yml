@@ -12,7 +12,8 @@ desc:
   ja: kubeval は Kubernetes の YAML または JSON 設定ファイルを検証するツールです
   ko: kubeval은 Kubernetes YAML 또는 JSON 구성 파일을 검증하는 도구입니다
   pl: kubeval to narzędzie do walidacji plików konfiguracyjnych Kubernetes w formacie YAML lub JSON
-  pt: O kubeval é uma ferramenta para validar arquivos de configuração YAML ou JSON do Kubernetes
+  pt-br: O kubeval é uma ferramenta para validar arquivos de configuração YAML ou JSON do Kubernetes
+  pt-pt: O kubeval é uma ferramenta para validar ficheiros de configuração YAML ou JSON do Kubernetes
   ro: kubeval este un instrument pentru validarea fișierelor de configurare Kubernetes în format YAML sau JSON
   ru: kubeval — это инструмент для проверки конфигурационных файлов Kubernetes в формате YAML или JSON
   th: kubeval เป็นเครื่องมือสำหรับตรวจสอบไฟล์คอนฟิก YAML หรือ JSON ของ Kubernetes

@@ -13,7 +13,8 @@ desc:
   ja: Rust で書かれた SPARQL グラフデータベース。RDF の解析/シリアライズ、HTTP サーバー、CLI を同梱
   ko: Rust로 작성된 SPARQL 그래프 데이터베이스로, RDF 파싱/직렬화, HTTP 서버, CLI를 제공합니다.
   pl: Grafowa baza danych SPARQL napisana w Rust, z parsowaniem/serializacją RDF, serwerem HTTP i CLI
-  pt: Banco de dados de grafos SPARQL escrito em Rust, com análise/serialização RDF, servidor HTTP e CLI
+  pt-br: Banco de dados de grafos SPARQL escrito em Rust, com análise/serialização RDF, servidor HTTP e CLI
+  pt-pt: Base de dados de grafos SPARQL escrita em Rust, com análise/serialização RDF, servidor HTTP e CLI
   ro: Bază de date grafuri SPARQL scrisă în Rust, cu parsare/serializare RDF, server HTTP și CLI
   ru: Графовая база данных SPARQL, написанная на Rust, с разбором/сериализацией RDF, HTTP-сервером и CLI
   th: ฐานข้อมูลกราฟ SPARQL ที่เขียนด้วย Rust พร้อมการแยกวิเคราะห์/ทำให้เป็นอนุกรม RDF เซิร์ฟเวอร์ HTTP และ CLI

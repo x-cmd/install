@@ -12,7 +12,8 @@ desc:
   ja: Screen はフルスクリーンウィンドウマネージャで、1つの物理ターミナルを複数のプロセス（通常は対話型シェル）間で多重化します
   ko: Screen은 하나의 물리적 터미널을 여러 프로세스(보통 대화형 셸) 사이에서 다중화하는 전체 화면 창 관리자입니다
   pl: Screen jest menedżerem okien pełnoekranowych, który multipleksuje fizyczny terminal między kilkoma procesami, zwykle interaktywnymi powłokami
-  pt: Screen é um gerenciador de janelas em tela cheia que multiplexa um terminal físico entre vários processos, normalmente shells interativos
+  pt-br: Screen é um gerenciador de janelas em tela cheia que multiplexa um terminal físico entre vários processos, normalmente shells interativos
+  pt-pt: Screen é um gestor de janelas em ecrã inteiro que multiplexa um terminal físico entre vários processos, normalmente shells interativos
   ro: Screen este un manager de ferestre pe ecran complet care multiplexează un terminal fizic între mai multe procese, de obicei shell-uri interactive
   ru: Screen — это менеджер полноэкранных окон, мультиплексирующий физический терминал между несколькими процессами, обычно интерактивными оболочками
   th: Screen คือตัวจัดการหน้าต่างแบบเต็มจอที่มัลติเพล็กซ์เทอร์มินัลจริงหนึ่งตัวระหว่างหลายกระบวนการ ซึ่งมักเป็นเชลล์แบบโต้ตอบ

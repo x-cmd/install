@@ -13,7 +13,8 @@ desc:
   ja: Ollama 向けの TUI MCP クライアントで、ローカル LLM の威力を発揮します。すべての主要 MCP プリミティブ（ツール、プロンプト、リソース）、エージェントモード、マルチサーバー、モデルの切り替え、ストリーミング応答に対応しています。
   ko: 로컬 LLM의 성능을 활용하는 Ollama용 TUI MCP 클라이언트로, 모든 핵심 MCP 프리미티브(도구, 프롬프트, 리소스), 에이전트 모드, 멀티 서버, 모델 전환, 스트리밍 응답을 지원합니다.
   pl: Klient TUI MCP dla Ollama, wykorzystujący moc lokalnych LLM, ze wszystkimi podstawowymi prymitywami MCP (narzędzia, prompty, zasoby), trybem agenta, wieloma serwerami, przełączaniem modeli i odpowiedziami strumieniowymi.
-  pt: Cliente MCP de TUI para Ollama que aproveita o poder dos LLMs locais, com todas as primitivas MCP essenciais (ferramentas, prompts, recursos), modo agente, múltiplos servidores, troca de modelo e respostas em streaming.
+  pt-br: Cliente MCP de TUI para Ollama que aproveita o poder dos LLMs locais, com todas as primitivas MCP essenciais (ferramentas, prompts, recursos), modo agente, múltiplos servidores, troca de modelo e respostas em streaming.
+  pt-pt: Cliente MCP de TUI para Ollama que tira partido do poder dos LLMs locais, com todas as primitivas MCP essenciais (ferramentas, prompts, recursos), modo agente, vários servidores, mudança de modelo e respostas em streaming.
   ro: Client MCP TUI pentru Ollama care valorifică puterea LLM-urilor locale, cu toate primitivele MCP esențiale (unelte, prompturi, resurse), modul agent, mai multe servere, comutarea modelelor și răspunsuri în streaming.
   ru: TUI MCP-клиент для Ollama, раскрывающий возможности локальных LLM, со всеми основными примитивами MCP (инструменты, промпты, ресурсы), режимом агента, несколькими серверами, переключением моделей и потоковыми ответами.
   th: ไคลเอนต์ MCP แบบ TUI สำหรับ Ollama ที่ใช้ประสิทธิภาพของ LLM ในเครื่อง พร้อมไพรมิทีฟ MCP หลักทั้งหมด (เครื่องมือ พรอมต์ ทรัพยากร) โหมดเอเจนต์ รองรับหลายเซิร์ฟเวอร์ สลับโมเดล และตอบกลับแบบสตรีม

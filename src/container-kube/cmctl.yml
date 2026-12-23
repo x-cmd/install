@@ -13,7 +13,8 @@ desc:
   ja: Kubernetes 上で TLS 証明書を自動的に発行・管理します
   ko: Kubernetes에서 TLS 인증서를 자동으로 발급하고 관리합니다
   pl: Automatycznie udostępnia i zarządza certyfikatami TLS w Kubernetes
-  pt: Provisiona e gerencia automaticamente certificados TLS no Kubernetes
+  pt-br: Provisiona e gerencia automaticamente certificados TLS no Kubernetes
+  pt-pt: Aprovisiona e gere automaticamente certificados TLS no Kubernetes
   ro: Furnizează și gestionează automat certificatele TLS în Kubernetes
   ru: Автоматически выпускает сертификаты TLS и управляет ими в Kubernetes
   th: จัดหมายและจัดการใบรับรอง TLS ใน Kubernetes โดยอัตโนมัติ

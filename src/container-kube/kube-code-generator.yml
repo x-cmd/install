@@ -12,7 +12,8 @@ desc:
   ja: CRD マニフェストとその Go クライアントの生成を容易にする Kubernetes コードジェネレーターコンテナ
   ko: CRD 매니페스트와 Go 클라이언트를 쉽게 생성할 수 있게 해주는 Kubernetes 코드 생성기 컨테이너
   pl: Kontener generatora kodu Kubernetes, który ułatwia generowanie manifestów CRD i ich klientów w Go
-  pt: Um contêiner gerador de código do Kubernetes que facilita a geração de manifestos CRD e seus clientes Go
+  pt-br: Um contêiner gerador de código do Kubernetes que facilita a geração de manifestos CRD e seus clientes Go
+  pt-pt: Um contentor gerador de código Kubernetes que facilita a geração de manifestos CRD e dos respetivos clientes Go
   ro: Un container generator de cod Kubernetes care facilitează generarea manifestelor CRD și a clienților lor Go
   ru: Контейнер генератора кода Kubernetes, упрощающий генерацию манифестов CRD и их клиентов на Go
   th: คอนเทนเนอร์ตัวสร้างโค้ด Kubernetes ที่ช่วยให้สร้างไฟล์ manifest ของ CRD และไคลเอนต์ Go ได้ง่ายขึ้น

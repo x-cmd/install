@@ -13,7 +13,8 @@ desc:
   ja: LLM でコミットメッセージを書くための git prepare-commit-msg フック。
   ko: LLM으로 커밋 메시지를 작성하기 위한 git prepare-commit-msg 훅입니다.
   pl: Hook git prepare-commit-msg do tworzenia komunikatów commitów przy użyciu LLM.
-  pt: Um hook git prepare-commit-msg para redigir mensagens de commit com LLMs.
+  pt-br: Um hook git prepare-commit-msg para redigir mensagens de commit com LLMs.
+  pt-pt: Um hook git prepare-commit-msg para redigir mensagens de commit com LLMs.
   ro: Un hook git prepare-commit-msg pentru redactarea mesajelor de commit cu LLM-uri.
   ru: Хук git prepare-commit-msg для написания сообщений коммитов с помощью LLM.
   th: hook git prepare-commit-msg สำหรับเขียนข้อความ commit ด้วย LLM

@@ -3,7 +3,7 @@ homepage: 'https://github.com/chojs23/ec'
 license: 'MIT'
 desc:
   cn: 类 Vim 工作流的终端原生 git 三方合并工具
-  en: 'Easy terminal-native 3-way git mergetool vim-like workflow'
+  en: 'Easy terminal-native 3-way git mergetool with a vim-like workflow'
   cs: Snadno použitelný nástroj pro třízpůsové slučování git s pracovním postupem podobným vim v terminálu
   de: Einfaches, terminal-eigenes 3-Wege-git-Mergewerkzeug mit vim-ähnlichem Workflow
   es: Facil mergeset de 3 vías de git nativo de terminal con flujo de trabajo similar a vim
@@ -13,7 +13,8 @@ desc:
   ja: ターミナルネイティブな 3 方向 git マージツール、vim 風のワークフロー
   ko: 터미널 네이티브 3방향 git 병합 도구, vim 유사 워크플로
   pl: Łatwe, terminalowe narzędzie do 3-drogowego scalania git z przepływem pracy podobnym do vima
-  pt: Ferramenta de mesclagem git de 3 vias nativa de terminal com fluxo de trabalho estilo vim
+  pt-br: Ferramenta fácil de mesclagem git de 3 vias nativa de terminal com fluxo de trabalho estilo vim
+  pt-pt: Ferramenta de merge git de 3 vias nativa do terminal com fluxo de trabalho ao estilo vim
   ro: Instrument ușor de fuziune git pe 3 direcții, nativ pentru terminal, cu flux de lucru asemănător vim
   ru: Простой терминальный инструмент трехстороннего слияния git с рабочим процессом в стиле vim
   th: เครื่องมือ merge git 3 ทางแบบเนทีฟเทอร์มินัล พร้อมเวิร์กโฟลว์คล้าย vim

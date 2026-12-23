@@ -13,7 +13,8 @@ desc:
   ja: journalctl、ファイルシステム、Docker、Podman、Kubernetes ポッドのログを表示する TUI です。
   ko: journalctl, 파일 시스템, Docker, Podman, Kubernetes 팟의 로그를 위한 TUI입니다.
   pl: TUI dla dzienników z journalctl, systemu plików, Dockera, Podmana i podów Kubernetes.
-  pt: TUI para logs do journalctl, do sistema de arquivos, do Docker, do Podman e de pods do Kubernetes.
+  pt-br: TUI para logs do journalctl, do sistema de arquivos, do Docker, do Podman e de pods do Kubernetes.
+  pt-pt: TUI para logs do journalctl, do sistema de ficheiros, do Docker, do Podman e de pods do Kubernetes.
   ro: TUI pentru jurnalele din journalctl, sistemul de fișiere, Docker, Podman și podurile Kubernetes.
   ru: TUI для журналов из journalctl, файловой системы, Docker, Podman и подов Kubernetes.
   th: TUI สำหรับบันทึกจาก journalctl, ระบบไฟล์, Docker, Podman และพ็อดของ Kubernetes

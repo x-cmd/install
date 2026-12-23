@@ -13,7 +13,8 @@ desc:
   ja: スタック不要の Docker サーバー監視。メトリクス、ログ、アラートをターミナルから。単一バイナリ、公開ポートなし、SSH のみ。
   ko: 스택 없이 Docker 서버 모니터링. 터미널에서 메트릭, 로그, 알림을 확인하세요. 단일 바이너리, 노출 포트 없음, SSH 전용.
   pl: Monitorowanie serwerów Docker bez stosu. Metryki, logi i alerty z Twojego terminala. Jeden plik binarny, żadne otwarte porty, tylko SSH.
-  pt: Monitoramento de servidores Docker sem a pilha. Métricas, logs e alertas a partir do seu terminal. Binário único, nenhuma porta exposta, somente SSH.
+  pt-br: Monitoramento de servidores Docker sem a pilha. Métricas, logs e alertas a partir do seu terminal. Binário único, nenhuma porta exposta, somente SSH.
+  pt-pt: Monitorização de servidores Docker sem a stack. Métricas, logs e alertas a partir do teu terminal. Binário único, nenhuma porta exposta, apenas SSH.
   ro: Monitorizarea serverelor Docker fără stivă. Metrici, jurnale și alerte din terminalul dumneavoastră. Un singur binar, nicio port expus, doar SSH.
   ru: Мониторинг серверов Docker без стека. Метрики, логи и оповещения из вашего терминала. Единый бинарный файл, никаких открытых портов, только SSH.
   th: ติดตามเซิร์ฟเวอร์ Docker โดยไม่ต้องใช้ stack เมตริก บันทึก และการแจ้งเตือนจากเทอร์มินัลของคุณ ไบนารีเดียว ไม่เปิดพอร์ต ใช้ SSH เท่านั้น

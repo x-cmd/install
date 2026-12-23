@@ -13,7 +13,8 @@ desc:
   ja: 重複ファイルや空ディレクトリ、壊れたシンボリックリンクなどの不要な項目を高速に検出し、確認可能なクリーンアップスクリプトを生成するコマンドラインツール
   ko: 중복 파일, 빈 디렉터리, 깨진 심볼릭 링크 등 파일 시스템의 불필요한 항목을 매우 빠르게 찾고 검토 가능한 정리 스크립트를 생성하는 명령줄 도구
   pl: Niezwykle szybkie narzędzie wiersza poleceń do wyszukiwania zduplikowanych plików i innych zbędnych elementów, takich jak puste katalogi i uszkodzone dowiązania symboliczne, oraz generowania skryptów czyszczących do weryfikacji
-  pt: Ferramenta de linha de comando extremamente rápida para encontrar arquivos duplicados e outros itens desnecessários, como diretórios vazios e links simbólicos quebrados, e gerar scripts de limpeza revisáveis
+  pt-br: Ferramenta de linha de comando extremamente rápida para encontrar arquivos duplicados e outros itens desnecessários, como diretórios vazios e links simbólicos quebrados, e gerar scripts de limpeza revisáveis
+  pt-pt: Ferramenta de linha de comandos extremamente rápida para encontrar ficheiros duplicados e outro lixo no sistema de ficheiros, como diretórios vazios e ligações simbólicas quebradas, e gerar scripts de limpeza passíveis de revisão
   ro: Instrument de linie de comandă extrem de rapid pentru găsirea fișierelor duplicate și a altor elemente inutile, precum directoare goale și legături simbolice defecte, și pentru generarea de scripturi de curățare verificabile
   ru: Чрезвычайно быстрый инструмент командной строки для поиска дубликатов файлов и другого лишнего содержимого, например пустых каталогов и битых символических ссылок, с созданием проверяемых сценариев очистки
   th: เครื่องมือบรรทัดคำสั่งที่รวดเร็วมากสำหรับค้นหาไฟล์ซ้ำและรายการไม่จำเป็นอื่น เช่น ไดเรกทอรีว่างและ symlink ที่เสีย พร้อมสร้างสคริปต์ล้างข้อมูลที่ตรวจสอบได้

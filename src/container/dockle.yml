@@ -13,7 +13,8 @@ desc:
   ja: セキュリティ向けのコンテナイメージリンター。ベストプラクティス-compliantなDockerイメージの構築を支援し、入門しやすい
   ko: 보안을 위한 컨테이너 이미지 린터로, 모범 사례에 맞는 Docker 이미지를 구축하도록 도와주며 사용하기 쉽습니다
   pl: Linter obrazów kontenerów pod kątem bezpieczeństwa, który pomaga budować obrazy Docker zgodnie z najlepszymi praktykami i jest łatwy w użyciu
-  pt: Linter de imagens de contêiner para segurança, que ajuda a construir imagens Docker com as melhores práticas, fácil de começar
+  pt-br: Linter de imagens de contêiner para segurança, que ajuda a construir imagens Docker com as melhores práticas, fácil de começar
+  pt-pt: Linter de imagens de contentor para segurança, que ajuda a construir imagens Docker segundo as boas práticas, fácil de começar a usar
   ro: Linter pentru imagini de container cu rol de securitate, care ajută la construirea imaginilor Docker conform celor mai bune practici, ușor de pornit
   ru: Линтер образов контейнеров для проверки безопасности, помогает создавать Docker-образы по лучшим практикам, прост в использовании
   th: ตัวตรวจสอบความปลอดภัยของอิมเมจคอนเทนเนอร์ ช่วยสร้างอิมเมจ Docker ตามแนวทางปฏิบัติที่ดี เริ่มใช้งานได้ง่าย

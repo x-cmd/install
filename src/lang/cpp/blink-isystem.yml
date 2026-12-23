@@ -13,7 +13,8 @@ desc:
   ja: Blink 仮想マシン向けの Musl Libc と Linux Kernel ヘッダーのサブセットで、Blink と互換性のない API はコメントアウトされています。
   ko: Blink 가상 머신을 위한 Musl Libc 및 Linux Kernel 헤더의 부분집합으로, Blink와 호환되지 않는 API는 주석 처리되어 있습니다
   pl: Podzbiór nagłówków Musl Libc i jądra Linux dla maszyny wirtualnej Blink, z API niekompatybilnymi z Blink zakomentowanymi.
-  pt: Um subconjunto dos cabeçalhos do Musl Libc e do kernel Linux para a máquina virtual Blink, com as APIs incompatíveis com o Blink comentadas.
+  pt-br: Um subconjunto dos cabeçalhos do Musl Libc e do kernel Linux para a máquina virtual Blink, com as APIs incompatíveis com o Blink comentadas.
+  pt-pt: Um subconjunto dos cabeçalhos do Musl Libc e do kernel Linux para a máquina virtual Blink, com as APIs incompatíveis com o Blink comentadas.
   ro: O submulțime de anteturi Musl Libc și Linux Kernel pentru mașina virtuală Blink, cu API-urile incompatibile cu Blink comentate.
   ru: Подмножество заголовочных файлов Musl Libc и Linux Kernel для виртуальной машины Blink, с закомментированными API, несовместимыми с Blink.
   th: ชุดย่อยของส่วนหัว Musl Libc และ Linux Kernel สำหรับเครื่องเสมือน Blink โดยจะคอมเมนต์ API ที่ไม่เข้ากับ Blink ออก

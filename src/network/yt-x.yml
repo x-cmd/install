@@ -13,7 +13,8 @@ desc:
   ja: ターミナル (fzf) やアプリランチャー (rofi) から YouTube などの yt-dlp 対応サイトを閲覧する POSIX スクリプト。プレビューは任意（bash、zsh、dash に対応）
   ko: 터미널(fzf) 또는 앱 런처(rofi)에서 YouTube 등 yt-dlp 지원 사이트를 탐색하는 POSIX 스크립트이며, 미리 보기를 선택할 수 있습니다 (bash, zsh, dash 지원)
   pl: Skrypt POSIX do przeglądania YouTube i innych witryn obsługiwanych przez yt-dlp z terminala (fzf) lub programu uruchamiającego (rofi), z opcjonalnymi podglądami (obsługuje bash, zsh i dash)
-  pt: Script POSIX para navegar no YouTube e em outros sites suportados pelo yt-dlp a partir do terminal (fzf) ou do lançador de aplicativos (rofi), com prévias opcionais (suporta bash, zsh e dash)
+  pt-br: Script POSIX para navegar no YouTube e em outros sites suportados pelo yt-dlp a partir do terminal (fzf) ou do lançador de aplicativos (rofi), com prévias opcionais (suporta bash, zsh e dash)
+  pt-pt: Script POSIX para navegar no YouTube e noutros sites suportados pelo yt-dlp a partir do terminal (fzf) ou do lançador de aplicações (rofi), com pré-visualizações opcionais (suporta bash, zsh e dash)
   ro: Script POSIX pentru a parcurge YouTube și alte site-uri acceptate de yt-dlp din terminal (fzf) sau din lansatorul de aplicații (rofi), cu previzualizări opționale (acceptă bash, zsh și dash)
   ru: POSIX-скрипт для просмотра YouTube и других сайтов, поддерживаемых yt-dlp, из терминала (fzf) или лаунчера приложений (rofi), с необязательными превью (поддерживает bash, zsh и dash)
   th: สคริปต์ POSIX สำหรับเรียกดู YouTube และเว็บไซต์อื่นที่รองรับโดย yt-dlp จากเทอร์มินัล (fzf) หรือตัวเรียกแอป (rofi) พร้อมตัวอย่างภาพแบบไม่บังคับ (รองรับ bash, zsh และ dash)

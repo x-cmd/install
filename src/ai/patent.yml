@@ -13,7 +13,8 @@ desc:
   ja: 19 のソースから開発ツールのアイデアに相当する既存実装を検索し、ローカルの意味類似度で順位付け。オプションの LLM で飽和度を評価
   ko: 19개 소스에서 개발 도구 아이디어의 기존 구현을 검색하고 로컬 의미 유사도로 순위를 매기며, 선택적 LLM으로 포화 정도를 평가
   pl: Wyszukuje w 19 źródłach istniejące realizacje pomysłów na narzędzia programistyczne, szereguje je według lokalnego podobieństwa semantycznego i ocenia nasycenie za pomocą opcjonalnego LLM
-  pt: Pesquisa em 19 fontes implementações existentes de ideias para ferramentas de desenvolvimento, classifica por similaridade semântica local e avalia a saturação com um LLM opcional
+  pt-br: Pesquisa em 19 fontes implementações existentes de ideias para ferramentas de desenvolvimento, classifica por similaridade semântica local e avalia a saturação com um LLM opcional
+  pt-pt: Pesquisa em 19 fontes implementações existentes de ideias para ferramentas de desenvolvimento, classifica-as por semelhança semântica local e avalia a saturação com um LLM opcional
   ro: Caută în 19 surse implementări existente pentru idei de instrumente de dezvoltare, le clasează după similaritate semantică locală și evaluează saturația cu un LLM opțional
   ru: Ищет в 19 источниках существующие реализации идей для инструментов разработки, ранжирует их по локальной семантической близости и оценивает насыщенность с помощью необязательной LLM
   th: ค้นหา implement เดิมของไอเดียเครื่องมือนักพัฒนาจาก 19 แหล่ง จัดอันดับด้วยความคล้ายเชิงความหมายในเครื่อง และประเมินความอิ่มตัวด้วย LLM ที่เลือกใช้ได้
