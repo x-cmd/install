@@ -23,11 +23,14 @@ desc:
   vi: Lập chỉ mục các phụ thuộc, lịch sử git và kiến trúc của một codebase để cung cấp ngữ cảnh sâu cho các tác nhân lập trình AI, cải thiện chất lượng câu trả lời và hiệu quả sử dụng token.
 x:
   source: https://github.com/repowise-dev/repowise
-  eget: repowise-dev/repowise
+  pip: repowise
 rule:
-  /eget:
-    cmd: x eget repowise-dev/repowise
+  /uv:
+    cmd: uv tool install repowise
     reference: https://github.com/repowise-dev/repowise
+  /pip:
+    cmd: pip install repowise
+    reference: https://pypi.org/project/repowise/
 binlist:
 - repowise
 

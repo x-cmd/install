@@ -23,13 +23,16 @@ desc:
   vi: "[Demo EMNLP 2025] Dịch bài báo khoa học PDF với giữ nguyên định dạng - dịch toàn văn tài liệu PDF giữ nguyên bố cục dựa trên AI, hỗ trợ Google/DeepL/Ollama/OpenAI và cung cấp CLI/GUI/MCP/Docker/Zotero"
 x:
   source: https://github.com/PDFMathTranslate/PDFMathTranslate
-  eget: PDFMathTranslate/PDFMathTranslate
+  pip: pdf2zh
 rule:
-  /eget:
-    cmd: x eget PDFMathTranslate/PDFMathTranslate
+  /uv:
+    cmd: uv tool install --python 3.12 pdf2zh
     reference: https://github.com/PDFMathTranslate/PDFMathTranslate
+  /pip:
+    cmd: pip install pdf2zh
+    reference: https://pypi.org/project/pdf2zh/
 binlist:
-- PDFMathTranslate
+- pdf2zh
 
 # complicated
 footprint:

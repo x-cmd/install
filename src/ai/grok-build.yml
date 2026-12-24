@@ -1,0 +1,86 @@
+lang: Rust
+homepage: https://github.com/xai-org/grok-build
+license: Apache-2.0
+desc:
+  cn: xAI 官方的终端编码智能体
+  en: xAI's official coding agent for the terminal
+  cs: Oficiální kódovací agent xAI pro terminál
+  de: Der offizielle Coding-Agent von xAI für das Terminal
+  es: El agente de programación oficial de xAI para la terminal
+  fr: L'agent de codage officiel de xAI pour le terminal
+  id: Agen coding resmi xAI untuk terminal
+  it: L'agente di programmazione ufficiale di xAI per il terminale
+  ja: xAI 公式のターミナル向けコーディングエージェント
+  ko: xAI의 공식 터미널 코딩 에이전트
+  pl: Oficjalny agent kodujący xAI do terminala
+  pt-br: O agente de programação oficial da xAI para o terminal
+  pt-pt: O agente de programação oficial da xAI para o terminal
+  ro: Agentul de codare oficial xAI pentru terminal
+  ru: Официальный агент xAI для написания кода в терминале
+  th: เอเจนต์เขียนโค้ดอย่างเป็นทางการของ xAI สำหรับเทอร์มินัล
+  tr: xAI'ın terminal için resmî kodlama ajanı
+  uk: Офіційний агент xAI для написання коду в терміналі
+  vi: Tác nhân viết mã chính thức của xAI cho terminal
+x:
+  source: https://github.com/xai-org/grok-build
+  brew: grok-build
+rule:
+  /curl:
+    cmd: curl -fsSL https://x.ai/cli/unified/install.sh | bash
+    reference: https://docs.x.ai/build/overview#install
+  darwin/brew:
+    cmd: brew install --cask grok-build
+    reference: https://formulae.brew.sh/cask/grok-build
+  win/powershell:
+    cmd: irm https://x.ai/cli/unified/install.ps1 | iex
+    reference: https://docs.x.ai/build/overview#install
+binlist:
+- grok
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: tui
+    network:
+      listen: none
+      connect:
+        localhost: false
+        lan: false
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: 读取配置文件
+          en: Reads config files
+        sensitive: []
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 340 MB
+          rating: 4
+          desc:
+            cn: 约 340 MB（估算）
+            en: ~340 MB estimated
+      paths:
+        data: []
+        config: []
+    memory:
+      idle:
+        estimate: 10 MB
+        desc:
+          cn: 10 MB（估算）
+          en: 10 MB estimated
+    cpu:
+      workload: ['compute']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: 极低
+          en: Negligible
+  platform:
+    win: full
+    linux: full
+    darwin: full

@@ -1,55 +1,45 @@
-lang: Go
-homepage: https://github.com/j178/chatgpt
-license: MIT
+lang: TypeScript
+homepage: https://chatgpt.com/download/
+license: NOASSERTION
 desc:
-  cn: 适用于 ChatGPT 的命令行界面
-  en: Command line interface for ChatGPT
-  cs: Rozhraní příkazové řádky pro ChatGPT
-  de: Kommandozeilenoberfläche für ChatGPT
-  es: Interfaz de línea de comandos para ChatGPT
-  fr: Interface de ligne de commande pour ChatGPT
-  id: Antarmuka baris perintah untuk ChatGPT
-  it: Interfaccia a riga di comando per ChatGPT
-  ja: ChatGPT のためのコマンドラインインターフェース
-  ko: ChatGPT를 위한 명령줄 인터페이스
-  pl: Interfejs wiersza poleceń dla ChatGPT
-  pt-br: Interface de linha de comando para ChatGPT
-  pt-pt: Interface de linha de comandos para ChatGPT
-  ro: Interfață de linie de comandă pentru ChatGPT
-  ru: Интерфейс командной строки для ChatGPT
-  th: ส่วนติดต่อบรรทัดคำสั่งสำหรับ ChatGPT
-  tr: ChatGPT için komut satırı arayüzü
-  uk: Інтерфейс командного рядка для ChatGPT
-  vi: Giao diện dòng lệnh cho ChatGPT
+  cn: OpenAI 官方的 ChatGPT 桌面应用
+  en: OpenAI's official ChatGPT desktop app
+  cs: Oficiální desktopová aplikace ChatGPT od OpenAI
+  de: Die offizielle ChatGPT-Desktop-App von OpenAI
+  es: La aplicación de escritorio oficial de ChatGPT de OpenAI
+  fr: L'application de bureau officielle ChatGPT d'OpenAI
+  id: Aplikasi desktop ChatGPT resmi dari OpenAI
+  it: L'app desktop ufficiale di ChatGPT di OpenAI
+  ja: OpenAI 公式の ChatGPT デスクトップアプリ
+  ko: OpenAI의 공식 ChatGPT 데스크톱 앱
+  pl: Oficjalna aplikacja desktopowa ChatGPT od OpenAI
+  pt-br: O aplicativo oficial do ChatGPT para desktop, da OpenAI
+  pt-pt: A aplicação oficial do ChatGPT para computador, da OpenAI
+  ro: Aplicația desktop oficială ChatGPT de la OpenAI
+  ru: Официальное настольное приложение ChatGPT от OpenAI
+  th: แอปเดสก์ท็อป ChatGPT อย่างเป็นทางการจาก OpenAI
+  tr: OpenAI'ın resmî ChatGPT masaüstü uygulaması
+  uk: Офіційний настільний застосунок ChatGPT від OpenAI
+  vi: Ứng dụng ChatGPT chính thức cho máy tính của OpenAI
 x:
-  source: https://github.com/j178/chatgpt
-  eget: j178/chatgpt
-  brew: j178/tap/chatgpt
-  scoop: j178/chatgpt
-  yay: chatgpt-bin
+  brew: chatgpt
+  winget: OpenAI.ChatGPT
 rule:
-  /x:
-    cmd: x pkg use chatgpt
-    reference: https://x-cmd.com/install/
-  /eget:
-    cmd: x eget j178/chatgpt
-    reference: https://x-cmd.com/mod/eget
   darwin/brew:
-    cmd: brew install j178/tap/chatgpt
-    reference: https://github.com/j178/chatgpt#installation
-  (win|wsl2)/scoop:
-    cmd: 'x scoop bucket add j178 https://github.com/j178/scoop-bucket.git \
-
-      && x scoop install j178/chatgpt
-
-      '
-    reference: https://github.com/j178/chatgpt#installation
-  darwin/nix:
-    cmd: environment.systemPackages = [pkgs.chatgpt-cli];
-    reference: https://github.com/j178/chatgpt#installation
-  arch/yay:
-    cmd: yay -S chatgpt-bin
-    reference: https://aur.archlinux.org/packages/chatgpt-bin
+    cmd: brew install --cask chatgpt
+    reference: https://formulae.brew.sh/cask/chatgpt
+  win/winget:
+    cmd: winget install --id OpenAI.ChatGPT --exact
+    reference: https://chatgpt.com/download/
+  debian/apt:
+    cmd: curl -fLO https://persistent.oaistatic.com/codex-app-prod/linux/deb/latest/chatgpt_amd64.deb && sudo apt install ./chatgpt_amd64.deb
+    reference: https://learn.chatgpt.com/docs/linux/linux-app
+  ubuntu/apt:
+    cmd: curl -fLO https://persistent.oaistatic.com/codex-app-prod/linux/deb/latest/chatgpt_amd64.deb && sudo apt install ./chatgpt_amd64.deb
+    reference: https://learn.chatgpt.com/docs/linux/linux-app
+  fedora/dnf:
+    cmd: sudo dnf install https://persistent.oaistatic.com/codex-app-prod/linux/rpm/latest/chatgpt.x86_64.rpm
+    reference: https://learn.chatgpt.com/docs/linux/linux-app
 binlist:
 - chatgpt
 
@@ -57,7 +47,7 @@ binlist:
 footprint:
   behavior:
     runtime:
-      type: cli
+      type: gui
     network:
       listen: none
       connect:
@@ -74,25 +64,20 @@ footprint:
     disk:
       size:
         install:
-          estimate: 8 MB
-          rating: 1
+          estimate: 747 MB
+          rating: 4
           desc:
-            cn: 安装 8 MB
-            en: 8 MB install
-        download:
-          estimate: 8 MB
-          desc:
-            cn: 约 8 MB 下载 (linux/x64)
-            en: ~8 MB download (linux/x64)
+            cn: 约 747 MB（估算）
+            en: ~747 MB estimated
       paths:
         data: []
         config: []
     memory:
       idle:
-        estimate: 5 MB
+        estimate: 10 MB
         desc:
-          cn: 5 MB（估算）
-          en: 5 MB estimated
+          cn: 10 MB（估算）
+          en: 10 MB estimated
     cpu:
       workload: ['compute']
       processes: 1

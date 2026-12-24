@@ -1,5 +1,5 @@
 lang: 'Go'
-homepage: https://github.com/cpcloud/micasa
+homepage: https://github.com/micasa-dev/micasa
 license: 'Apache-2.0'
 desc:
   cn: 用于追踪家居项目、维护计划与家电报价的模态 TUI
@@ -22,14 +22,22 @@ desc:
   uk: Модальний TUI для відстеження домашніх проєктів, графіків обслуговування, побутової техніки та пропозицій постачальників.
   vi: TUI kiểu modal để theo dõi các dự án nhà, lịch bảo trì, thiết bị gia dụng và báo giá từ nhà cung cấp.
 x:
-  source: https://github.com/cpcloud/micasa
-  eget: cpcloud/micasa
+  source: https://github.com/micasa-dev/micasa
+  eget: micasa-dev/micasa
+  brew: micasa
+  go: github.com/micasa-dev/micasa/cmd/micasa@latest
 rule:
   /eget:
-    cmd: x eget cpcloud/micasa
-    reference: https://github.com/cpcloud/micasa
+    cmd: x eget micasa-dev/micasa
+    reference: https://github.com/micasa-dev/micasa
+  /brew:
+    cmd: brew install micasa
+    reference: https://formulae.brew.sh/formula/micasa
+  /go:
+    cmd: go install github.com/micasa-dev/micasa/cmd/micasa@latest
+    reference: https://github.com/micasa-dev/micasa
 binlist:
-  - 'micasa'
+- micasa
 
 # complicated
 footprint:

@@ -23,13 +23,13 @@ desc:
   vi: Wikiman là công cụ tìm kiếm tài liệu ngoại tuyến phổ quát cho man page, tldr-pages, ArchWiki, Gentoo Wiki, DevDocs và tài liệu FreeBSD
 x:
   source: https://github.com/filiparag/wikiman
-  eget: filiparag/wikiman
+  pacman: wikiman
 rule:
-  /eget:
-    cmd: x eget filiparag/wikiman
-    reference: https://github.com/filiparag/wikiman
+  arch/pacman:
+    cmd: sudo pacman -S wikiman
+    reference: https://archlinux.org/packages/extra/any/wikiman/
 binlist:
-- 'wikiman'
+- wikiman
 
 # complicated
 footprint:

@@ -1,0 +1,86 @@
+lang: Go
+homepage: https://github.com/vicentereig/whatsapp-cli
+desc:
+  cn: 一个基于 WhatsApp Web 多设备协议构建的独立 WhatsApp 命令行界面（非官方）
+  en: A standalone command-line interface for WhatsApp built on the WhatsApp Web multidevice protocol (unofficial)
+  cs: Samostatné rozhraní příkazové řádky pro WhatsApp postavené na protokolu WhatsApp Web multidevice (neoficiální)
+  de: Eine eigenständige Kommandozeilen-Schnittstelle für WhatsApp auf Basis des WhatsApp-Web-Multidevice-Protokolls (inoffiziell)
+  es: Una interfaz de línea de comandos independiente para WhatsApp basada en el protocolo multidevice de WhatsApp Web (no oficial)
+  fr: Une interface en ligne de commande autonome pour WhatsApp, fondée sur le protocole multidevice de WhatsApp Web (non officiel)
+  id: Antarmuka baris perintah mandiri untuk WhatsApp yang dibangun di atas protokol multidevice WhatsApp Web (tidak resmi)
+  it: Un'interfaccia a riga di comando autonoma per WhatsApp basata sul protocollo multidevice di WhatsApp Web (non ufficiale)
+  ja: WhatsApp Web のマルチデバイスプロトコルに対応した、独立した WhatsApp コマンドラインインターフェース（非公式）
+  ko: WhatsApp Web 멀티디바이스 프로토콜을 기반으로 한 독립형 WhatsApp 명령줄 인터페이스 (비공식)
+  pl: Samodzielny interfejs wiersza poleceń dla WhatsApp oparty na protokole multidevice WhatsApp Web (nieoficjalne)
+  pt-br: Uma interface de linha de comando independente para o WhatsApp, construída sobre o protocolo multidevice do WhatsApp Web (não oficial)
+  pt-pt: Uma interface de linha de comandos autónoma para o WhatsApp, construída sobre o protocolo multidevice do WhatsApp Web (não oficial)
+  ro: O interfață independentă de linie de comandă pentru WhatsApp, construită pe protocolul multidevice WhatsApp Web (neoficial)
+  ru: Автономный интерфейс командной строки для WhatsApp на основе мультидевайс-протокола WhatsApp Web (неофициальный)
+  th: อินเทอร์เฟซบรรทัดคำสั่งแบบสแตนด์อโลนสำหรับ WhatsApp ที่สร้างบนโปรโตคอล multidevice ของ WhatsApp Web (ไม่เป็นทางการ)
+  tr: WhatsApp Web çoklu cihaz protokolü üzerine kurulmuş, WhatsApp için bağımsız bir komut satırı arayüzü (resmî olmayan)
+  uk: Автономний інтерфейс командного рядка для WhatsApp, побудований на мультидевайс-протоколі WhatsApp Web (неофіційний)
+  vi: Giao diện dòng lệnh độc lập cho WhatsApp, xây dựng trên giao thức multidevice của WhatsApp Web (không chính thức)
+x:
+  source: https://github.com/vicentereig/whatsapp-cli
+  brew: vicentereig/tap/whatsapp-cli
+  go: github.com/vicentereig/whatsapp-cli@latest
+rule:
+  /go:
+    cmd: go install github.com/vicentereig/whatsapp-cli@latest
+    reference: https://github.com/vicentereig/whatsapp-cli?tab=readme-ov-file#installation
+    dsnap: github.com/vicentereig/whatsapp-cli@latest
+  darwin/brew:
+    cmd: brew install vicentereig/tap/whatsapp-cli
+    reference: https://github.com/vicentereig/whatsapp-cli?tab=readme-ov-file#installation
+binlist:
+- whatsapp
+- whatsapp-cli
+license: NOASSERTION
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: cli
+    network:
+      listen: none
+      connect:
+        localhost: false
+        lan: false
+        internet: false
+    filesystem:
+      read:
+        desc:
+          cn: 读取配置文件
+          en: Reads config files
+        sensitive: []
+  platform:
+    win: full
+    linux: full
+    darwin: full
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 15 MB
+          rating: 2
+          desc:
+            cn: 约 15 MB（估算）
+            en: ~15 MB estimated
+      paths:
+        data: []
+        config: []
+    memory:
+      idle:
+        estimate: 25 MB
+        desc:
+          cn: 25 MB（估算）
+          en: 25 MB estimated
+    cpu:
+      workload: ['compute']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: 极低
+          en: Negligible

@@ -23,11 +23,16 @@ desc:
   vi: Công cụ CLI để định nghĩa và chạy quy trình công việc đa tác nhân với GitHub Copilot SDK và Anthropic Agents SDK.
 x:
   source: https://github.com/microsoft/conductor
-  eget: microsoft/conductor
 rule:
-  /eget:
-    cmd: x eget microsoft/conductor
-    reference: https://github.com/microsoft/conductor
+  /curl:
+    cmd: curl -sSfL https://aka.ms/conductor/install.sh | sh
+    reference: https://github.com/microsoft/conductor#installation
+  win/powershell:
+    cmd: irm https://aka.ms/conductor/install.ps1 | iex
+    reference: https://github.com/microsoft/conductor#installation
+  /uv:
+    cmd: uv tool install git+https://github.com/microsoft/conductor.git
+    reference: https://github.com/microsoft/conductor#installation
 binlist:
 - conductor
 

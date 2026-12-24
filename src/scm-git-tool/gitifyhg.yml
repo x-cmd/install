@@ -1,5 +1,5 @@
 lang: Shell
-homepage: https://github.com/jdalrymple/gitifyhg
+homepage: https://github.com/dusty-phillips/gitifyhg
 license: GPL-3.0
 desc:
   cn: 用于将 git 作为汞存储库的客户端的工具
@@ -22,25 +22,18 @@ desc:
   uk: Інструменти для використання git як клієнта для репозиторіїв mercurial
   vi: Các công cụ để dùng git làm client cho kho mercurial
 x:
-  source: https://github.com/jdalrymple/gitifyhg
+  source: https://github.com/dusty-phillips/gitifyhg
   dnf: gitifyhg
   pip: gitifyhg
 rule:
-  fedora/dnf:
-    cmd: sudo dnf install gitifyhg
-    reference: https://command-not-found.com/git-remote-gitifyhg
   /pip:
     cmd: pip install gitifyhg
-    reference: https://github.com/jdalrymple/gitifyhg?tab=readme-ov-file#install
-    dsnap: gitifyhg
-  /easy_install:
-    cmd: easy_install gitifyhg
-    reference: https://github.com/jdalrymple/gitifyhg?tab=readme-ov-file#install
-  darwin/brew:
-    cmd: brew install --cask gitify
-    reference: https://formulae.brew.sh/cask/gitify#default
+    reference: https://pypi.org/project/gitifyhg/
+  fedora/dnf:
+    cmd: sudo dnf install gitifyhg
+    reference: https://src.fedoraproject.org/rpms/gitifyhg
 binlist:
-- gitifyhg
+- git-remote-gitifyhg
 
 # complicated
 footprint:

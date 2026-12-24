@@ -23,13 +23,13 @@ desc:
   vi: Dùng Claude Code, OpenCode, Cursor CLI và Codex trên di động và web với CloudCLI (hay còn gọi là Claude Code UI). CloudCLI là giao diện web/GUI mã nguồn mở miễn phí giúp bạn quản lý các phiên Claude Code và dự án.
 x:
   source: https://github.com/siteboon/claudecodeui
-  eget: siteboon/claudecodeui
+  npm: '@cloudcli-ai/cloudcli'
 rule:
-  /eget:
-    cmd: x eget siteboon/claudecodeui
+  /npm:
+    cmd: npm install -g @cloudcli-ai/cloudcli
     reference: https://github.com/siteboon/claudecodeui
 binlist:
-- claudecodeui
+- cloudcli
 
 # complicated
 footprint:

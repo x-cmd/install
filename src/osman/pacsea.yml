@@ -23,13 +23,17 @@ desc:
   vi: TUI nhanh để tìm kiếm, xem xét và xếp hàng các gói pacman/AUR.
 x:
   source: https://github.com/Firstp1ck/Pacsea
-  eget: Firstp1ck/Pacsea
+  paru: pacsea-bin
+  cargo: pacsea
 rule:
-  /eget:
-    cmd: x eget Firstp1ck/Pacsea
-    reference: https://github.com/Firstp1ck/Pacsea
+  arch/paru:
+    cmd: paru -S pacsea-bin
+    reference: https://aur.archlinux.org/packages/pacsea-bin
+  /cargo:
+    cmd: cargo install pacsea
+    reference: https://crates.io/crates/pacsea
 binlist:
-  - 'pacsea'
+- pacsea
 
 # complicated
 footprint:

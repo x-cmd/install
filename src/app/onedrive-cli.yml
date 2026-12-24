@@ -1,25 +1,25 @@
 lang: nix & javascript
 homepage: https://www.lunesu.com/onedrive-cli/
 desc:
-  en: Cross-platform command line interface for OneDrive (Personal)
-  cn: OneDrive 的跨平台命令行界面(个人)
-  cs: Rozhraní příkazové řádky pro OneDrive (osobní) napříč platformami
-  de: Plattformübergreifende Kommandozeilenschnittstelle für OneDrive (Persönlich)
-  es: Interfaz de línea de comandos multiplataforma para OneDrive (Personal)
-  fr: Interface de ligne de commande multiplateforme pour OneDrive (Personnel)
-  id: Antarmuka baris perintah lintas platform untuk OneDrive (Personal)
-  it: Interfaccia a riga di comando multipiattaforma per OneDrive (Personale)
-  ja: OneDrive (個人用) のクロスプラットフォームなコマンドラインインターフェース
-  ko: OneDrive(개인용)를 위한 크로스 플랫폼 명령줄 인터페이스
-  pl: Wieloplatformowy interfejs wiersza poleceń dla OneDrive (Osobiste)
-  pt-br: Interface de linha de comando multiplataforma para o OneDrive (Pessoal)
-  pt-pt: Interface de linha de comandos multiplataforma para o OneDrive (Pessoal)
-  ro: Interfață de linie de comandă multiplă platformă pentru OneDrive (Personal)
-  ru: Кроссплатформенный интерфейс командной строки для OneDrive (личный)
-  th: อินเทอร์เฟซบรรทัดคำสั่งแบบครอสแพลตฟอร์มสำหรับ OneDrive (ส่วนตัว)
-  tr: OneDrive (Kişisel) için çok platformlu komut satırı arayüzü
-  uk: Кросплатформенний інтерфейс командного рядка для OneDrive (особистий)
-  vi: Giao diện dòng lệnh đa nền tảng cho OneDrive (Cá nhân)
+  en: Cross-platform command line interface for OneDrive (Personal) (unofficial)
+  cn: OneDrive 的跨平台命令行界面(个人)（非官方）
+  cs: Rozhraní příkazové řádky pro OneDrive (osobní) napříč platformami (neoficiální)
+  de: Plattformübergreifende Kommandozeilenschnittstelle für OneDrive (Persönlich) (inoffiziell)
+  es: Interfaz de línea de comandos multiplataforma para OneDrive (Personal) (no oficial)
+  fr: Interface de ligne de commande multiplateforme pour OneDrive (Personnel) (non officiel)
+  id: Antarmuka baris perintah lintas platform untuk OneDrive (Personal) (tidak resmi)
+  it: Interfaccia a riga di comando multipiattaforma per OneDrive (Personale) (non ufficiale)
+  ja: OneDrive (個人用) のクロスプラットフォームなコマンドラインインターフェース（非公式）
+  ko: OneDrive(개인용)를 위한 크로스 플랫폼 명령줄 인터페이스 (비공식)
+  pl: Wieloplatformowy interfejs wiersza poleceń dla OneDrive (Osobiste) (nieoficjalne)
+  pt-br: Interface de linha de comando multiplataforma para o OneDrive (Pessoal) (não oficial)
+  pt-pt: Interface de linha de comandos multiplataforma para o OneDrive (Pessoal) (não oficial)
+  ro: Interfață de linie de comandă multiplă platformă pentru OneDrive (Personal) (neoficial)
+  ru: Кроссплатформенный интерфейс командной строки для OneDrive (личный) (неофициальный)
+  th: อินเทอร์เฟซบรรทัดคำสั่งแบบครอสแพลตฟอร์มสำหรับ OneDrive (ส่วนตัว) (ไม่เป็นทางการ)
+  tr: OneDrive (Kişisel) için çok platformlu komut satırı arayüzü (resmî olmayan)
+  uk: Кросплатформенний інтерфейс командного рядка для OneDrive (особистий) (неофіційний)
+  vi: Giao diện dòng lệnh đa nền tảng cho OneDrive (Cá nhân) (không chính thức)
 rule:
   arch/snap:
     cmd: sudo snap install onedrive-cli

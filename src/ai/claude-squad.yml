@@ -23,13 +23,16 @@ desc:
   vi: Quản lý nhiều tác nhân terminal AI như Claude Code, Codex, OpenCode và Amp.
 x:
   source: https://github.com/smtg-ai/claude-squad
-  eget: smtg-ai/claude-squad
+  brew: claude-squad
 rule:
-  /eget:
-    cmd: x eget smtg-ai/claude-squad
+  /curl:
+    cmd: curl -fsSL https://raw.githubusercontent.com/smtg-ai/claude-squad/main/install.sh | bash
+    reference: https://github.com/smtg-ai/claude-squad
+  /brew:
+    cmd: brew install claude-squad && ln -s "$(brew --prefix)/bin/claude-squad" "$(brew --prefix)/bin/cs"
     reference: https://github.com/smtg-ai/claude-squad
 binlist:
-- claude-squad
+- cs
 
 # complicated
 footprint:

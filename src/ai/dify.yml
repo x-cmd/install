@@ -23,13 +23,15 @@ desc:
   vi: Nền tảng sẵn sàng cho môi trường production để phát triển quy trình làm việc dạng agent.
 x:
   source: https://github.com/langgenius/dify
-  eget: langgenius/dify
 rule:
-  /eget:
-    cmd: x eget langgenius/dify
-    reference: https://github.com/langgenius/dify
+  /curl:
+    cmd: curl -fsSL https://raw.githubusercontent.com/langgenius/dify/main/cli/scripts/install-cli.sh | sh
+    reference: https://github.com/langgenius/dify/blob/main/cli/README.md
+  win/powershell:
+    cmd: irm https://raw.githubusercontent.com/langgenius/dify/main/cli/scripts/install.ps1 | iex
+    reference: https://github.com/langgenius/dify/blob/main/cli/README.md
 binlist:
-- dify
+- difyctl
 
 # already profiled
 footprint:

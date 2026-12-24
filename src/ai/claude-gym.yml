@@ -23,13 +23,13 @@ desc:
   vi: Nhắc nhở các nhà phát triển dùng Claude Code thực hiện bài tập bên bàn trong các tác vụ kéo dài, bằng cách theo dõi nhật ký cục bộ.
 x:
   source: https://github.com/477-Studio/claude-gym
-  eget: 477-Studio/claude-gym
+  npm: claude-gym
 rule:
-  /eget:
-    cmd: x eget 477-Studio/claude-gym
+  /npm:
+    cmd: npm install -g claude-gym
     reference: https://github.com/477-Studio/claude-gym
 binlist:
-- claude-gym
+- cgym
 
 # complicated
 footprint:

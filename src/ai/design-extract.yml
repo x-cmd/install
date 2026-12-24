@@ -23,13 +23,13 @@ desc:
   vi: Trích xuất ngôn ngữ thiết kế toàn diện từ các trang web đang hoạt động, tạo mã đa nền tảng, design token và kiểm tra tính nhất quán của hệ thống.
 x:
   source: https://github.com/Manavarya09/design-extract
-  eget: Manavarya09/design-extract
+  npm: designlang
 rule:
-  /eget:
-    cmd: x eget Manavarya09/design-extract
+  /npm:
+    cmd: npm install -g designlang
     reference: https://github.com/Manavarya09/design-extract
 binlist:
-- design-extract
+- designlang
 
 # complicated
 footprint:

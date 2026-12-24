@@ -1,0 +1,91 @@
+lang: Go
+homepage: https://github.com/Yakitrak/notesmd-cli
+license: MIT
+desc:
+  cn: 无需运行 Obsidian 即可管理 Obsidian 笔记的第三方命令行工具（原名 Obsidian CLI）
+  en: Third-party CLI for managing Obsidian notes without running Obsidian (formerly Obsidian CLI)
+  cs: CLI třetí strany pro správu poznámek Obsidian bez spuštěného Obsidianu (dříve Obsidian CLI)
+  de: CLI eines Drittanbieters zum Verwalten von Obsidian-Notizen, ohne dass Obsidian läuft (früher Obsidian CLI)
+  es: CLI de terceros para gestionar notas de Obsidian sin ejecutar Obsidian (antes Obsidian CLI)
+  fr: CLI tierce pour gérer des notes Obsidian sans lancer Obsidian (anciennement Obsidian CLI)
+  id: CLI pihak ketiga untuk mengelola catatan Obsidian tanpa menjalankan Obsidian (sebelumnya Obsidian CLI)
+  it: CLI di terze parti per gestire le note di Obsidian senza avviare Obsidian (in precedenza Obsidian CLI)
+  ja: Obsidian を起動せずに Obsidian のノートを管理できるサードパーティ製 CLI（旧 Obsidian CLI）
+  ko: Obsidian을 실행하지 않고 Obsidian 노트를 관리하는 서드파티 CLI(이전 이름 Obsidian CLI)
+  pl: Zewnętrzne CLI do zarządzania notatkami Obsidian bez uruchamiania Obsidiana (dawniej Obsidian CLI)
+  pt-br: CLI de terceiros para gerenciar notas do Obsidian sem abrir o Obsidian (antigo Obsidian CLI)
+  pt-pt: CLI de terceiros para gerir notas do Obsidian sem abrir o Obsidian (antigo Obsidian CLI)
+  ro: CLI terț pentru gestionarea notelor Obsidian fără a porni Obsidian (fost Obsidian CLI)
+  ru: Сторонний CLI для управления заметками Obsidian без запуска Obsidian (ранее Obsidian CLI)
+  th: CLI จากบุคคลที่สามสำหรับจัดการโน้ต Obsidian โดยไม่ต้องเปิด Obsidian (เดิมชื่อ Obsidian CLI)
+  tr: Obsidian'ı çalıştırmadan Obsidian notlarını yöneten üçüncü taraf CLI (eski adı Obsidian CLI)
+  uk: Сторонній CLI для керування нотатками Obsidian без запуску Obsidian (раніше Obsidian CLI)
+  vi: CLI của bên thứ ba để quản lý ghi chú Obsidian mà không cần chạy Obsidian (trước đây là Obsidian CLI)
+x:
+  source: https://github.com/Yakitrak/notesmd-cli
+  eget: Yakitrak/notesmd-cli
+  brew: yakitrak/yakitrak/notesmd-cli
+  yay: notesmd-cli-bin
+rule:
+  /eget:
+    cmd: x eget Yakitrak/notesmd-cli
+    reference: https://github.com/Yakitrak/notesmd-cli/releases
+  /brew:
+    cmd: brew install yakitrak/yakitrak/notesmd-cli
+    reference: https://github.com/Yakitrak/notesmd-cli#mac-and-linux
+  (win|wsl2)/scoop:
+    cmd: x scoop bucket add scoop-yakitrak https://github.com/yakitrak/scoop-yakitrak.git && x scoop install notesmd-cli
+    reference: https://github.com/Yakitrak/notesmd-cli#windows
+  arch/yay:
+    cmd: yay -S notesmd-cli-bin
+    reference: https://github.com/Yakitrak/notesmd-cli#arch-linux-aur
+binlist:
+- notesmd-cli
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: cli
+    network:
+      listen: none
+      connect:
+        localhost: false
+        lan: false
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: 读取配置文件
+          en: Reads config files
+        sensitive: []
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 6 MB
+          rating: 1
+          desc:
+            cn: 约 6 MB（估算）
+            en: ~6 MB estimated
+      paths:
+        data: []
+        config: []
+    memory:
+      idle:
+        estimate: 10 MB
+        desc:
+          cn: 10 MB（估算）
+          en: 10 MB estimated
+    cpu:
+      workload: ['compute']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: 极低
+          en: Negligible
+  platform:
+    win: full
+    linux: full
+    darwin: full

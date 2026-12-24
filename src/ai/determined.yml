@@ -23,13 +23,16 @@ desc:
   vi: Determined là nền tảng học máy mã nguồn mở giúp đơn giản hóa huấn luyện phân tán, tinh chỉnh siêu tham số, theo dõi thử nghiệm và quản lý tài nguyên. Hoạt động với PyTorch và TensorFlow.
 x:
   source: https://github.com/determined-ai/determined
-  eget: determined-ai/determined
+  pip: determined
 rule:
-  /eget:
-    cmd: x eget determined-ai/determined
+  /uv:
+    cmd: uv tool install determined
     reference: https://github.com/determined-ai/determined
+  /pip:
+    cmd: pip install determined
+    reference: https://pypi.org/project/determined/
 binlist:
-- 'determined'
+- det
 
 # complicated
 footprint:
