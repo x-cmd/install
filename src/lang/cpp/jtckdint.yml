@@ -1,0 +1,76 @@
+lang: C++
+homepage: https://github.com/jart/jtckdint
+license: isc
+desc:
+  cn: C23 带检查的算术运算
+  en: C23 Checked Arithmetic
+  cs: C23 s kontrolovanou aritmetikou
+  de: C23 Geprüfte Arithmetik
+  es: Aritmética comprobada de C23
+  fr: Arithmétique vérifiée de C23
+  id: Aritmatika bertanda C23
+  it: Aritmetica controllata di C23
+  ja: C23 のチェック付き算術
+  ko: C23 검증 산술
+  pl: Arytmetyka z kontrolą z C23
+  pt-br: Aritmética verificada do C23
+  pt-pt: Aritmética verificada do C23
+  ro: Aritmetică verificată în C23
+  ru: Проверяемая арифметика C23
+  th: คณิตศาสตร์แบบตรวจสอบของ C23
+  tr: C23 denetimli aritmetik
+  uk: Перевірена арифметика C23
+  vi: Số học có kiểm tra của C23
+x:
+  source: https://github.com/jart/jtckdint
+  eget: jart/jtckdint
+rule:
+  /eget:
+    cmd: x eget jart/jtckdint
+    reference: https://github.com/jart/jtckdint
+binlist:
+- jtckdint
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: cli
+    network:
+      listen: none
+      connect:
+        localhost: false
+        lan: false
+        internet: false
+    filesystem:
+      read:
+        desc:
+          cn: 读取配置文件
+          en: Reads config files
+        sensitive: []
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 46 KB
+          rating: 1
+          desc:
+            cn: 约 46 KB（估算）
+            en: ~46 KB estimated
+      paths:
+        data: []
+        config: []
+    memory:
+      idle:
+        estimate: 5 MB
+        desc:
+          cn: 5 MB（估算）
+          en: 5 MB estimated
+    cpu:
+      workload: ['compute']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: 极低
+          en: Negligible

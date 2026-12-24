@@ -1,0 +1,86 @@
+lang: Go
+homepage: https://github.com/jart/gosip
+license: apache-2.0
+desc:
+  cn: 面向公共交换电话网络(PSTN)的工具
+  en: Public Switched Telecommunications Network Unleashed
+  cs: Odemčená veřejná telefonní síť
+  de: Das öffentliche Telefonnetz, entfesselt
+  es: Red Telefónica Pública Desatada
+  fr: Réseau téléphonique public déchaîné
+  id: Jaringan Telekomunikasi Publik yang Dibebaskan
+  it: Rete pubblica di telecomunicazioni sbloccata
+  ja: 公開電話網の解放
+  ko: 공중 전화망을 해방하다
+  pl: Publiczna sieć telekomunikacyjna bez ograniczeń
+  pt-br: Rede Pública de Telecomunicações Desbloqueada
+  pt-pt: Rede Telefónica Pública Comutada sem limites
+  ro: Rețea publică de telecomunicații eliberată
+  ru: Публичная телефонная сеть без ограничений
+  th: เครือข่ายโทรคมนาคมสาธารณะปลดล็อก
+  tr: Herkese açık telefon ağı özgür kılındı
+  uk: Відкрита публічна телефонна мережа
+  vi: Mạng viễn thông công cộng được phóng thích
+x:
+  source: https://github.com/jart/gosip
+  eget: jart/gosip
+rule:
+  /eget:
+    cmd: x eget jart/gosip
+    reference: https://github.com/jart/gosip
+binlist:
+- gosip
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: cli
+    network:
+      listen: localhost
+      connect:
+        localhost: true
+        lan: true
+        internet: true   # SIP signaling
+    filesystem:
+      read:
+        desc:
+          cn: 读取 SIP 配置文件
+          en: Reads SIP config files
+        sensitive:
+          - "$HOME/.gosip/config"
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 1.3 MB
+          rating: 1
+          desc:
+            cn: 约 1.3 MB（估算）
+            en: ~1.3 MB estimated
+      paths:
+        data: []
+        config: []
+    memory:
+      idle:
+        estimate: 5 MB
+        desc:
+          cn: 5 MB（估算）
+          en: 5 MB estimated
+      peak:
+        estimate: 50 MB
+        desc:
+          cn: ~50 MB
+          en: ~50 MB
+    cpu:
+      workload: ['compute']
+      processes: 1
+      idle:
+        rating: 0
+        desc:
+          cn: 几乎为零
+          en: Near-zero
+      peak:
+        rating: 2
+        desc:
+          cn: SIP 信令时短暂占用
+          en: Brief spike on SIP signaling

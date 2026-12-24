@@ -1,0 +1,76 @@
+lang: 'Python'
+homepage: 'https://github.com/lllyasviel/Fooocus'
+license: 'GPL-3.0'
+desc:
+  cn: 专注于提示词与图像生成
+  en: 'Focus on prompting and generating'
+  cs: Zaměření na prompting a generování
+  de: Fokus auf Prompting und Generierung
+  es: Enfócate en el prompting y la generación
+  fr: Concentrez-vous sur le prompting et la génération
+  id: Fokus pada prompting dan pembuatan gambar
+  it: Concentrati su prompting e generazione
+  ja: プロンプトと生成、集中
+  ko: 프롬프트와 생성에 집중
+  pl: Skup się na promptowaniu i generowaniu
+  pt-br: Foco em prompts e geração
+  pt-pt: Foco em prompts e geração
+  ro: Concentrare pe prompting și generare
+  ru: Фокус на промптах и генерации
+  th: เน้นการเขียนพรอมต์และการสร้างภาพ
+  tr: İstem yazmaya ve üretime odaklanın
+  uk: Фокус на промптах і генерації
+  vi: Tập trung vào việc viết prompt và tạo sinh
+x:
+  source: https://github.com/lllyasviel/Fooocus
+  eget: lllyasviel/Fooocus
+rule:
+  /eget:
+    cmd: x eget lllyasviel/Fooocus
+    reference: https://github.com/lllyasviel/Fooocus
+binlist:
+  - 'Fooocus'
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: cli
+    network:
+      listen: none
+      connect:
+        localhost: false
+        lan: false
+        internet: false
+    filesystem:
+      read:
+        desc:
+          cn: 读取配置文件
+          en: Reads config files
+        sensitive: []
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 101 KB
+          rating: 1
+          desc:
+            cn: 约 101 KB（估算）
+            en: ~101 KB estimated
+      paths:
+        data: []
+        config: []
+    memory:
+      idle:
+        estimate: 5 MB
+        desc:
+          cn: 5 MB（估算）
+          en: 5 MB estimated
+    cpu:
+      workload: ['compute']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: 极低
+          en: Negligible

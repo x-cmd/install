@@ -1,0 +1,76 @@
+lang: Java
+homepage: https://github.com/LaurieWired/GhidraMCP
+license: apache-2.0
+desc:
+  cn: Ghidra 的 MCP Server
+  en: MCP Server for Ghidra
+  cs: MCP Server pro Ghidra
+  de: MCP-Server für Ghidra
+  es: Servidor MCP para Ghidra
+  fr: Serveur MCP pour Ghidra
+  id: MCP Server untuk Ghidra
+  it: Server MCP per Ghidra
+  ja: Ghidra 用の MCP サーバー
+  ko: Ghidra용 MCP 서버
+  pl: Serwer MCP dla Ghidra
+  pt-br: Servidor MCP para o Ghidra
+  pt-pt: Servidor MCP para o Ghidra
+  ro: Server MCP pentru Ghidra
+  ru: MCP-сервер для Ghidra
+  th: MCP Server สำหรับ Ghidra
+  tr: Ghidra için MCP Sunucusu
+  uk: MCP-сервер для Ghidra
+  vi: MCP Server cho Ghidra
+x:
+  source: https://github.com/LaurieWired/GhidraMCP
+  eget: LaurieWired/GhidraMCP
+rule:
+  /eget:
+    cmd: x eget LaurieWired/GhidraMCP
+    reference: https://github.com/LaurieWired/GhidraMCP
+binlist:
+- GhidraMCP
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: daemon
+    network:
+      listen: localhost
+      connect:
+        localhost: false
+        lan: false
+        internet: false
+    filesystem:
+      read:
+        desc:
+          cn: 读取配置文件
+          en: Reads config files
+        sensitive: []
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 30 KB
+          rating: 1
+          desc:
+            cn: 约 30 KB（估算）
+            en: ~30 KB estimated
+      paths:
+        data: []
+        config: []
+    memory:
+      idle:
+        estimate: 5 MB
+        desc:
+          cn: 5 MB（估算）
+          en: 5 MB estimated
+    cpu:
+      workload: ['compute']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: 极低
+          en: Negligible
