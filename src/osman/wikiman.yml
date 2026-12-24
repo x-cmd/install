@@ -24,12 +24,16 @@ desc:
 x:
   source: https://github.com/filiparag/wikiman
   eget: filiparag/wikiman
+  pacman: wikiman
 rule:
   /eget:
     cmd: x eget filiparag/wikiman
     reference: https://github.com/filiparag/wikiman
+  arch/pacman:
+    cmd: sudo pacman -S wikiman
+    reference: https://archlinux.org/packages/extra/any/wikiman/
 binlist:
-- 'wikiman'
+- wikiman
 
 # complicated
 footprint:

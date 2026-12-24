@@ -24,9 +24,13 @@ desc:
 x:
   source: https://github.com/caixiaoshun/claudex
   eget: caixiaoshun/claudex
+  npm: '@caixiaoshun/claudex'
 rule:
   /eget:
     cmd: x eget caixiaoshun/claudex
+    reference: https://github.com/caixiaoshun/claudex
+  /npm:
+    cmd: npm install -g @caixiaoshun/claudex
     reference: https://github.com/caixiaoshun/claudex
 binlist:
 - claudex

@@ -28,7 +28,14 @@ rule:
   /eget:
     cmd: x eget langgenius/dify
     reference: https://github.com/langgenius/dify
+  /curl:
+    cmd: curl -fsSL https://raw.githubusercontent.com/langgenius/dify/main/cli/scripts/install-cli.sh | sh
+    reference: https://github.com/langgenius/dify/blob/main/cli/README.md
+  win/powershell:
+    cmd: irm https://raw.githubusercontent.com/langgenius/dify/main/cli/scripts/install.ps1 | iex
+    reference: https://github.com/langgenius/dify/blob/main/cli/README.md
 binlist:
+- difyctl
 - dify
 
 # already profiled

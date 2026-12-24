@@ -1,5 +1,5 @@
 lang: 'Rust'
-homepage: https://github.com/adamperkowski/nvrs
+homepage: https://github.com/koibtw/nvrs
 license: 'MIT'
 desc:
   cn: 快速的软件发布新版本检查器
@@ -22,14 +22,22 @@ desc:
   uk: Швидка перевірка нових версій програм 🚦 🦀
   vi: Trình kiểm tra phiên bản phần mềm mới nhanh chóng 🚦 🦀
 x:
-  source: https://github.com/adamperkowski/nvrs
-  eget: adamperkowski/nvrs
+  source: https://github.com/koibtw/nvrs
+  eget: koibtw/nvrs
+  paru: nvrs
+  cargo: nvrs
 rule:
   /eget:
-    cmd: x eget adamperkowski/nvrs
-    reference: https://github.com/adamperkowski/nvrs
+    cmd: x eget koibtw/nvrs
+    reference: https://github.com/koibtw/nvrs
+  arch/paru:
+    cmd: paru -S nvrs
+    reference: https://nvrs.koi.rip/installation.html
+  /cargo:
+    cmd: cargo install nvrs
+    reference: https://crates.io/crates/nvrs
 binlist:
-  - 'nvrs'
+- nvrs
 
 # complicated
 footprint:

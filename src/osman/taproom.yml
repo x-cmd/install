@@ -24,12 +24,16 @@ desc:
 x:
   source: https://github.com/hzqtc/taproom
   eget: hzqtc/taproom
+  brew: taproom
 rule:
   /eget:
     cmd: x eget hzqtc/taproom
     reference: https://github.com/hzqtc/taproom
+  darwin/brew:
+    cmd: brew install taproom
+    reference: https://formulae.brew.sh/formula/taproom
 binlist:
-- 'taproom'
+- taproom
 
 # complicated
 footprint:

@@ -24,12 +24,16 @@ desc:
 x:
   source: https://github.com/ulissesf/qmassa
   eget: ulissesf/qmassa
+  cargo: qmassa
 rule:
   /eget:
     cmd: x eget ulissesf/qmassa
     reference: https://github.com/ulissesf/qmassa
+  /cargo:
+    cmd: cargo install --locked qmassa
+    reference: https://crates.io/crates/qmassa
 binlist:
-  - 'qmassa'
+- qmassa
 
 # complicated
 footprint:

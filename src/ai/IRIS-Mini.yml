@@ -24,12 +24,16 @@ desc:
 x:
   source: https://github.com/IRISX-AI/IRIS-Mini
   eget: IRISX-AI/IRIS-Mini
+  npm: iris-mini
 rule:
   /eget:
     cmd: x eget IRISX-AI/IRIS-Mini
     reference: https://github.com/IRISX-AI/IRIS-Mini
+  /npm:
+    cmd: npm install -g iris-mini
+    reference: https://github.com/IRISX-AI/IRIS-Mini
 binlist:
-- IRIS-Mini
+- iris
 
 # complicated
 footprint:

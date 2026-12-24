@@ -1,5 +1,5 @@
 lang: 'Rust'
-homepage: https://github.com/hanebox/ekphos
+homepage: https://github.com/nostacks/ekphos
 license: 'MIT'
 desc:
   cn: 受 Obsidian 启发的轻量快速终端 Markdown 研究工具
@@ -24,12 +24,24 @@ desc:
 x:
   source: https://github.com/hanebox/ekphos
   eget: hanebox/ekphos
+  brew: ekphos
+  cargo: ekphos
+  yay: ekphos
 rule:
   /eget:
     cmd: x eget hanebox/ekphos
     reference: https://github.com/hanebox/ekphos
+  /brew:
+    cmd: brew install ekphos
+    reference: https://formulae.brew.sh/formula/ekphos
+  /cargo:
+    cmd: cargo install ekphos
+    reference: https://crates.io/crates/ekphos
+  arch/yay:
+    cmd: yay -S ekphos
+    reference: https://aur.archlinux.org/packages/ekphos
 binlist:
-  - 'ekphos'
+- ekphos
 
 # complicated
 footprint:

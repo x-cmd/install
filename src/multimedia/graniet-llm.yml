@@ -24,10 +24,14 @@ desc:
 x:
   source: https://github.com/graniet/llm
   eget: graniet/llm
+  cargo: llm
 rule:
   /eget:
     cmd: x eget graniet/llm
     reference: https://github.com/graniet/llm
+  /cargo:
+    cmd: cargo install llm
+    reference: https://crates.io/crates/llm
 binlist:
 - llm
 

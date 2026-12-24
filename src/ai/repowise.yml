@@ -24,10 +24,17 @@ desc:
 x:
   source: https://github.com/repowise-dev/repowise
   eget: repowise-dev/repowise
+  pip: repowise
 rule:
   /eget:
     cmd: x eget repowise-dev/repowise
     reference: https://github.com/repowise-dev/repowise
+  /uv:
+    cmd: uv tool install repowise
+    reference: https://github.com/repowise-dev/repowise
+  /pip:
+    cmd: pip install repowise
+    reference: https://pypi.org/project/repowise/
 binlist:
 - repowise
 

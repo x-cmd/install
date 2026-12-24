@@ -24,10 +24,14 @@ desc:
 x:
   source: https://github.com/kepano/obsidian-skills
   eget: kepano/obsidian-skills
+  npm: skills
 rule:
   /eget:
     cmd: x eget kepano/obsidian-skills
     reference: https://github.com/kepano/obsidian-skills
+  /npm:
+    cmd: npx -y skills@latest add https://github.com/obsidianmd/obsidian-skills
+    reference: https://github.com/obsidianmd/obsidian-skills#installation
 binlist:
 - obsidian-skills
 
