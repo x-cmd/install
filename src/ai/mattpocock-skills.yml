@@ -23,11 +23,15 @@ desc:
   vi: Chạy các script AI dạng mô-đun từ terminal để tự động hóa các tác vụ phát triển phần mềm như lập kế hoạch dự án, TDD, tái cấu trúc mã và thiết lập công cụ.
 x:
   source: https://github.com/mattpocock/skills
-  eget: mattpocock/skills
+  npm: skills
 rule:
-  /eget:
-    cmd: x eget mattpocock/skills
-    reference: https://github.com/mattpocock/skills
+  /x:
+    cmd: x pkg use mattpocock-skills
+    reference: https://x-cmd.com/install/
+  /npm:
+    cmd: npx -y skills@latest add mattpocock/skills -a claude
+    reference: https://github.com/mattpocock/skills#installation
+    dsnap: skills
 binlist:
 - skills
 

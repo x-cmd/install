@@ -23,6 +23,7 @@ desc:
   vi: Tabby là terminal đa nền tảng dựa trên Electron với trình quản lý kết nối SSH tích hợp, cổng nối tiếp và hệ thống plugin.
 x:
   source: https://github.com/Eugeny/tabby
+  eget: Eugeny/tabby
   brew: tabby
   scoop: tabby
   choco: tabby
@@ -31,7 +32,11 @@ x:
   dnf: tabby
   pacman: tabby
   flatpak: org.tabby.Terminal
+  yay: tabby-bin
 rule:
+  /eget:
+    cmd: x eget Eugeny/tabby
+    reference: https://x-cmd.com/mod/eget
   (linux|debian|ubuntu|kali|mint)/apt:
     cmd: 'curl -fsSL https://packagecloud.io/ Eugeny/tabby/gpgkey | sudo gpg --dearmor -o /usr/share/keyrings/tabby.gpg && echo "deb [signed-by=/usr/share/keyrings/tabby.gpg] https://packagecloud.io/Eugeny/tabby/debian/ bookworm main" | sudo tee /etc/apt/sources.list.d/tabby.list && sudo apt update && sudo apt install -y tabby-terminal'
     reference: https://github.com/Eugeny/tabby
@@ -43,6 +48,9 @@ rule:
   (linux|arch|manjaro)/pacman:
     cmd: yay -S tabby
     reference: https://aur.archlinux.org/packages/tabby
+  arch/yay:
+    cmd: yay -S tabby-bin
+    reference: https://aur.archlinux.org/packages/tabby-bin
   darwin/brew:
     cmd: brew install --cask tabby
     reference: https://formulae.brew.sh/cask/tabby

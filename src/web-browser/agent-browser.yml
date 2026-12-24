@@ -24,10 +24,26 @@ desc:
 x:
   source: https://github.com/vercel-labs/agent-browser
   eget: vercel-labs/agent-browser
+  brew: agent-browser
+  npm: agent-browser
+  cargo: agent-browser
 rule:
+  /x:
+    cmd: x pkg use agent-browser
+    reference: https://x-cmd.com/install/
   /eget:
     cmd: x eget vercel-labs/agent-browser
-    reference: https://github.com/vercel-labs/agent-browser
+    reference: https://x-cmd.com/mod/eget
+  /npm:
+    cmd: npm install -g agent-browser && agent-browser install
+    reference: https://github.com/vercel-labs/agent-browser#global-installation-recommended
+    dsnap: agent-browser
+  darwin/brew:
+    cmd: brew install agent-browser && agent-browser install
+    reference: https://github.com/vercel-labs/agent-browser#homebrew-macos
+  /cargo:
+    cmd: cargo install agent-browser && agent-browser install
+    reference: https://github.com/vercel-labs/agent-browser#cargo-rust
 binlist:
 - agent-browser
 

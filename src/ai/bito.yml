@@ -24,12 +24,26 @@ desc:
 x:
   source: https://github.com/gitbito/CLI
   eget: gitbito/CLI
+  brew: bito-cli
+  yay: bito-cli
 rule:
+  /x:
+    cmd: x pkg use bito
+    reference: https://x-cmd.com/install/
   /eget:
     cmd: x eget gitbito/CLI
     reference: https://github.com/gitbito/CLI
+  /curl:
+    cmd: curl -fsSL https://alpha.bito.ai/downloads/cli/install.sh | bash
+    reference: https://github.com/gitbito/CLI#installing-bito-cli-recommended
+  arch/yay:
+    cmd: yay -S bito-cli
+    reference: https://aur.archlinux.org/packages/bito-cli
+  darwin/brew:
+    cmd: brew tap gitbito/bitocli && brew install bito-cli
+    reference: https://github.com/gitbito/CLI#installing-bito-cli-recommended
 binlist:
-- CLI
+- bito
 
 # complicated
 footprint:

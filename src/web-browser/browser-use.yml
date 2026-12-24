@@ -24,11 +24,24 @@ desc:
 x:
   source: https://github.com/browser-use/browser-use
   pip: browser-use
+  yay: browser-use-cli
 rule:
+  /x:
+    cmd: x pkg use browser-use
+    reference: https://x-cmd.com/install/
   /pip:
     cmd: pip install browser-use
     reference: https://pypi.org/project/browser-use/
     dsnap: browser-use
+  /curl:
+    cmd: curl -fsSL https://browser-use.com/cli/install.sh | bash
+    reference: https://docs.browser-use.com/open-source/browser-use-cli
+  /uv:
+    cmd: uv tool install browser-use
+    reference: https://pypi.org/project/browser-use/
+  arch/yay:
+    cmd: yay -S browser-use-cli
+    reference: https://aur.archlinux.org/packages/browser-use-cli
 binlist:
 - browser-use
 
