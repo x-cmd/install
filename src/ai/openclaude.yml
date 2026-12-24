@@ -1,5 +1,5 @@
 lang: TypeScript
-homepage: https://github.com/Twigpine/openclaude
+homepage: https://github.com/Gitlawb/openclaude
 license: other
 desc:
   cn: 随处运行，调用任意模型
@@ -22,16 +22,12 @@ desc:
   uk: працює скрізь. використовує будь-що
   vi: chạy ở mọi nơi. dùng mọi thứ
 x:
-  source: https://github.com/Twigpine/openclaude
-  npm: '@twigpine/openclaude'
-  paru: openclaude
+  source: https://github.com/Gitlawb/openclaude
+  eget: Gitlawb/openclaude
 rule:
-  /npm:
-    cmd: npm install -g @twigpine/openclaude
-    reference: https://github.com/Twigpine/openclaude
-  arch/paru:
-    cmd: paru -S openclaude
-    reference: https://aur.archlinux.org/packages/openclaude
+  /eget:
+    cmd: x eget Gitlawb/openclaude
+    reference: https://github.com/Gitlawb/openclaude
 binlist:
 - openclaude
 

@@ -23,21 +23,13 @@ desc:
   vi: CLI viết bằng Go giúp viết thông điệp commit git hoặc tóm tắt đánh giá mã nguồn bằng AI ChatGPT (mô hình gpt-4.1, gpt-4o) và tự động cài đặt hook git prepare-commit-msg.
 x:
   source: https://github.com/appleboy/CodeGPT
-  eget: appleboy/codegpt
-  brew: appleboy/tap/codegpt
-  choco: codegpt
+  eget: appleboy/CodeGPT
 rule:
   /eget:
-    cmd: x eget appleboy/codegpt
+    cmd: x eget appleboy/CodeGPT
     reference: https://github.com/appleboy/CodeGPT
-  /brew:
-    cmd: brew install appleboy/tap/codegpt
-    reference: https://github.com/appleboy/CodeGPT#installation
-  (win|wsl2)/choco:
-    cmd: choco install codegpt
-    reference: https://github.com/appleboy/CodeGPT#installation
 binlist:
-- codegpt
+- CodeGPT
 
 # already profiled
 footprint:

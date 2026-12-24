@@ -1,5 +1,5 @@
-lang: C++
-homepage: https://www.mysql.com/products/workbench/
+lang: swift
+homepage: https://github.com/mxcl/Workbench
 desc:
   cn: Workbench 是一个可视化的数据库建模、管理和查询工具
   en: Workbench is a visual database modeling, administration and querying tool
@@ -21,23 +21,35 @@ desc:
   uk: Workbench — візуальний інструмент для моделювання баз даних, адміністрування та виконання запитів
   vi: Workbench là công cụ trực quan để mô hình hóa cơ sở dữ liệu, quản trị và truy vấn
 x:
-  source: https://github.com/mysql/mysql-workbench
-  brew: mysqlworkbench
-  winget: Oracle.MySQLWorkbench
+  source: https://github.com/mxcl/Workbench
+  eget: mxcl/Workbench
+  apt: mysql-workbench
   pacman: mysql-workbench
+  apt-get: mysql-workbench
 rule:
+  /eget:
+    cmd: x eget mxcl/Workbench
+    reference: https://x-cmd.com/mod/eget
   darwin/brew:
-    cmd: brew install --cask mysqlworkbench
-    reference: https://formulae.brew.sh/cask/mysqlworkbench
-  win/winget:
-    cmd: winget install --id Oracle.MySQLWorkbench --exact
-    reference: https://dev.mysql.com/downloads/workbench/
+    cmd: brew install --cask workbench
+    reference: https://formulae.brew.sh/cask/workbench#default
+  debian/apt:
+    cmd: sudo apt-get install mysql-workbench
+    reference: https://command-not-found.com/mysql-workbench
+    dsnap: mysql-workbench
+  ubuntu/apt:
+    cmd: sudo apt-get install mysql-workbench
+    reference: https://command-not-found.com/mysql-workbench
+    dsnap: mysql-workbench
   arch/pacman:
     cmd: sudo pacman -S mysql-workbench
-    reference: https://archlinux.org/packages/extra/x86_64/mysql-workbench/
+    reference: https://command-not-found.com/mysql-workbench
+  raspbian/apt:
+    cmd: sudo apt-get install mysql-workbench
+    reference: https://command-not-found.com/mysql-workbench
 binlist:
 - mysql-workbench
-license: GPL-2.0
+license: NOASSERTION
 
 # complicated
 footprint:

@@ -23,17 +23,13 @@ desc:
   vi: Trình theo dõi mức sử dụng llm trong terminal
 x:
   source: https://github.com/htin1/toktop
-  brew: toktop
-  cargo: toktop
+  eget: htin1/toktop
 rule:
-  /brew:
-    cmd: brew install toktop
-    reference: https://formulae.brew.sh/formula/toktop
-  /cargo:
-    cmd: cargo install --locked toktop
-    reference: https://crates.io/crates/toktop
+  /eget:
+    cmd: x eget htin1/toktop
+    reference: https://github.com/htin1/toktop
 binlist:
-- toktop
+  - 'toktop'
 
 # complicated
 footprint:

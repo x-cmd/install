@@ -1,5 +1,5 @@
 lang: Shell
-homepage: https://github.com/obsidianmd/obsidian-skills
+homepage: https://github.com/kepano/obsidian-skills
 license: mit
 desc:
   cn: Obsidian 的 Agent 技能,让 Agent 使用 Obsidian CLI 和 Markdown、Bases、JSON Canvas 等开放格式
@@ -22,14 +22,14 @@ desc:
   uk: Навички агентів для Obsidian. Навчіть свого агента користуватися Obsidian CLI та відкритими форматами, зокрема Markdown, Bases і JSON Canvas.
   vi: Kỹ năng tác nhân cho Obsidian. Dạy tác nhân của bạn sử dụng Obsidian CLI và các định dạng mở như Markdown, Bases, JSON Canvas.
 x:
-  source: https://github.com/obsidianmd/obsidian-skills
-  npm: skills
+  source: https://github.com/kepano/obsidian-skills
+  eget: kepano/obsidian-skills
 rule:
-  /npm:
-    cmd: npx -y skills@latest add https://github.com/obsidianmd/obsidian-skills
-    reference: https://github.com/obsidianmd/obsidian-skills#installation
+  /eget:
+    cmd: x eget kepano/obsidian-skills
+    reference: https://github.com/kepano/obsidian-skills
 binlist:
-- skills
+- obsidian-skills
 
 # complicated
 footprint:

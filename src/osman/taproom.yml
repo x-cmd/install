@@ -23,13 +23,13 @@ desc:
   vi: TUI tương tác cho Homebrew
 x:
   source: https://github.com/hzqtc/taproom
-  brew: taproom
+  eget: hzqtc/taproom
 rule:
-  darwin/brew:
-    cmd: brew install taproom
-    reference: https://formulae.brew.sh/formula/taproom
+  /eget:
+    cmd: x eget hzqtc/taproom
+    reference: https://github.com/hzqtc/taproom
 binlist:
-- taproom
+- 'taproom'
 
 # complicated
 footprint:
@@ -80,6 +80,6 @@ footprint:
           cn: 极低
           en: Negligible
   platform:
-    win: none
+    win: full
     linux: none
     darwin: full

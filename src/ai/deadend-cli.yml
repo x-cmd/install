@@ -23,12 +23,13 @@ desc:
   vi: Công cụ pentest dạng agent. Tự lưu trữ hoàn toàn. Hỗ trợ mọi mô hình có trên LiteLLM (Ollama, anthropic, openai...)
 x:
   source: https://github.com/straylabs-ai/deadend-cli
+  eget: straylabs-ai/deadend-cli
 rule:
-  /curl:
-    cmd: curl -fsSL https://raw.githubusercontent.com/straylabs-ai/deadend-cli/main/install.sh | bash -s -- --repo straylabs-ai/deadend-cli
+  /eget:
+    cmd: x eget straylabs-ai/deadend-cli
     reference: https://github.com/straylabs-ai/deadend-cli
 binlist:
-- deadend
+- deadend-cli
 
 # complicated
 footprint:

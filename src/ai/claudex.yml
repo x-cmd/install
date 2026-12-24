@@ -23,10 +23,10 @@ desc:
   vi: Kết nối Claude Code với ChatGPT Codex qua một proxy cục bộ tương thích với Anthropic.
 x:
   source: https://github.com/caixiaoshun/claudex
-  npm: '@caixiaoshun/claudex'
+  eget: caixiaoshun/claudex
 rule:
-  /npm:
-    cmd: npm install -g @caixiaoshun/claudex
+  /eget:
+    cmd: x eget caixiaoshun/claudex
     reference: https://github.com/caixiaoshun/claudex
 binlist:
 - claudex

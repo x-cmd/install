@@ -23,11 +23,11 @@ desc:
   vi: Thư viện Rust mạnh mẽ và công cụ CLI để hợp nhất và điều phối nhiều backend LLM, Agent và giọng nói (OpenAI, Claude, Gemini, Ollama, ElevenLabs...) với một API duy nhất, có thể mở rộng. Xây dựng, xích, đánh giá...
 x:
   source: https://github.com/graniet/llm
-  cargo: llm
+  eget: graniet/llm
 rule:
-  /cargo:
-    cmd: cargo install llm
-    reference: https://crates.io/crates/llm
+  /eget:
+    cmd: x eget graniet/llm
+    reference: https://github.com/graniet/llm
 binlist:
 - llm
 

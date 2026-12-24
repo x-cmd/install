@@ -1,5 +1,5 @@
 lang: 'Rust'
-homepage: https://github.com/gripebomb/ThreatDeck
+homepage: https://github.com/gripebomb/threatdeck
 license: 'MIT'
 desc:
   cn: 基于终端的威胁情报监控和告警平台
@@ -22,18 +22,14 @@ desc:
   uk: Термінальна платформа моніторингу загроз і сповіщень
   vi: Nền tảng giám sát tình báo và cảnh báo mối đe dọa dựa trên terminal
 x:
-  source: https://github.com/gripebomb/ThreatDeck
-  eget: gripebomb/ThreatDeck
-  cargo: ThreatDeck
+  source: https://github.com/gripebomb/threatdeck
+  eget: gripebomb/threatdeck
 rule:
   /eget:
-    cmd: x eget gripebomb/ThreatDeck
-    reference: https://github.com/gripebomb/ThreatDeck
-  /cargo:
-    cmd: cargo install ThreatDeck
-    reference: https://github.com/gripebomb/ThreatDeck#installation
+    cmd: x eget gripebomb/threatdeck
+    reference: https://github.com/gripebomb/threatdeck
 binlist:
-- ThreatDeck
+- 'threatdeck'
 
 # complicated
 footprint:

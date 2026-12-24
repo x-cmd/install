@@ -23,14 +23,11 @@ desc:
   vi: Phát triển, kiểm thử hồi quy và triển khai cục bộ các chiến lược giao dịch thuật toán bằng engine mã nguồn mở hỗ trợ C# và Python.
 x:
   source: https://github.com/QuantConnect/Lean
-  pip: lean
+  eget: QuantConnect/Lean
 rule:
-  /uv:
-    cmd: uv tool install lean
+  /eget:
+    cmd: x eget QuantConnect/Lean
     reference: https://github.com/QuantConnect/Lean
-  /pip:
-    cmd: pip install lean
-    reference: https://pypi.org/project/lean/
 binlist:
 - lean
 

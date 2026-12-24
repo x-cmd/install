@@ -23,13 +23,13 @@ desc:
   vi: IRIS Mini ⚡ — nhịp đập agentic của CLI. Tạo khung mã 🏗️, điều khiển hệ thống tệp cục bộ 📂 và tự động hóa quy trình phát triển của bạn ngay từ terminal 🚀. Thực thi thuần túy, không ma sát, cục bộ...
 x:
   source: https://github.com/IRISX-AI/IRIS-Mini
-  npm: iris-mini
+  eget: IRISX-AI/IRIS-Mini
 rule:
-  /npm:
-    cmd: npm install -g iris-mini
+  /eget:
+    cmd: x eget IRISX-AI/IRIS-Mini
     reference: https://github.com/IRISX-AI/IRIS-Mini
 binlist:
-- iris
+- IRIS-Mini
 
 # complicated
 footprint:

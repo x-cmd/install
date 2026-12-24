@@ -23,14 +23,13 @@ desc:
   vi: Hệ thống tối ưu hiệu năng cho harness tác nhân AI. Kỹ năng, trực giác, bộ nhớ, bảo mật và phát triển ưu tiên nghiên cứu cho Claude Code, Codex, Opencode, Cursor và hơn thế.
 x:
   source: https://github.com/affaan-m/ECC
-  npm: ecc-universal
+  eget: affaan-m/ECC
 rule:
-  /npm:
-    cmd: npm install -g ecc-universal
+  /eget:
+    cmd: x eget affaan-m/ECC
     reference: https://github.com/affaan-m/ECC
 binlist:
-- ecc
-- ecc-install
+- ECC
 
 # complicated
 footprint:

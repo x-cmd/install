@@ -23,13 +23,13 @@ desc:
   vi: Zigfetch là công cụ thông tin hệ thống tối giản theo phong cách neofetch/fastfetch
 x:
   source: https://github.com/utox39/zigfetch
-  brew: utox39/tap/zigfetch
+  eget: utox39/zigfetch
 rule:
-  /brew:
-    cmd: brew install utox39/tap/zigfetch
-    reference: https://github.com/utox39/zigfetch#installation
+  /eget:
+    cmd: x eget utox39/zigfetch
+    reference: https://github.com/utox39/zigfetch
 binlist:
-- zigfetch
+- 'zigfetch'
 
 # complicated
 footprint:

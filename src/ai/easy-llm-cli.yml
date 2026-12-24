@@ -23,13 +23,13 @@ desc:
   vi: Một agent AI mã nguồn mở tương thích với nhiều mô hình LLM
 x:
   source: https://github.com/ConardLi/easy-llm-cli
-  npm: easy-llm-cli
+  eget: ConardLi/easy-llm-cli
 rule:
-  /npm:
-    cmd: npm install -g easy-llm-cli
+  /eget:
+    cmd: x eget ConardLi/easy-llm-cli
     reference: https://github.com/ConardLi/easy-llm-cli
 binlist:
-- elc
+- easy-llm-cli
 
 # complicated
 footprint:

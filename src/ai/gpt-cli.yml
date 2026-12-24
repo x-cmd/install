@@ -23,16 +23,13 @@ desc:
   vi: Giao diện dòng lệnh cho ChatGPT, Claude và Bard
 x:
   source: https://github.com/kharvd/gpt-cli
-  pip: gpt-command-line
+  eget: kharvd/gpt-cli
 rule:
-  /uv:
-    cmd: uv tool install gpt-command-line
+  /eget:
+    cmd: x eget kharvd/gpt-cli
     reference: https://github.com/kharvd/gpt-cli
-  /pip:
-    cmd: pip install gpt-command-line
-    reference: https://pypi.org/project/gpt-command-line/
 binlist:
-- gpt
+- gpt-cli
 
 # complicated
 footprint:

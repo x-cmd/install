@@ -1,5 +1,5 @@
 lang: 'Rust'
-homepage: https://github.com/nostacks/ekphos
+homepage: https://github.com/hanebox/ekphos
 license: 'MIT'
 desc:
   cn: 受 Obsidian 启发的轻量快速终端 Markdown 研究工具
@@ -22,22 +22,14 @@ desc:
   uk: Легкий і швидкий термінальний інструмент для дослідження Markdown, натхненний Obsidian
   vi: Công cụ nghiên cứu Markdown chạy trên terminal, nhẹ và nhanh, lấy cảm hứng từ Obsidian
 x:
-  source: https://github.com/nostacks/ekphos
-  brew: ekphos
-  yay: ekphos
-  cargo: ekphos
+  source: https://github.com/hanebox/ekphos
+  eget: hanebox/ekphos
 rule:
-  /brew:
-    cmd: brew install ekphos
-    reference: https://formulae.brew.sh/formula/ekphos
-  arch/yay:
-    cmd: yay -S ekphos
-    reference: https://aur.archlinux.org/packages/ekphos
-  /cargo:
-    cmd: cargo install ekphos
-    reference: https://crates.io/crates/ekphos
+  /eget:
+    cmd: x eget hanebox/ekphos
+    reference: https://github.com/hanebox/ekphos
 binlist:
-- ekphos
+  - 'ekphos'
 
 # complicated
 footprint:

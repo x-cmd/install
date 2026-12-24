@@ -23,13 +23,13 @@ desc:
   vi: Các công cụ Rust để giám sát số liệu GPU trên Linux
 x:
   source: https://github.com/ulissesf/qmassa
-  cargo: qmassa
+  eget: ulissesf/qmassa
 rule:
-  /cargo:
-    cmd: cargo install --locked qmassa
-    reference: https://crates.io/crates/qmassa
+  /eget:
+    cmd: x eget ulissesf/qmassa
+    reference: https://github.com/ulissesf/qmassa
 binlist:
-- qmassa
+  - 'qmassa'
 
 # complicated
 footprint:

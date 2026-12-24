@@ -23,12 +23,13 @@ desc:
   vi: "🌟 Framework Multi-Agent: công ty phần mềm AI đầu tiên, hướng tới lập trình bằng ngôn ngữ tự nhiên"
 x:
   source: https://github.com/FoundationAgents/MetaGPT
+  eget: FoundationAgents/MetaGPT
 rule:
-  /docker:
-    cmd: docker pull metagpt/metagpt:latest
-    reference: https://docs.deepwisdom.ai/main/en/guide/get_started/installation.html#install-with-docker
+  /eget:
+    cmd: x eget FoundationAgents/MetaGPT
+    reference: https://github.com/FoundationAgents/MetaGPT
 binlist:
-- metagpt
+- MetaGPT
 
 # complicated
 footprint:
