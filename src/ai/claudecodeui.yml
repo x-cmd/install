@@ -24,12 +24,16 @@ desc:
 x:
   source: https://github.com/siteboon/claudecodeui
   eget: siteboon/claudecodeui
+  npm: '@cloudcli-ai/cloudcli'
 rule:
   /eget:
     cmd: x eget siteboon/claudecodeui
     reference: https://github.com/siteboon/claudecodeui
+  /npm:
+    cmd: npm install -g @cloudcli-ai/cloudcli
+    reference: https://github.com/siteboon/claudecodeui
 binlist:
-- claudecodeui
+- cloudcli
 
 # complicated
 footprint:

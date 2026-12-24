@@ -24,12 +24,16 @@ desc:
 x:
   source: https://github.com/477-Studio/claude-gym
   eget: 477-Studio/claude-gym
+  npm: claude-gym
 rule:
   /eget:
     cmd: x eget 477-Studio/claude-gym
     reference: https://github.com/477-Studio/claude-gym
+  /npm:
+    cmd: npm install -g claude-gym
+    reference: https://github.com/477-Studio/claude-gym
 binlist:
-- claude-gym
+- cgym
 
 # complicated
 footprint:

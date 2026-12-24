@@ -24,12 +24,19 @@ desc:
 x:
   source: https://github.com/determined-ai/determined
   eget: determined-ai/determined
+  pip: determined
 rule:
   /eget:
     cmd: x eget determined-ai/determined
     reference: https://github.com/determined-ai/determined
+  /uv:
+    cmd: uv tool install determined
+    reference: https://github.com/determined-ai/determined
+  /pip:
+    cmd: pip install determined
+    reference: https://pypi.org/project/determined/
 binlist:
-- 'determined'
+- det
 
 # complicated
 footprint:

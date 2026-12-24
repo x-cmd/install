@@ -2,25 +2,25 @@ lang: C
 homepage: https://github.com/kenorb-contrib/tg
 license: GPL-2.0
 desc:
-  en: Command-line interface for Telegram
-  cn: Telegram 的命令行界面
-  cs: Rozhraní příkazové řádky pro Telegram
-  de: Kommandozeilenschnittstelle für Telegram
-  es: Interfaz de línea de comandos para Telegram
-  fr: Interface de ligne de commande pour Telegram
-  id: Antarmuka baris perintah untuk Telegram
-  it: Interfaccia a riga di comando per Telegram
-  ja: Telegram のコマンドラインインターフェース
-  ko: Telegram용 명령줄 인터페이스
-  pl: Interfejs wiersza poleceń dla Telegrama
-  pt-br: Interface de linha de comando para o Telegram
-  pt-pt: Interface de linha de comandos para o Telegram
-  ro: Interfață de linie de comandă pentru Telegram
-  ru: Интерфейс командной строки для Telegram
-  th: อินเทอร์เฟซบรรทัดคำสั่งสำหรับ Telegram
-  tr: Telegram için komut satırı arayüzü
-  uk: Інтерфейс командного рядка для Telegram
-  vi: Giao diện dòng lệnh cho Telegram
+  cn: 开源的第三方 Telegram 命令行客户端
+  en: Open-source third-party command-line client for Telegram
+  cs: Open source klient třetí strany pro Telegram v příkazovém řádku
+  de: Quelloffener Kommandozeilen-Client eines Drittanbieters für Telegram
+  es: Cliente de línea de comandos de código abierto y de terceros para Telegram
+  fr: Client tiers open source en ligne de commande pour Telegram
+  id: Klien baris perintah pihak ketiga sumber terbuka untuk Telegram
+  it: Client open source di terze parti a riga di comando per Telegram
+  ja: Telegram 用のオープンソースのサードパーティ製コマンドラインクライアント
+  ko: Telegram용 오픈소스 서드파티 명령줄 클라이언트
+  pl: Zewnętrzny klient open source dla Telegram działający w wierszu poleceń
+  pt-br: Cliente de linha de comando de terceiros e código aberto para Telegram
+  pt-pt: Cliente de linha de comandos de terceiros e código aberto para Telegram
+  ro: Client terț open source în linie de comandă pentru Telegram
+  ru: Сторонний клиент командной строки для Telegram с открытым исходным кодом
+  th: ไคลเอนต์บรรทัดคำสั่งโอเพนซอร์สจากบุคคลที่สามสำหรับ Telegram
+  tr: Telegram için açık kaynaklı üçüncü taraf komut satırı istemcisi
+  uk: Сторонній клієнт командного рядка для Telegram з відкритим кодом
+  vi: Ứng dụng dòng lệnh mã nguồn mở của bên thứ ba cho Telegram
 x:
   source: https://github.com/kenorb-contrib/tg
   apt: libreadline-dev

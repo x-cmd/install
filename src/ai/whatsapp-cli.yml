@@ -1,0 +1,89 @@
+lang: Go
+homepage: https://github.com/vicentereig/whatsapp-cli
+desc:
+  cn: 开源的第三方 WhatsApp 命令行客户端，基于 WhatsApp Web 多设备协议
+  en: Open-source third-party command-line client for WhatsApp, built on the WhatsApp Web multi-device protocol
+  cs: Open source klient třetí strany pro WhatsApp v příkazovém řádku, postavený na protokolu WhatsApp Web multi-device
+  de: Quelloffener Kommandozeilen-Client eines Drittanbieters für WhatsApp, basierend auf dem Multi-Device-Protokoll von WhatsApp Web
+  es: Cliente de línea de comandos de código abierto y de terceros para WhatsApp, basado en el protocolo multidispositivo de WhatsApp Web
+  fr: Client tiers open source en ligne de commande pour WhatsApp, fondé sur le protocole multi-appareils de WhatsApp Web
+  id: Klien baris perintah pihak ketiga sumber terbuka untuk WhatsApp, dibangun di atas protokol multiperangkat WhatsApp Web
+  it: Client open source di terze parti a riga di comando per WhatsApp, basato sul protocollo multi-dispositivo di WhatsApp Web
+  ja: WhatsApp 用のオープンソースのサードパーティ製コマンドラインクライアント。WhatsApp Web のマルチデバイスプロトコルを利用
+  ko: WhatsApp용 오픈소스 서드파티 명령줄 클라이언트, WhatsApp Web 멀티 디바이스 프로토콜 기반
+  pl: Zewnętrzny klient open source dla WhatsApp działający w wierszu poleceń, oparty na protokole multi-device WhatsApp Web
+  pt-br: Cliente de linha de comando de terceiros e código aberto para WhatsApp, baseado no protocolo multidispositivo do WhatsApp Web
+  pt-pt: Cliente de linha de comandos de terceiros e código aberto para WhatsApp, baseado no protocolo multidispositivo do WhatsApp Web
+  ro: Client terț open source în linie de comandă pentru WhatsApp, bazat pe protocolul multi-device WhatsApp Web
+  ru: Сторонний клиент командной строки для WhatsApp с открытым исходным кодом, на основе мультидевайс-протокола WhatsApp Web
+  th: ไคลเอนต์บรรทัดคำสั่งโอเพนซอร์สจากบุคคลที่สามสำหรับ WhatsApp สร้างบนโปรโตคอลหลายอุปกรณ์ของ WhatsApp Web
+  tr: WhatsApp için açık kaynaklı üçüncü taraf komut satırı istemcisi, WhatsApp Web çoklu cihaz protokolü üzerine kurulu
+  uk: Сторонній клієнт командного рядка для WhatsApp з відкритим кодом, на основі мультидевайс-протоколу WhatsApp Web
+  vi: Ứng dụng dòng lệnh mã nguồn mở của bên thứ ba cho WhatsApp, xây dựng trên giao thức đa thiết bị của WhatsApp Web
+x:
+  source: https://github.com/vicentereig/whatsapp-cli
+  eget: vicentereig/whatsapp-cli
+  brew: vicentereig/tap/whatsapp-cli
+  go: github.com/vicentereig/whatsapp-cli@latest
+rule:
+  /eget:
+    cmd: x eget vicentereig/whatsapp-cli
+    reference: https://x-cmd.com/mod/eget
+  /go:
+    cmd: go install github.com/vicentereig/whatsapp-cli@latest
+    reference: https://github.com/vicentereig/whatsapp-cli?tab=readme-ov-file#installation
+    dsnap: github.com/vicentereig/whatsapp-cli@latest
+  darwin/brew:
+    cmd: brew install vicentereig/tap/whatsapp-cli
+    reference: https://github.com/vicentereig/whatsapp-cli?tab=readme-ov-file#installation
+binlist:
+- whatsapp-cli
+license: NOASSERTION
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: cli
+    network:
+      listen: none
+      connect:
+        localhost: false
+        lan: false
+        internet: false
+    filesystem:
+      read:
+        desc:
+          cn: 读取配置文件
+          en: Reads config files
+        sensitive: []
+  platform:
+    win: full
+    linux: full
+    darwin: full
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 15 MB
+          rating: 2
+          desc:
+            cn: 约 15 MB（估算）
+            en: ~15 MB estimated
+      paths:
+        data: []
+        config: []
+    memory:
+      idle:
+        estimate: 25 MB
+        desc:
+          cn: 25 MB（估算）
+          en: 25 MB estimated
+    cpu:
+      workload: ['compute']
+      processes: 1
+      peak:
+        rating: 2
+        desc:
+          cn: 极低
+          en: Negligible

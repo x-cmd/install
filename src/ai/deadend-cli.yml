@@ -28,7 +28,11 @@ rule:
   /eget:
     cmd: x eget straylabs-ai/deadend-cli
     reference: https://github.com/straylabs-ai/deadend-cli
+  /curl:
+    cmd: curl -fsSL https://raw.githubusercontent.com/straylabs-ai/deadend-cli/main/install.sh | bash -s -- --repo straylabs-ai/deadend-cli
+    reference: https://github.com/straylabs-ai/deadend-cli
 binlist:
+- deadend
 - deadend-cli
 
 # complicated

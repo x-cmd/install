@@ -24,10 +24,17 @@ desc:
 x:
   source: https://github.com/QuantConnect/Lean
   eget: QuantConnect/Lean
+  pip: lean
 rule:
   /eget:
     cmd: x eget QuantConnect/Lean
     reference: https://github.com/QuantConnect/Lean
+  /uv:
+    cmd: uv tool install lean
+    reference: https://github.com/QuantConnect/Lean
+  /pip:
+    cmd: pip install lean
+    reference: https://pypi.org/project/lean/
 binlist:
 - lean
 

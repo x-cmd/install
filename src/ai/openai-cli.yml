@@ -1,36 +1,47 @@
-lang: Python
-homepage: https://github.com/peterdemin/openai-cli
-license: mit
+lang: Go
+homepage: https://github.com/openai/openai-cli
+license: Apache-2.0
 desc:
-  cn: OpenAI API 的命令行客户端
-  en: Command-line client for OpenAI APIs
-  cs: Příkazový klient pro API OpenAI
-  de: Command-Line-Client für OpenAI-APIs
-  es: Cliente de línea de comandos para las API de OpenAI
-  fr: Client en ligne de commande pour les API OpenAI
-  id: Klien baris perintah untuk API OpenAI
-  it: Client a riga di comando per le API di OpenAI
-  ja: OpenAI API 用のコマンドラインクライアント
-  ko: OpenAI API용 커맨드라인 클라이언트
-  pl: Klient wiersza poleceń dla API OpenAI
-  pt-br: Cliente de linha de comando para as APIs da OpenAI
-  pt-pt: Cliente de linha de comandos para as APIs da OpenAI
-  ro: Client de linie de comandă pentru API-urile OpenAI
-  ru: Командный клиент для API OpenAI
-  th: ไคลเอนต์บรรทัดคำสั่งสำหรับ API ของ OpenAI
-  tr: OpenAI API'leri için komut satırı istemcisi
-  uk: Командний клієнт для API OpenAI
-  vi: Ứng dụng dòng lệnh cho API của OpenAI
+  cn: OpenAI 官方的 API 命令行工具
+  en: The official command-line tool for the OpenAI API
+  cs: Oficiální nástroj příkazové řádky pro OpenAI API
+  de: Das offizielle Kommandozeilenwerkzeug für die OpenAI-API
+  es: La herramienta oficial de línea de comandos para la API de OpenAI
+  fr: L'outil en ligne de commande officiel pour l'API OpenAI
+  id: Alat baris perintah resmi untuk OpenAI API
+  it: Lo strumento a riga di comando ufficiale per l'API di OpenAI
+  ja: OpenAI API の公式コマンドラインツール
+  ko: OpenAI API 공식 명령줄 도구
+  pl: Oficjalne narzędzie wiersza poleceń do API OpenAI
+  pt-br: A ferramenta oficial de linha de comando para a API da OpenAI
+  pt-pt: A ferramenta oficial de linha de comandos para a API da OpenAI
+  ro: Instrumentul oficial în linie de comandă pentru API-ul OpenAI
+  ru: Официальный инструмент командной строки для OpenAI API
+  th: เครื่องมือบรรทัดคำสั่งอย่างเป็นทางการสำหรับ OpenAI API
+  tr: OpenAI API için resmî komut satırı aracı
+  uk: Офіційний інструмент командного рядка для OpenAI API
+  vi: Công cụ dòng lệnh chính thức cho OpenAI API
 x:
-  source: https://github.com/peterdemin/openai-cli
-  pip: openai-cli
+  source: https://github.com/openai/openai-cli
+  eget: openai/openai-cli
+  brew: openai/tools/openai
+  winget: OpenAI.OpenAICLI
+  go: github.com/openai/openai-cli/cmd/openai@latest
 rule:
-  /pip:
-    cmd: pip install openai-cli
-    reference: https://pypi.org/project/openai-cli/
-    dsnap: openai-cli
+  /eget:
+    cmd: x eget openai/openai-cli
+    reference: https://github.com/openai/openai-cli/releases
+  /brew:
+    cmd: brew install openai/tools/openai
+    reference: https://github.com/openai/openai-cli#installation
+  win/winget:
+    cmd: winget install --id OpenAI.OpenAICLI --exact
+    reference: https://github.com/openai/openai-cli#installation
+  /go:
+    cmd: go install github.com/openai/openai-cli/cmd/openai@latest
+    reference: https://github.com/openai/openai-cli#installing-with-go
 binlist:
-- openai-cli
+- openai
 
 # complicated
 footprint:
@@ -53,20 +64,20 @@ footprint:
     disk:
       size:
         install:
-          estimate: 1 KB
-          rating: 1
+          estimate: 29 MB
+          rating: 2
           desc:
-            cn: 约 1 KB（估算）
-            en: ~1 KB estimated
+            cn: 约 29 MB（估算）
+            en: ~29 MB estimated
       paths:
         data: []
         config: []
     memory:
       idle:
-        estimate: 5 MB
+        estimate: 10 MB
         desc:
-          cn: 5 MB（估算）
-          en: 5 MB estimated
+          cn: 10 MB（估算）
+          en: 10 MB estimated
     cpu:
       workload: ['compute']
       processes: 1
@@ -75,3 +86,7 @@ footprint:
         desc:
           cn: 极低
           en: Negligible
+  platform:
+    win: full
+    linux: full
+    darwin: full

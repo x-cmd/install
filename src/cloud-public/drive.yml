@@ -1,24 +1,24 @@
 lang: Go
 desc:
-  cn: 用于命令行的 Google Drive 客户端
-  en: Google Drive client for command line
-  cs: Klient Google Drive pro příkazový řádek
-  de: Google Drive-Client für die Kommandozeile
-  es: Cliente de Google Drive para línea de comandos
-  fr: Client Google Drive pour la ligne de commande
-  id: Klien Google Drive untuk baris perintah
-  it: Client Google Drive per la riga di comando
-  ja: コマンドライン用の Google Drive クライアント
-  ko: 명령줄용 Google Drive 클라이언트
-  pl: Klient Google Drive dla wiersza poleceń
-  pt-br: Cliente do Google Drive para linha de comando
-  pt-pt: Cliente do Google Drive para a linha de comandos
-  ro: Client Google Drive pentru linia de comandă
-  ru: Клиент Google Drive для командной строки
-  th: ไคลเอนต์ Google Drive สำหรับบรรทัดคำสั่ง
-  tr: Komut satırı için Google Drive istemcisi
-  uk: Клієнт Google Drive для командного рядка
-  vi: Ứng dụng Google Drive cho dòng lệnh
+  cn: 开源的第三方 Google Drive 命令行客户端
+  en: Open-source third-party command-line client for Google Drive
+  cs: Open source klient třetí strany pro Google Drive v příkazovém řádku
+  de: Quelloffener Kommandozeilen-Client eines Drittanbieters für Google Drive
+  es: Cliente de línea de comandos de código abierto y de terceros para Google Drive
+  fr: Client tiers open source en ligne de commande pour Google Drive
+  id: Klien baris perintah pihak ketiga sumber terbuka untuk Google Drive
+  it: Client open source di terze parti a riga di comando per Google Drive
+  ja: Google Drive 用のオープンソースのサードパーティ製コマンドラインクライアント
+  ko: Google Drive용 오픈소스 서드파티 명령줄 클라이언트
+  pl: Zewnętrzny klient open source dla Google Drive działający w wierszu poleceń
+  pt-br: Cliente de linha de comando de terceiros e código aberto para Google Drive
+  pt-pt: Cliente de linha de comandos de terceiros e código aberto para Google Drive
+  ro: Client terț open source în linie de comandă pentru Google Drive
+  ru: Сторонний клиент командной строки для Google Drive с открытым исходным кодом
+  th: ไคลเอนต์บรรทัดคำสั่งโอเพนซอร์สจากบุคคลที่สามสำหรับ Google Drive
+  tr: Google Drive için açık kaynaklı üçüncü taraf komut satırı istemcisi
+  uk: Сторонній клієнт командного рядка для Google Drive з відкритим кодом
+  vi: Ứng dụng dòng lệnh mã nguồn mở của bên thứ ba cho Google Drive
 homepage: https://github.com/odeke-em/drive
 license: Apache-2.0
 x:

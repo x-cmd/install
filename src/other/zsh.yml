@@ -1,33 +1,57 @@
 lang: C
-homepage: https://github.com/jart/zsh
-license: NOASSERTION
+homepage: https://www.zsh.org/
+license: MIT-Modern-Variant
 desc:
-  cn: Zsh patched to support Actually Portable Executables git://git.code.sf.net/p/zsh/code (upstream pending)
-  en: Zsh patched to support Actually Portable Executables git://git.code.sf.net/p/zsh/code (upstream pending)
-  cs: Zsh upravený pro podporu Actually Portable Executables git://git.code.sf.net/p/zsh/code (čeká se na upstream)
-  de: Zsh, gepatcht zur Unterstützung von Actually Portable Executables git://git.code.sf.net/p/zsh/code (Upstream ausstehend)
-  es: Zsh parcheado para admitir Actually Portable Executables git://git.code.sf.net/p/zsh/code (pendiente upstream)
-  fr: Zsh corrigé pour prendre en charge les Actually Portable Executables git://git.code.sf.net/p/zsh/code (en attente d'amont)
-  id: Zsh yang dipatch untuk mendukung Actually Portable Executables git://git.code.sf.net/p/zsh/code (menunggu upstream)
-  it: Zsh patchato per supportare Actually Portable Executables git://git.code.sf.net/p/zsh/code (in attesa upstream)
-  ja: Actually Portable Executables に対応した Zsh git://git.code.sf.net/p/zsh/code (upstream 保留中)
-  ko: Actually Portable Executables를 지원하도록 패치된 Zsh git://git.code.sf.net/p/zsh/code (업스트림 대기 중)
-  pl: Zsh zaktualizowany, aby obsługiwać Actually Portable Executables git://git.code.sf.net/p/zsh/code (oczekiwanie na upstream)
-  pt-br: Zsh corrigido para suportar Actually Portable Executables git://git.code.sf.net/p/zsh/code (pendente no upstream)
-  pt-pt: Zsh corrigido para ter suporte a Actually Portable Executables git://git.code.sf.net/p/zsh/code (pendente no upstream)
-  ro: Zsh patchuit pentru a suporta Actually Portable Executables git://git.code.sf.net/p/zsh/code (în așteptare de upstream)
-  ru: Zsh с патчем для поддержки Actually Portable Executables git://git.code.sf.net/p/zsh/code (ожидание выхода upstream)
-  th: Zsh ที่แพตช์เพื่อรองรับ Actually Portable Executables git://git.code.sf.net/p/zsh/code (กำลังรอ upstream)
-  tr: Actually Portable Executables desteği için yamalanmış Zsh git://git.code.sf.net/p/zsh/code (upstream bekleniyor)
-  uk: Zsh з патчем для підтримки Actually Portable Executables git://git.code.sf.net/p/zsh/code (чекаємо upstream)
-  vi: Zsh được vá lỗi để hỗ trợ Actually Portable Executables git://git.code.sf.net/p/zsh/code (đang chờ upstream)
+  cn: Zsh 是功能强大的交互式 Unix shell，也可用作脚本解释器
+  en: Zsh is a powerful interactive Unix shell and scripting language interpreter
+  cs: Zsh je výkonný interaktivní unixový shell a interpret skriptů
+  de: Zsh ist eine leistungsstarke interaktive Unix-Shell und ein Skriptinterpreter
+  es: Zsh es un potente shell interactivo de Unix y un intérprete de scripts
+  fr: Zsh est un puissant shell Unix interactif et un interpréteur de scripts
+  id: Zsh adalah shell Unix interaktif yang andal sekaligus penerjemah skrip
+  it: Zsh è una potente shell Unix interattiva e un interprete di script
+  ja: Zsh は高機能な対話型 Unix シェルで、スクリプトのインタープリターとしても使えます
+  ko: Zsh는 강력한 대화형 Unix 셸이자 스크립트 인터프리터입니다
+  pl: Zsh to rozbudowana interaktywna powłoka uniksowa i interpreter skryptów
+  pt-br: Zsh é um shell Unix interativo poderoso e um interpretador de scripts
+  pt-pt: Zsh é uma shell Unix interativa poderosa e um interpretador de scripts
+  ro: Zsh este un shell Unix interactiv puternic și un interpretor de scripturi
+  ru: Zsh — мощная интерактивная оболочка Unix и интерпретатор сценариев
+  th: Zsh เป็นเชลล์ Unix แบบโต้ตอบที่ทรงพลังและเป็นตัวแปลสคริปต์
+  tr: Zsh, güçlü bir etkileşimli Unix kabuğu ve betik yorumlayıcısıdır
+  uk: Zsh — потужна інтерактивна оболонка Unix та інтерпретатор скриптів
+  vi: Zsh là shell Unix tương tác mạnh mẽ và là trình thông dịch script
 x:
-  source: https://github.com/jart/zsh
-  eget: jart/zsh
+  source: https://sourceforge.net/p/zsh/code/
+  x: zsh
+  brew: zsh
+  apt: zsh
+  dnf: zsh
+  pacman: zsh
+  zypper: zsh
+  apk: zsh
 rule:
-  /eget:
-    cmd: x eget jart/zsh
-    reference: https://github.com/jart/zsh
+  /x:
+    cmd: x pkg use zsh
+    reference: https://x-cmd.com/pkg/zsh
+  /brew:
+    cmd: brew install zsh
+    reference: https://formulae.brew.sh/formula/zsh
+  /apt:
+    cmd: sudo apt install zsh
+    reference: https://packages.debian.org/zsh
+  fedora/dnf:
+    cmd: sudo dnf install zsh
+    reference: https://packages.fedoraproject.org/pkgs/zsh/zsh/
+  arch/pacman:
+    cmd: sudo pacman -S zsh
+    reference: https://archlinux.org/packages/extra/x86_64/zsh/
+  opensuse/zypper:
+    cmd: sudo zypper install zsh
+    reference: https://software.opensuse.org/package/zsh
+  alpine/apk:
+    cmd: sudo apk add zsh
+    reference: https://pkgs.alpinelinux.org/packages?name=zsh
 binlist:
 - zsh
 
