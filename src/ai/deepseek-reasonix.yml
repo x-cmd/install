@@ -29,7 +29,7 @@ rule:
     cmd: x eget esengine/DeepSeek-Reasonix
     reference: https://github.com/esengine/DeepSeek-Reasonix
 binlist:
-- deepseek-reasonix
+- reasonix
 
 # already profiled
 footprint:

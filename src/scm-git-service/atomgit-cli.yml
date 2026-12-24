@@ -29,7 +29,7 @@ x:
   nix: github:NixOS/nixpkgs/nixos-unstable#atomgit-cli
   yay: atomgit-cli-bin
   npm: "@hust-open-atom-club/atomgit-cli"
-  go: atomgit.com/hust-open-atom-club/atomgit-cli/cmd/ag@latest
+  go: atomgit.com/hust-open-atom-club/atomgit-cli/cmd/ag-cli@latest
 rule:
   /npm:
     cmd: npm install -g @hust-open-atom-club/atomgit-cli
@@ -53,8 +53,8 @@ rule:
     cmd: yay -S atomgit-cli-bin
     reference: https://aur.archlinux.org/packages/atomgit-cli-bin
   /go:
-    cmd: go install atomgit.com/hust-open-atom-club/atomgit-cli/cmd/ag@latest
+    cmd: go install atomgit.com/hust-open-atom-club/atomgit-cli/cmd/ag-cli@latest
     reference: https://atomgit.com/hust-open-atom-club/atomgit-cli/blob/main/docs/installation.md
-    dsnap: atomgit.com/hust-open-atom-club/atomgit-cli/cmd/ag
+    dsnap: atomgit.com/hust-open-atom-club/atomgit-cli/cmd/ag-cli
 binlist:
-  - ag
+  - ag-cli
