@@ -1,25 +1,25 @@
 lang: Go
 homepage: https://github.com/vicentereig/whatsapp-cli
 desc:
-  cn: 一个基于 WhatsApp Web 多设备协议构建的独立 WhatsApp 命令行界面（非官方）
-  en: A standalone command-line interface for WhatsApp built on the WhatsApp Web multidevice protocol (unofficial)
-  cs: Samostatné rozhraní příkazové řádky pro WhatsApp postavené na protokolu WhatsApp Web multidevice (neoficiální)
-  de: Eine eigenständige Kommandozeilen-Schnittstelle für WhatsApp auf Basis des WhatsApp-Web-Multidevice-Protokolls (inoffiziell)
-  es: Una interfaz de línea de comandos independiente para WhatsApp basada en el protocolo multidevice de WhatsApp Web (no oficial)
-  fr: Une interface en ligne de commande autonome pour WhatsApp, fondée sur le protocole multidevice de WhatsApp Web (non officiel)
-  id: Antarmuka baris perintah mandiri untuk WhatsApp yang dibangun di atas protokol multidevice WhatsApp Web (tidak resmi)
-  it: Un'interfaccia a riga di comando autonoma per WhatsApp basata sul protocollo multidevice di WhatsApp Web (non ufficiale)
-  ja: WhatsApp Web のマルチデバイスプロトコルに対応した、独立した WhatsApp コマンドラインインターフェース（非公式）
-  ko: WhatsApp Web 멀티디바이스 프로토콜을 기반으로 한 독립형 WhatsApp 명령줄 인터페이스 (비공식)
-  pl: Samodzielny interfejs wiersza poleceń dla WhatsApp oparty na protokole multidevice WhatsApp Web (nieoficjalne)
-  pt-br: Uma interface de linha de comando independente para o WhatsApp, construída sobre o protocolo multidevice do WhatsApp Web (não oficial)
-  pt-pt: Uma interface de linha de comandos autónoma para o WhatsApp, construída sobre o protocolo multidevice do WhatsApp Web (não oficial)
-  ro: O interfață independentă de linie de comandă pentru WhatsApp, construită pe protocolul multidevice WhatsApp Web (neoficial)
-  ru: Автономный интерфейс командной строки для WhatsApp на основе мультидевайс-протокола WhatsApp Web (неофициальный)
-  th: อินเทอร์เฟซบรรทัดคำสั่งแบบสแตนด์อโลนสำหรับ WhatsApp ที่สร้างบนโปรโตคอล multidevice ของ WhatsApp Web (ไม่เป็นทางการ)
-  tr: WhatsApp Web çoklu cihaz protokolü üzerine kurulmuş, WhatsApp için bağımsız bir komut satırı arayüzü (resmî olmayan)
-  uk: Автономний інтерфейс командного рядка для WhatsApp, побудований на мультидевайс-протоколі WhatsApp Web (неофіційний)
-  vi: Giao diện dòng lệnh độc lập cho WhatsApp, xây dựng trên giao thức multidevice của WhatsApp Web (không chính thức)
+  cn: 开源的第三方 WhatsApp 命令行客户端，基于 WhatsApp Web 多设备协议
+  en: Open-source third-party command-line client for WhatsApp, built on the WhatsApp Web multi-device protocol
+  cs: Open source klient třetí strany pro WhatsApp v příkazovém řádku, postavený na protokolu WhatsApp Web multi-device
+  de: Quelloffener Kommandozeilen-Client eines Drittanbieters für WhatsApp, basierend auf dem Multi-Device-Protokoll von WhatsApp Web
+  es: Cliente de línea de comandos de código abierto y de terceros para WhatsApp, basado en el protocolo multidispositivo de WhatsApp Web
+  fr: Client tiers open source en ligne de commande pour WhatsApp, fondé sur le protocole multi-appareils de WhatsApp Web
+  id: Klien baris perintah pihak ketiga sumber terbuka untuk WhatsApp, dibangun di atas protokol multiperangkat WhatsApp Web
+  it: Client open source di terze parti a riga di comando per WhatsApp, basato sul protocollo multi-dispositivo di WhatsApp Web
+  ja: WhatsApp 用のオープンソースのサードパーティ製コマンドラインクライアント。WhatsApp Web のマルチデバイスプロトコルを利用
+  ko: WhatsApp용 오픈소스 서드파티 명령줄 클라이언트, WhatsApp Web 멀티 디바이스 프로토콜 기반
+  pl: Zewnętrzny klient open source dla WhatsApp działający w wierszu poleceń, oparty na protokole multi-device WhatsApp Web
+  pt-br: Cliente de linha de comando de terceiros e código aberto para WhatsApp, baseado no protocolo multidispositivo do WhatsApp Web
+  pt-pt: Cliente de linha de comandos de terceiros e código aberto para WhatsApp, baseado no protocolo multidispositivo do WhatsApp Web
+  ro: Client terț open source în linie de comandă pentru WhatsApp, bazat pe protocolul multi-device WhatsApp Web
+  ru: Сторонний клиент командной строки для WhatsApp с открытым исходным кодом, на основе мультидевайс-протокола WhatsApp Web
+  th: ไคลเอนต์บรรทัดคำสั่งโอเพนซอร์สจากบุคคลที่สามสำหรับ WhatsApp สร้างบนโปรโตคอลหลายอุปกรณ์ของ WhatsApp Web
+  tr: WhatsApp için açık kaynaklı üçüncü taraf komut satırı istemcisi, WhatsApp Web çoklu cihaz protokolü üzerine kurulu
+  uk: Сторонній клієнт командного рядка для WhatsApp з відкритим кодом, на основі мультидевайс-протоколу WhatsApp Web
+  vi: Ứng dụng dòng lệnh mã nguồn mở của bên thứ ba cho WhatsApp, xây dựng trên giao thức đa thiết bị của WhatsApp Web
 x:
   source: https://github.com/vicentereig/whatsapp-cli
   eget: vicentereig/whatsapp-cli

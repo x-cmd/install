@@ -1,25 +1,25 @@
 lang: nix & javascript
 homepage: https://www.lunesu.com/onedrive-cli/
 desc:
-  en: Cross-platform command line interface for OneDrive (Personal) (unofficial)
-  cn: OneDrive 的跨平台命令行界面(个人)（非官方）
-  cs: Rozhraní příkazové řádky pro OneDrive (osobní) napříč platformami (neoficiální)
-  de: Plattformübergreifende Kommandozeilenschnittstelle für OneDrive (Persönlich) (inoffiziell)
-  es: Interfaz de línea de comandos multiplataforma para OneDrive (Personal) (no oficial)
-  fr: Interface de ligne de commande multiplateforme pour OneDrive (Personnel) (non officiel)
-  id: Antarmuka baris perintah lintas platform untuk OneDrive (Personal) (tidak resmi)
-  it: Interfaccia a riga di comando multipiattaforma per OneDrive (Personale) (non ufficiale)
-  ja: OneDrive (個人用) のクロスプラットフォームなコマンドラインインターフェース（非公式）
-  ko: OneDrive(개인용)를 위한 크로스 플랫폼 명령줄 인터페이스 (비공식)
-  pl: Wieloplatformowy interfejs wiersza poleceń dla OneDrive (Osobiste) (nieoficjalne)
-  pt-br: Interface de linha de comando multiplataforma para o OneDrive (Pessoal) (não oficial)
-  pt-pt: Interface de linha de comandos multiplataforma para o OneDrive (Pessoal) (não oficial)
-  ro: Interfață de linie de comandă multiplă platformă pentru OneDrive (Personal) (neoficial)
-  ru: Кроссплатформенный интерфейс командной строки для OneDrive (личный) (неофициальный)
-  th: อินเทอร์เฟซบรรทัดคำสั่งแบบครอสแพลตฟอร์มสำหรับ OneDrive (ส่วนตัว) (ไม่เป็นทางการ)
-  tr: OneDrive (Kişisel) için çok platformlu komut satırı arayüzü (resmî olmayan)
-  uk: Кросплатформенний інтерфейс командного рядка для OneDrive (особистий) (неофіційний)
-  vi: Giao diện dòng lệnh đa nền tảng cho OneDrive (Cá nhân) (không chính thức)
+  cn: 开源的第三方 OneDrive（个人版）命令行客户端，跨平台
+  en: Open-source third-party command-line client for OneDrive Personal, cross-platform
+  cs: Open source klient třetí strany pro OneDrive Personal v příkazovém řádku, multiplatformní
+  de: Quelloffener Kommandozeilen-Client eines Drittanbieters für OneDrive Personal, plattformübergreifend
+  es: Cliente de línea de comandos de código abierto y de terceros para OneDrive Personal, multiplataforma
+  fr: Client tiers open source en ligne de commande pour OneDrive Personal, multiplateforme
+  id: Klien baris perintah pihak ketiga sumber terbuka untuk OneDrive Personal, lintas platform
+  it: Client open source di terze parti a riga di comando per OneDrive Personal, multipiattaforma
+  ja: OneDrive Personal 用のオープンソースのサードパーティ製コマンドラインクライアント。クロスプラットフォーム対応
+  ko: OneDrive Personal용 오픈소스 서드파티 명령줄 클라이언트, 크로스 플랫폼 지원
+  pl: Zewnętrzny klient open source dla OneDrive Personal działający w wierszu poleceń, wieloplatformowy
+  pt-br: Cliente de linha de comando de terceiros e código aberto para OneDrive Personal, multiplataforma
+  pt-pt: Cliente de linha de comandos de terceiros e código aberto para OneDrive Personal, multiplataforma
+  ro: Client terț open source în linie de comandă pentru OneDrive Personal, multiplatformă
+  ru: Сторонний клиент командной строки для OneDrive Personal с открытым исходным кодом, кроссплатформенный
+  th: ไคลเอนต์บรรทัดคำสั่งโอเพนซอร์สจากบุคคลที่สามสำหรับ OneDrive Personal รองรับหลายแพลตฟอร์ม
+  tr: OneDrive Personal için açık kaynaklı üçüncü taraf komut satırı istemcisi, çok platformlu
+  uk: Сторонній клієнт командного рядка для OneDrive Personal з відкритим кодом, кросплатформний
+  vi: Ứng dụng dòng lệnh mã nguồn mở của bên thứ ba cho OneDrive Personal, đa nền tảng
 rule:
   arch/snap:
     cmd: sudo snap install onedrive-cli
