@@ -25,11 +25,8 @@ x:
   source: https://github.com/mattpocock/skills
   npm: skills
 rule:
-  /x:
-    cmd: x pkg use mattpocock-skills
-    reference: https://x-cmd.com/install/
   /npm:
-    cmd: npx -y skills@latest add mattpocock/skills -a claude
+    cmd: npx -y skills@latest add mattpocock/skills -a claude-code
     reference: https://github.com/mattpocock/skills#installation
     dsnap: skills
 binlist:

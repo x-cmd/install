@@ -27,9 +27,6 @@ x:
   brew: bito-cli
   yay: bito-cli
 rule:
-  /x:
-    cmd: x pkg use bito
-    reference: https://x-cmd.com/install/
   /eget:
     cmd: x eget gitbito/CLI
     reference: https://github.com/gitbito/CLI

@@ -33,9 +33,6 @@ rule:
     cmd: pip install browser-use
     reference: https://pypi.org/project/browser-use/
     dsnap: browser-use
-  /curl:
-    cmd: curl -fsSL https://browser-use.com/cli/install.sh | bash
-    reference: https://docs.browser-use.com/open-source/browser-use-cli
   /uv:
     cmd: uv tool install browser-use
     reference: https://pypi.org/project/browser-use/
