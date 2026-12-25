@@ -29,7 +29,7 @@ rule:
     cmd: x eget steipete/sonoscli
     reference: https://github.com/steipete/sonoscli
 binlist:
-- sonoscli
+- sonos
 
 # complicated
 footprint:
