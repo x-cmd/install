@@ -1,0 +1,116 @@
+lang: Rust
+homepage: https://github.com/sumimi-dev/sumimi
+license: Apache-2.0
+desc:
+  cn: "基于 DuckDB 的自托管网页分析服务：单个可执行文件、单个实例目录，磁盘占用仅为 Umami 的 1/57.5，且兼容 Umami 的 HTTP API"
+  en: "Self-hosted web analytics on DuckDB - one binary and one instance directory, 57.5x less disk than Umami, with an Umami-compatible HTTP API"
+  cs: "Webová analytika na DuckDB hostovaná na vlastním serveru - jeden binární soubor a jeden adresář instance, 57,5× menší disk než Umami, s API kompatibilním s Umami"
+  de: "Selbst gehostete Web-Analytics auf DuckDB - eine Binärdatei und ein Instanzverzeichnis, 57,5× weniger Plattenplatz als Umami, mit einer zu Umami kompatiblen HTTP-API"
+  es: "Analítica web autoalojada sobre DuckDB: un único binario y un único directorio de instancia, 57,5 veces menos disco que Umami, con una API HTTP compatible con Umami"
+  fr: "Analytique web auto-hébergée sur DuckDB : un seul binaire et un seul répertoire d'instance, 57,5 fois moins de disque que Umami, avec une API HTTP compatible Umami"
+  id: "Analitik web self-hosted di atas DuckDB: satu biner dan satu direktori instance, 57,5× lebih hemat disk daripada Umami, dengan API HTTP yang kompatibel dengan Umami"
+  it: "Analisi web self-hosted su DuckDB: un unico binario e un'unica directory di istanza, 57,5 volte meno disco di Umami, con un'API HTTP compatibile con Umami"
+  ja: "DuckDB 上のセルフホスト型 Web アナリティクス - バイナリ 1 つとインスタンスディレクトリ 1 つだけで、Umami より 57.5 倍少ないディスク、Umami 互換の HTTP API を備える"
+  ko: "DuckDB 기반 셀프 호스팅 웹 분석 - 바이너리 하나와 인스턴스 디렉터리 하나, Umami보다 57.5배 적은 디스크, Umami 호환 HTTP API"
+  pl: "Samodzielnie hostowana analityka WWW na DuckDB - jeden plik binarny i jeden katalog instancji, 57,5× mniejszy dysk niż Umami, z API HTTP zgodnym z Umami"
+  pt-br: "Analítica web auto-hospedada sobre DuckDB: um único binário e um único diretório de instância, 57,5× menos disco que o Umami, com API HTTP compatível com o Umami"
+  pt-pt: "Análise web auto-hospedada sobre DuckDB: um único binário e um único diretório de instância, 57,5× menos disco que o Umami, com uma API HTTP compatível com o Umami"
+  ro: "Analiză web self-hosted pe DuckDB - un singur binar și un singur director de instanță, de 57,5 ori mai puțin disc decât Umami, cu API HTTP compatibil cu Umami"
+  ru: "Веб-аналитика на DuckDB с самостоятельным размещением: один исполняемый файл и один каталог экземпляра, в 57,5 раза меньше диска, чем у Umami, и HTTP API, совместимый с Umami"
+  th: "เว็บอนาไลติกส์แบบ self-hosted บน DuckDB - ไบนารีไฟล์เดียวกับไดเรกทอรีอินสแตนซ์เดียว ใช้ดิสก์น้อยกว่า Umami ถึง 57.5 เท่า พร้อม HTTP API ที่เข้ากันได้กับ Umami"
+  tr: "DuckDB üzerinde kendin barındırdığınız web analitiği - tek bir ikili dosya ve tek bir örnek dizini, Umami'den 57,5 kat daha az disk, Umami uyumlu HTTP API ile"
+  uk: "Веб-аналітика на DuckDB з самостійним розміщенням: один виконуваний файл і один каталог екземпляра, у 57,5 раза менше диска, ніж у Umami, та HTTP API, сумісний з Umami"
+  vi: "Phân tích web tự lưu trữ trên DuckDB - một tệp nhị phân duy nhất và một thư mục phiên bản duy nhất, dùng đĩa ít hơn Umami 57,5 lần, với HTTP API tương thích Umami"
+x:
+  source: https://github.com/sumimi-dev/sumimi
+  eget: sumimi-dev/sumimi
+  cargo: sumimi
+rule:
+  /eget:
+    cmd: x eget sumimi-dev/sumimi
+    reference: https://x-cmd.com/mod/eget
+  /cargo:
+    cmd: cargo install sumimi
+    reference: https://crates.io/crates/sumimi
+    dsnap: sumimi
+  /docker:
+    cmd: |
+      docker run -d --name sumimi \
+        --restart unless-stopped \
+        --memory 512m \
+        -p 3000:3000 \
+        -v sumimi-data:/data \
+        ghcr.io/sumimi-dev/sumimi:latest
+    reference: https://github.com/sumimi-dev/sumimi#install
+    
+binlist:
+  - sumimi
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: ['cli', 'server']
+    network:
+      listen: lan
+      connect:
+        localhost: true
+        lan: false
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: "读取实例目录（默认 ./sumimi）里的 DuckDB 数据文件、SQLite 元数据、日志与 JWT 密钥，以及管理员手动下载的地理库（sumimi geoip download）"
+          en: "Reads the DuckDB data file, the SQLite metadata, the logs and the JWT secret in the instance directory (./sumimi by default), plus the geolocation database the operator downloads by hand (sumimi geoip download)"
+      write:
+        desc:
+          cn: "在实例目录内写入事件数据、报告快照、日志与 JWT 密钥；开启 ACME 时证书与私钥也落在同一目录，备份则写到对象存储"
+          en: "Writes the event data, the report snapshots, the logs and the JWT secret inside the instance directory; with ACME on, the certificates and their keys land there too, and the backups go to an object store"
+        sensitive:
+          - ./sumimi/jwt-secret
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 73 MB
+          rating: 3
+          desc:
+            cn: "约 73 MB（macOS/arm64 的 sumimi 可执行文件）"
+            en: "~73 MB (the sumimi executable for macOS/arm64)"
+        download:
+          estimate: 15 MB
+          desc:
+            cn: "约 15 MB 下载（macOS/arm64 tar.xz）"
+            en: "~15 MB download (macOS/arm64 tar.xz)"
+        growth:
+          desc:
+            cn: "实例目录随流量增长：事件写入 DuckDB，超过保留期的数据封成 Parquet 冷存"
+            en: "The instance directory grows with the traffic: the events land in DuckDB, and what passes the retention window is sealed into the Parquet cold tier"
+      paths:
+        data:
+          - ./sumimi
+        config:
+          - ./sumimi
+    memory:
+      idle:
+        estimate: 100 MB
+        desc:
+          cn: "约 100 MB（DuckDB 引擎常驻，估算）"
+          en: "~100 MB (the DuckDB engine resident, estimated)"
+      peak:
+        estimate: 512 MB
+        desc:
+          cn: "约 512 MB（项目给出的上限：2 万请求/秒跑在 512 MB 的机器上，CI 每天检查）"
+          en: "~512 MB (the ceiling the project quotes: 20,000 requests/s inside 512 MB, checked by CI every day)"
+    cpu:
+      workload: ['io', 'network', 'compute']
+      processes: 1
+      peak:
+        rating: 3
+        desc:
+          cn: "中"
+          en: "Medium"
+  platform:
+    win: full
+    linux: full
+    darwin: full
