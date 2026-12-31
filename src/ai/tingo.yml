@@ -4,6 +4,23 @@ license: MIT
 desc:
   cn: 在本地转写中文会议录音，标注说话人和时间戳，也可用大模型生成纪要（需要 Python 3.11+ 和 FFmpeg）
   en: Transcribe Chinese meetings locally with speaker labels and timestamps, and optionally generate minutes with an LLM. Requires Python 3.11+ and FFmpeg.
+  cs: Přepisuje čínské schůzky lokálně s označením mluvčích a časovými razítky a volitelně generuje zápis z jednání pomocí velkého jazykového modelu. Vyžaduje Python 3.11+ a FFmpeg.
+  de: Transkribiert chinesische Meetings lokal mit Sprecherkennzeichnungen und Zeitstempeln und erzeugt optional Besprechungsnotizen mit einem Sprachmodell. Benötigt Python 3.11+ und FFmpeg.
+  es: Transcribe las reuniones en chino de forma local con etiquetas de hablante y marcas de tiempo, y genere opcionalmente el acta de la reunión con un modelo de lenguaje. Requiere Python 3.11+ y FFmpeg.
+  fr: Transcription locale des réunions en chinois avec identification des locuteurs et horodatage, et génération facultative du compte rendu à l'aide d'un modèle de langage. Nécessite Python 3.11+ et FFmpeg.
+  id: Mentranskripsi rapat berbahasa Mandarin secara lokal dengan label pembicara dan stempel waktu, serta dapat membuat risalah rapat dengan model bahasa besar. Membutuhkan Python 3.11+ dan FFmpeg.
+  it: Trascrive localmente le riunioni in cinese con etichette dei relatori e timestamp, e genera opzionalmente il verbale del riunione tramite un modello linguistico. Richiede Python 3.11+ e FFmpeg.
+  ja: 会議音声をローカルで文字起こしし、話者ラベルとタイムスタンプを付与します。必要に応じて大規模言語モデルで議事録を生成することもできます。Python 3.11+ と FFmpeg が必要です。
+  ko: 회의 녹음을 로컬에서 속기하며 화자 라벨과 타임스탬프를 붙입니다. 필요하면 대규모 언어 모델로 회의록을 생성할 수도 있습니다. Python 3.11+와 FFmpeg가 필요합니다.
+  pl: Transkrybuje lokalnie nagrania chińskich spotkań, oznaczając mówców i znaczniki czasu, a opcjonalnie generuje protokół ze spotkania za pomocą modelu językowego. Wymaga Pythona 3.11+ i FFmpeg.
+  pt-br: Transcreve localmente reuniões em chinês com identificação de falantes e marcações de tempo e, opcionalmente, gera a ata da reunião com um modelo de linguagem. Requer Python 3.11+ e FFmpeg.
+  pt-pt: Transcreve localmente reuniões em chinês com identificação de oradores e marcas temporais e, opcionalmente, gera a acta da reunião com um modelo de linguagem. Requer Python 3.11+ e FFmpeg.
+  ro: Transcrie local ședințele în chineză, cu etichetarea vorbitorilor și marcaje de timp, și poate genera opțional proces-verbalul ședinței cu ajutorul unui model de limbaj. Necesită Python 3.11+ și FFmpeg.
+  ru: Транскрибирует китайские встречи локально с метками говорящих и временными метками, а также может сгенерировать протокол встречи с помощью большой языковой модели. Требуются Python 3.11+ и FFmpeg.
+  th: ถอดเสียงการประชุมภาษาจีนในเครื่อง พร้อมระบุผู้พูดและเวลาที่ตรงกัน และสามารถสร้างบันทึกการประชุมด้วยโมเดลภาษาขนาดใหญ่ได้ ต้องใช้ Python 3.11+ และ FFmpeg
+  tr: Çin toplantı kayıtlarını yerel olarak, konuşmacı etiketleri ve zaman damgalarıyla yazıya dökür ve isteğe bağlı olarak büyük dil modeliyle toplantı tutanaklarını oluşturur. Python 3.11+ ve FFmpeg gerektirir.
+  uk: Транскрибує китайські зустрічі локально з мітками мовців і часовими позначками, а також може згенерувати протокол зустрічі за допомогою великої мовної моделі. Потрібні Python 3.11+ і FFmpeg.
+  vi: Chép chú cục bộ các cuộc họp tiếng Trung với nhãn người nói và dấu thời gian, đồng thời có thể tạo biên bản cuộc họp bằng mô hình ngôn ngữ lớn. Yêu cầu Python 3.11+ và FFmpeg.
 x:
   source: https://github.com/tancheng33/tingo
 rule:
