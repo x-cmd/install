@@ -1,0 +1,72 @@
+lang: Python
+homepage: https://tancheng33.github.io/tingo/en.html
+license: MIT
+desc:
+  cn: 在本地转写中文会议录音，标注说话人和时间戳，也可用大模型生成纪要（需要 Python 3.11+ 和 FFmpeg）
+  en: Transcribe Chinese meetings locally with speaker labels and timestamps, and optionally generate minutes with an LLM. Requires Python 3.11+ and FFmpeg.
+x:
+  source: https://github.com/tancheng33/tingo
+rule:
+  /uv:
+    cmd: uv tool install git+https://github.com/tancheng33/tingo
+    reference: https://github.com/tancheng33/tingo#command-line
+  /pipx:
+    cmd: pipx install git+https://github.com/tancheng33/tingo
+    reference: https://github.com/tancheng33/tingo#command-line
+binlist:
+  - tingo
+  - jiyao
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: [cli, gui, server]
+    network:
+      listen: localhost  # tingo ui / tingo serve
+      connect:
+        localhost: true
+        lan: true
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: 读取音视频文件和配置。生成纪要时将转写文本发送给用户配置的大模型
+          en: Reads media files and settings. When generating minutes, Tingo sends the transcript to the configured LLM.
+        sensitive:
+          - ~/.config/tingo/config.toml
+      write:
+        desc:
+          cn: 在本地保存录音、转写文本和会议纪要，并缓存语音模型
+          en: Saves recordings, transcripts and meeting minutes locally and caches speech models
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 1.1 GB
+          rating: 5
+          desc:
+            cn: 在 Apple 芯片 Mac 上安装命令行工具和 Python 依赖约需 1.1 GB
+            en: About 1.1 GB for the CLI and Python dependencies on Apple silicon
+        growth:
+          desc:
+            cn: 首次转写会从 ModelScope 下载约 2 GB 的语音模型
+            en: The first transcription downloads about 2 GB of speech models from ModelScope
+      paths:
+        data: [~/Documents/Tingo/]
+        config: [~/.config/tingo/config.toml]
+        cache: [~/.cache/modelscope/, ~/.cache/tingo/]
+    memory:
+      idle:
+        estimate: 40 MB
+        desc:
+          cn: 加载语音模型前约 40 MB
+          en: About 40 MB before loading speech models
+    cpu:
+      workload: [compute, io]
+      processes: 1
+      peak:
+        rating: 5
+        desc:
+          cn: 本地语音识别和说话人分离会持续占用 CPU
+          en: Local transcription and speaker diarization can sustain high CPU usage
