@@ -1,0 +1,87 @@
+lang: Rust
+homepage: https://orchbee.com
+license: MIT
+desc:
+  cn: Claude Code、Codex、Antigravity CLI 等 30 多种编程 Agent 同时开工，一眼看出谁在等你，它们还能互相调度
+  en: Run Claude Code, Codex, Antigravity CLI and 30 more coding agents at once, see which one is waiting for you, and let them orchestrate each other
+  de: Claude Code, Codex, Antigravity CLI und 30 weitere Coding-Agenten gleichzeitig arbeiten lassen, sehen, welcher auf Sie wartet, und sie sich gegenseitig orchestrieren lassen
+  es: Ejecuta Claude Code, Codex, Antigravity CLI y 30 agentes de programación más a la vez, ve cuál te está esperando y deja que se orquesten entre sí
+  fr: Lancez Claude Code, Codex, Antigravity CLI et 30 autres agents de code en même temps, voyez lequel vous attend et laissez-les s’orchestrer entre eux
+  ja: Claude Code、Codex、Antigravity CLIなど30種類以上のコーディングエージェントを同時に実行し、どれが返事を待っているかを一目で確認。エージェント同士が互いを指揮することも可能
+  ko: Claude Code, Codex, Antigravity CLI 등 30여 개의 코딩 에이전트를 동시에 실행하고, 어느 에이전트가 답을 기다리는지 한눈에 확인하고, 서로 오케스트레이션하게 하세요
+  pt-br: Rode Claude Code, Codex, Antigravity CLI e mais 30 agentes de programação ao mesmo tempo, veja qual está esperando por você e deixe que eles orquestrem uns aos outros
+  pt-pt: Claude Code, Codex, Antigravity CLI e mais 30 agentes de programação a correr em simultâneo e a orquestrarem-se uns aos outros, com indicação de qual está à sua espera
+x:
+  source: https://github.com/i-need-token/orchbee
+  npm: orchbee@next
+rule:
+  (darwin|linux)/curl:
+    cmd: curl -fsSL https://orchbee.com/install.sh | sh
+    reference: https://github.com/i-need-token/orchbee#install
+  win/powershell:
+    cmd: x pwsh 'irm https://orchbee.com/install.ps1 | iex'
+    reference: https://github.com/i-need-token/orchbee#windows-desktop-app-terminal-and-cli
+  /npm:
+    cmd: npm install -g orchbee@next
+    reference: https://www.npmjs.com/package/orchbee
+    dsnap: orchbee@next
+binlist:
+- orchbee
+
+# complicated
+footprint:
+  behavior:
+    runtime:
+      type: ['tui', 'cli', 'daemon']
+    network:
+      listen: localhost
+      connect:
+        localhost: true
+        lan: true
+        internet: true
+    filesystem:
+      read:
+        desc:
+          cn: 读取自己的配置，以及打开的项目中的文件与 Git 状态
+          en: Reads its own configuration, and the files and Git state of the projects that are open
+        sensitive: []
+      write:
+        desc:
+          cn: 设置与会话写入 ~/.orchbee，程序装在 ~/.local/share/orchbee；不修改各 Agent 自己的配置
+          en: Settings and Sessions go to ~/.orchbee, the program to ~/.local/share/orchbee; the agents' own configuration is left alone
+        sensitive: []
+  resource:
+    disk:
+      size:
+        install:
+          estimate: 157 MB
+          rating: 3
+          desc:
+            cn: 安装 157 MB
+            en: 157 MB install
+        download:
+          estimate: 53 MB
+          desc:
+            cn: 约 53 MB 下载 (linux/x64)
+            en: ~53 MB download (linux/x64)
+      paths:
+        data: ["~/.orchbee/"]
+        config: ["~/.orchbee/config.toml"]
+    memory:
+      idle:
+        estimate: 10 MB
+        desc:
+          cn: 10 MB（估算）
+          en: 10 MB estimated
+    cpu:
+      workload: ['compute']
+      processes: 4
+      peak:
+        rating: 2
+        desc:
+          cn: 低
+          en: Low
+  platform:
+    win: full
+    linux: full
+    darwin: full
